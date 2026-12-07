@@ -195,6 +195,24 @@ class BrowserCountsTests(unittest.TestCase):
         with patch.object(f, "fetch", side_effect=AssertionError("Unexpected DBLP request")):
             self.assertEqual(len(f.step_papers(SimpleNamespace())), 2)
 
+    def test_blocked_proceedings_use_original_without_restoring_citations(self):
+        original = os.path.join(self.tmp.name, "manual_original")
+        os.makedirs(original)
+        with open(os.path.join(original, "dblp_fse2017.html"), "w") as stream:
+            stream.write('<h2>Research Papers</h2><li class="entry inproceedings" id="test/paper">'
+                         '<span itemprop="author"><a href="https://dblp.org/pid/12/34.html">'
+                         '<span itemprop="name">A. Author</span></a></span>'
+                         '<span class="title" itemprop="name">Saved paper.</span>'
+                         '<a href="https://doi.org/10.1/test">DOI</a></li>')
+        with open(os.path.join(original, "gs_citations.csv"), "w") as stream:
+            stream.write("doi,gs_citations\n10.1/test,999\n")
+        with patch.object(f, "HERE", self.tmp.name), patch.object(f, "fetch", side_effect=f.FetchError("HTTP 202")) as fetch:
+            papers = f.step_papers(SimpleNamespace())
+            self.assertEqual(fetch.call_count, 2)
+            self.assertEqual([p["doi"] for p in papers], ["10.1/test"])
+            self.assertEqual(f.read_manual_gs(), {})
+            self.assertEqual(f.archived_proceedings("db/conf/other/event"), (None, None))
+
     def test_saved_html_keeps_each_count_with_its_own_title(self):
         path = os.path.join(self.tmp.name, "results.html")
         with open(path, "w") as stream:

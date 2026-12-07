@@ -161,7 +161,7 @@ Google Scholar 没有官方 API，该模式慢速（每次间隔 12–25 秒）�
 
 ## 出问题时
 
-- **DBLP 下载失败**（被反爬拦截）：浏览器打开 https://dblp.org/db/conf/sigsoft/fse2017.html ，“另存为 → 仅 HTML” 到 `manual/dblp_fse2017.html`，重跑。
+- **DBLP 目录返回 HTTP 202**。XML 和 HTML 下载均失败时，脚本会读取 `manual_original/dblp_fse2017.html`，或从 `manual/`、`manual_original/` 下的 `award_2026_12_08/paper_sources.zip` 读取会议目录。后续引用采集仍使用当前运行目录的数据。旧版脚本可在项目目录执行 `cp -n manual_original/dblp_fse2017.html manual/`，再运行 `python3 fse_tot.py all`。缺少归档时，可从 [DBLP](https://dblp.org/db/conf/sigsoft/fse2017.html) 保存仅 HTML 页面到 `manual/dblp_fse2017.html`。
 - **某届 PC 人数异常少 / 找不到页面**（researchr 各届 URL 命名不统一，脚本从导航栏自动发现）：
   把正确的 committee 页面 URL 写进 `config.json`，如 `"pc_urls": {"ase-2026": ["https://conf.researchr.org/committee/ase-2026/..."]}`，
   或把页面存成 `manual/pc_ase-2026.html`，再跑 `pc`。

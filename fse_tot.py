@@ -43,6 +43,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
+import zipfile
 from html.entities import name2codepoint
 from html.parser import HTMLParser
 
@@ -390,6 +391,29 @@ def parse_toc_html(text, section_re):
     return papers, headers
 
 
+def archived_proceedings(toc):
+    """Recover the archived FSE 2017 table of contents after a failed download."""
+    if toc != "db/conf/sigsoft/fse2017":
+        return None, None
+    original = os.path.join(HERE, "manual_original")
+    html_path = os.path.join(original, "dblp_fse2017.html")
+    if os.path.isfile(html_path):
+        try:
+            with open(html_path, encoding="utf-8") as stream:
+                return html_path, stream.read()
+        except (OSError, UnicodeDecodeError) as e:
+            log("   Could not read archived proceedings from %s (%s)" % (html_path, e))
+    for directory in (MANUAL_DIR, original):
+        archive = os.path.join(directory, "award_2026_12_08", "paper_sources.zip")
+        if os.path.isfile(archive):
+            try:
+                with zipfile.ZipFile(archive) as source:
+                    return archive + "!dblp_fse2017.html", source.read("dblp_fse2017.html").decode("utf-8")
+            except (OSError, KeyError, zipfile.BadZipFile, UnicodeDecodeError) as e:
+                log("   Could not read archived proceedings from %s (%s)" % (archive, e))
+    return None, None
+
+
 def step_papers(args):
     log("[1/5] FSE 2017 research papers from DBLP")
     if not REFRESH and os.path.exists(os.path.join(OUT_DIR, "papers.json")):
@@ -410,8 +434,11 @@ def step_papers(args):
             try:
                 text = fetch("https://dblp.org/%s.html" % toc, headers={"User-Agent": BROWSER_UA}, bad=_not_dblp)
             except FetchError as e2:
-                sys.exit("Could not download the DBLP page (%s).\nFallback: open https://dblp.org/%s.html in your "
-                         "browser, 'Save page as' (HTML only) to manual/dblp_%s.html and re-run." % (e2, toc, base))
+                path, text = archived_proceedings(toc)
+                if not path:
+                    sys.exit("Could not download the DBLP page (%s).\nFallback: open https://dblp.org/%s.html in your "
+                             "browser, 'Save page as' (HTML only) to manual/dblp_%s.html and re-run." % (e2, toc, base))
+                log("   HTML failed (%s); using archived DBLP proceedings from %s" % (e2, path))
     is_xml = text.lstrip().startswith("<?xml") or "<dblpcites" in text or "<bht" in text[:500]
     papers, headers = (parse_toc_xml if is_xml else parse_toc_html)(text, sec)
     papers = [p for p in papers if p["title"] and p["authors"]]

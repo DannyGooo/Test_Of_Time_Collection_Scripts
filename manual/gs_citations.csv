@@ -1,0 +1,73 @@
+doi,gs_citations,title,source,source_date
+10.1145/3106237.3106277,611,Fairness testing: testing software for discrimination,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106298,543,"Guided, stochastic model-based GUI testing of Android apps",FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106290,473,Are deep neural networks the best choice for modeling source code?,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106295,421,Steelix: program-state based binary fuzzing,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106309,356,S3: syntax- and semantic-guided repair synthesis via programming by examples,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106270,347,"Trade-offs in continuous integration: assurance, security, and flexibility",FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106246,341,Why modern open source projects fail,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106256,277,Easy over hard: a case study on deep learning,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106253,273,Automatic inference of code transforms for patch generation,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106267,259,Why do developers use trivial packages? an empirical case study on npm,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106285,234,Detecting missing information in bug descriptions,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106268,223,Measuring neural efficiency of program comprehension,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106274,207,Better test cases for better automated program repair,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106273,199,Finding near-optimal configurations in product lines by random sampling,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106255,198,Where is the bug and how is it fixed? an experiment with practitioners,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106257,187,Revisiting unsupervised learning for defect prediction,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106238,180,Using bad learners to find good configurations,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106262,164,A feasibility study of using automated program repair for introductory programming assignments,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106288,162,Measuring the cost of regression testing in practice: a study of Java projects using continuous integration,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106252,157,Is there a mismatch between real-world feature models and product-line research?,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106271,153,Cimplifier: automatically debloating containers,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106259,137,Understanding the impact of refactoring on smells: a longitudinal study of 23 software projects,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106275,120,Enabling mutation testing for Android apps,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106264,116,Understanding misunderstandings in source code,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106258,115,QTEP: quality-aware test case prioritization,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106289,115,"Recovering clear, natural identifiers from obfuscated JS names",FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106300,111,Automatically diagnosing and repairing error handling bugs in C,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106244,91,µDroid: an energy-aware mutation testing framework for Android,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106280,85,The care and feeding of wild-caught mutants,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106299,78,Modeling and verification of evolving cyber-physical spaces,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106305,77,CodeMatch: obfuscation won't conceal your repackaged app,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106284,77,Bayesian specification learning for finding API usage errors,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106281,75,Counterexample-guided approach to finding numerical invariants,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106250,75,PATDroid: permission-aware GUI testing of Android,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106245,75,Symbolic execution of programmable logic controller code,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106247,68,Automated control of multiple software goals using multiple actuators,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106287,59,On the scalability of Linux kernel maintainers' work,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106297,57,Regression test selection across JVM boundaries,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106286,56,Automatic generation of inter-component communication exploits for Android applications,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106294,51,OASIS: prioritizing static analysis warnings for Android apps based on app user reviews,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106272,51,"The power of ""why"" and ""why not"": enriching scenario exploration with provenance",FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106251,49,Attributed variability models: outside the comfort zone,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106278,47,"Model-level, platform-independent debugging in the context of the model-driven development of real-time systems",FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106283,44,Kmax: finding all configurations of Kbuild makefiles statically,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106282,44,ARTINALI: dynamic invariant detection for cyber-physical system security,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106269,44,CodeCarbonCopy,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106248,41,A compiler and verifier for page access oblivious computation,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106292,40,Reproducing concurrency failures from crash stacks,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106241,40,NoFAQ: synthesizing command repairs from examples,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106291,40,LAMP: data provenance for graph based machine learning algorithms through derivative computation,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106308,37,On evidence preservation requirements for forensic-ready systems,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106263,37,Synergistic debug-repair of heap manipulations,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106240,37,A symbolic justice violations transition system for unrealizable GR(1) specifications,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106261,37,Toward full elasticity in distributed static analysis: the case of callgraph analysis,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106293,36,Understanding the impact of support for iteration on code search,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106249,35,Failure-directed program trimming,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106266,32,DESCRY: reproducing system-level concurrency failures,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106306,32,Automatically analyzing groups of crashes for finding correlations,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106243,31,Thread-modular static analysis for relaxed memory models,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106303,29,Constraint normalization and parameterized caching for quantitative program analysis,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106307,27,Craig vs. Newton in software model checking,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106304,25,Generalized observational slicing for tree-represented modelling languages,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106279,25,Discovering relational specifications,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106254,22,A fast causal profiler for task parallel programs,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106276,20,More accurate recommendations for method-level changes,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106260,19,Loopster: static loop termination analysis,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106239,19,Adaptively generating high quality fixes for atomicity violations,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106296,17,BDCI: behavioral driven conflict identification,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106265,15,Cooperative kernels: GPU multitasking for blocking algorithms,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106242,15,AtexRace: across thread and execution sampling for in-house race detection,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106301,12,Probabilistic model checking of perturbed MDPs with applications to cloud computing,FSE2017_award_review.xlsx / All papers,2026-12-08
+10.1145/3106237.3106302,9,Continuous variable-specific resolutions of feature interactions,FSE2017_award_review.xlsx / All papers,2026-12-08

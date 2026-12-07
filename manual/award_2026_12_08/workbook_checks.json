@@ -1,0 +1,21 @@
+{
+  "source": "FSE2017_award_review.xlsx",
+  "date": "2026-12-08",
+  "time_zone": "Australia/Sydney",
+  "columns": [
+    "Rank",
+    "DOI",
+    "Paper title",
+    "Google Scholar",
+    "OpenAlex",
+    "Semantic Scholar",
+    "Crossref",
+    "Authors in publication order"
+  ],
+  "all_papers_sha256": "b562d5210333e2e52bd57ebb45d023137cd6d9c78dad002cc31b93b6558966e8",
+  "top10_sha256": "37958c993ca43a3bed1c3b299c4f7ae0d4bfdca4d583133ed029b68d911b899c",
+  "committee_sha256": "b9bf04f34915456938aaa60a096208611b891ebcb15ca434e0c8122fb5120cf5",
+  "affiliations_sha256": "ab2f8455c299b1d9b7febe69621d1e2d3fb7387c67be45ba68abf02c787a050b",
+  "ranked_committee_reference": "7 December 2026 archived selection, verified_openalex/committee_shortlist.csv",
+  "ranked_committee_pids_sha256": "cb451b369a2f3eba5522777ea65c57800b66ff9f7e1a25e21938990bd2b4b977"
+}

@@ -1,0 +1,15 @@
+{
+  "_comment": "Any key from DEFAULT_CONFIG in fse_tot.py can be overridden here. Keys starting with _ are ignored.",
+  "contact_email": "",
+  "top_n": 10,
+  "rank_by": "auto",
+  "pc_years": [2024, 2025, 2026],
+  "pc_urls": {},
+  "coauthor_since": 2022,
+  "mid_career_years": 12,
+  "senior_years": 18,
+  "min_pc_services": 2,
+  "committee_size": 15,
+  "reserve_size": 15,
+  "exclude_names": ["Yonghui Liu"]
+}

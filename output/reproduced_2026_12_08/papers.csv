@@ -1,0 +1,73 @@
+﻿doi,title,authors,pages,section,dblp_key
+10.1145/3106237.3106254,A fast causal profiler for task parallel programs,Adarsh Yoga; Santosh Nagarakatte,15-26,Research Papers,conf/sigsoft/YogaN17
+10.1145/3106237.3106287,On the scalability of Linux kernel maintainers' work,Minghui Zhou; Qingying Chen; Audris Mockus; Fengguang Wu,27-37,Research Papers,conf/sigsoft/ZhouCMW17
+10.1145/3106237.3106299,Modeling and verification of evolving cyber-physical spaces,Christos Tsigkanos; Timo Kehrer; Carlo Ghezzi,38-48,Research Papers,conf/sigsoft/TsigkanosKG17
+10.1145/3106237.3106256,Easy over hard: a case study on deep learning,Wei Fu; Tim Menzies,49-60,Research Papers,conf/sigsoft/FuM17
+10.1145/3106237.3106273,Finding near-optimal configurations in product lines by random sampling,Jeho Oh; Don S. Batory; Margaret Myers; Norbert Siegmund,61-71,Research Papers,conf/sigsoft/OhBMS17
+10.1145/3106237.3106257,Revisiting unsupervised learning for defect prediction,Wei Fu; Tim Menzies,72-83,Research Papers,conf/sigsoft/FuM17a
+10.1145/3106237.3106260,Loopster: static loop termination analysis,Xiaofei Xie; Bihuan Chen; Liang Zou; Shang-Wei Lin; Yang Liu; Xiaohong Li,84-94,Research Papers,conf/sigsoft/XieCZLLL17
+10.1145/3106237.3106269,CodeCarbonCopy,Stelios Sidiroglou-Douskos; Eric Lahtinen; Anthony Eden; Fan Long; Martin C. Rinard,95-105,Research Papers,conf/sigsoft/Sidiroglou-Douskos17
+10.1145/3106237.3106272,"The power of ""why"" and ""why not"": enriching scenario exploration with provenance",Tim Nelson; Natasha Danas; Daniel J. Dougherty; Shriram Krishnamurthi,106-116,Research Papers,conf/sigsoft/NelsonDDK17
+10.1145/3106237.3106255,Where is the bug and how is it fixed? an experiment with practitioners,Marcel Böhme; Ezekiel O. Soremekun; Sudipta Chattopadhyay; Emamurho Ugherughe; Andreas Zeller,117-128,Research Papers,conf/sigsoft/BohmeS0UZ17
+10.1145/3106237.3106264,Understanding misunderstandings in source code,Dan Gopstein; Jake Iannacone; Yu Yan; Lois DeLong; Yanyan Zhuang; Martin K.-C. Yeh; Justin Cappos,129-139,Research Papers,conf/sigsoft/GopsteinIYDZYC17
+10.1145/3106237.3106268,Measuring neural efficiency of program comprehension,Janet Siegmund; Norman Peitek; Chris Parnin; Sven Apel; Johannes C. Hofmeister; Christian Kästner; Andrew Begel; Anja Bethmann; André Brechmann,140-150,Research Papers,conf/sigsoft/SiegmundPPAHKBB17
+10.1145/3106237.3106284,Bayesian specification learning for finding API usage errors,Vijayaraghavan Murali; Swarat Chaudhuri; Chris Jermaine,151-162,Research Papers,conf/sigsoft/MuraliCJ17
+10.1145/3106237.3106263,Synergistic debug-repair of heap manipulations,Sahil Verma; Subhajit Roy,163-173,Research Papers,conf/sigsoft/VermaR17
+10.1145/3106237.3106249,Failure-directed program trimming,Kostas Ferles; Valentin Wüstholz; Maria Christakis; Isil Dillig,174-185,Research Papers,conf/sigsoft/FerlesWCD17
+10.1145/3106237.3106246,Why modern open source projects fail,Jailton Coelho; Marco Túlio Valente,186-196,Research Papers,conf/sigsoft/CoelhoV17
+10.1145/3106237.3106270,"Trade-offs in continuous integration: assurance, security, and flexibility",Michael Hilton; Nicholas Nelson; Timothy Tunnell; Darko Marinov; Danny Dig,197-207,Research Papers,conf/sigsoft/Hilton0TMD17
+10.1145/3106237.3106244,µDroid: an energy-aware mutation testing framework for Android,Reyhaneh Jabbarvand; Sam Malek,208-219,Research Papers,conf/sigsoft/JabbarvandM17
+10.1145/3106237.3106250,PATDroid: permission-aware GUI testing of Android,Alireza Sadeghi; Reyhaneh Jabbarvand; Sam Malek,220-232,Research Papers,conf/sigsoft/SadeghiJM17
+10.1145/3106237.3106275,Enabling mutation testing for Android apps,Mario Linares Vásquez; Gabriele Bavota; Michele Tufano; Kevin Moran; Massimiliano Di Penta; Christopher Vendome; Carlos Bernal-Cárdenas; Denys Poshyvanyk,233-244,Research Papers,conf/sigsoft/VasquezBTMPVBP17
+10.1145/3106237.3106298,"Guided, stochastic model-based GUI testing of Android apps",Ting Su; Guozhu Meng; Yuting Chen; Ke Wu; Weiming Yang; Yao Yao; Geguang Pu; Yang Liu; Zhendong Su,245-256,Research Papers,conf/sigsoft/SuMCWYYPLS17
+10.1145/3106237.3106238,Using bad learners to find good configurations,Vivek Nair; Tim Menzies; Norbert Siegmund; Sven Apel,257-267,Research Papers,conf/sigsoft/NairMSA17
+10.1145/3106237.3106251,Attributed variability models: outside the comfort zone,Norbert Siegmund; Stefan Sobernig; Sven Apel,268-278,Research Papers,conf/sigsoft/SiegmundSA17
+10.1145/3106237.3106283,Kmax: finding all configurations of Kbuild makefiles statically,Paul Gazzillo,279-290,Research Papers,conf/sigsoft/Gazzillo17
+10.1145/3106237.3106252,Is there a mismatch between real-world feature models and product-line research?,Alexander Knüppel; Thomas Thüm; Stephan Mennicke; Jens Meinicke; Ina Schaefer,291-302,Research Papers,conf/sigsoft/KnuppelTMMS17
+10.1145/3106237.3106239,Adaptively generating high quality fixes for atomicity violations,Yan Cai; Lingwei Cao; Jing Zhao,303-314,Research Papers,conf/sigsoft/CaiCZ17
+10.1145/3106237.3106242,AtexRace: across thread and execution sampling for in-house race detection,Yu Guo; Yan Cai; Zijiang Yang,315-325,Research Papers,conf/sigsoft/GuoCY17
+10.1145/3106237.3106245,Symbolic execution of programmable logic controller code,Shengjian Guo; Meng Wu; Chao Wang,326-336,Research Papers,conf/sigsoft/GuoWW17
+10.1145/3106237.3106243,Thread-modular static analysis for relaxed memory models,Markus Kusano; Chao Wang,337-348,Research Papers,conf/sigsoft/KusanoW17
+10.1145/3106237.3106282,ARTINALI: dynamic invariant detection for cyber-physical system security,Maryam Raiyat Aliabadi; Amita Ajith Kamath; Julien Gascon-Samson; Karthik Pattabiraman,349-361,Research Papers,conf/sigsoft/AliabadiKGP17
+10.1145/3106237.3106240,A symbolic justice violations transition system for unrealizable GR(1) specifications,Aviv Kuvent; Shahar Maoz; Jan Oliver Ringert,362-372,Research Papers,conf/sigsoft/KuventMR17
+10.1145/3106237.3106247,Automated control of multiple software goals using multiple actuators,Martina Maggio; Alessandro Vittorio Papadopoulos; Antonio Filieri; Henry Hoffmann,373-384,Research Papers,conf/sigsoft/MaggioPFH17
+10.1145/3106237.3106267,Why do developers use trivial packages? an empirical case study on npm,Rabe Abdalkareem; Olivier Nourry; Sultan Wehaibi; Suhaib Mujahid; Emad Shihab,385-395,Research Papers,conf/sigsoft/AbdalkareemNWMS17
+10.1145/3106237.3106285,Detecting missing information in bug descriptions,Oscar Chaparro; Jing Lu; Fiorella Zampetti; Laura Moreno; Massimiliano Di Penta; Andrian Marcus; Gabriele Bavota; Vincent Ng,396-407,Research Papers,conf/sigsoft/ChaparroLZMPMBN17
+10.1145/3106237.3106302,Continuous variable-specific resolutions of feature interactions,Mohammad Hadi Zibaeenejad; Chi Zhang; Joanne M. Atlee,408-418,Research Papers,conf/sigsoft/ZibaeenejadZA17
+10.1145/3106237.3106278,"Model-level, platform-independent debugging in the context of the model-driven development of real-time systems",Mojtaba Bagherzadeh; Nicolas Hili; Juergen Dingel,419-430,Research Papers,conf/sigsoft/BagherzadehHD17
+10.1145/3106237.3106265,Cooperative kernels: GPU multitasking for blocking algorithms,Tyler Sorensen; Hugues Evrard; Alastair F. Donaldson,431-441,Research Papers,conf/sigsoft/SorensenED17
+10.1145/3106237.3106261,Toward full elasticity in distributed static analysis: the case of callgraph analysis,Diego Garbervetsky; Edgardo Zoppi; Benjamin Livshits,442-453,Research Papers,conf/sigsoft/GarbervetskyZL17
+10.1145/3106237.3106301,Probabilistic model checking of perturbed MDPs with applications to cloud computing,Yamilet R. Serrano Llerena; Guoxin Su; David S. Rosenblum,454-464,Research Papers,conf/sigsoft/LlerenaSR17
+10.1145/3106237.3106259,Understanding the impact of refactoring on smells: a longitudinal study of 23 software projects,Diego Cedrim; Alessandro Garcia; Melina Mongiovi; Rohit Gheyi; Leonardo da Silva Sousa; Rafael Maiani de Mello; Baldoino Fonseca; Márcio Ribeiro; Alexander Chávez,465-475,Research Papers,conf/sigsoft/CedrimGMGSMFRC17
+10.1145/3106237.3106271,Cimplifier: automatically debloating containers,Vaibhav Rastogi; Drew Davidson; Lorenzo De Carli; Somesh Jha; Patrick D. McDaniel,476-486,Research Papers,conf/sigsoft/RastogiDCJM17
+10.1145/3106237.3106307,Craig vs. Newton in software model checking,Daniel Dietsch; Matthias Heizmann; Betim Musa; Alexander Nutz; Andreas Podelski,487-497,Research Papers,conf/sigsoft/DietschHMNP17
+10.1145/3106237.3106277,Fairness testing: testing software for discrimination,Sainyam Galhotra; Yuriy Brun; Alexandra Meliou,498-510,Research Papers,conf/sigsoft/GalhotraBM17
+10.1145/3106237.3106280,The care and feeding of wild-caught mutants,David Bingham Brown; Michael Vaughn; Ben Liblit; Thomas W. Reps,511-522,Research Papers,conf/sigsoft/BrownVLR17
+10.1145/3106237.3106258,QTEP: quality-aware test case prioritization,Song Wang; Jaechang Nam; Lin Tan,523-534,Research Papers,conf/sigsoft/WangNT17
+10.1145/3106237.3106303,Constraint normalization and parameterized caching for quantitative program analysis,Tegan Brennan; Nestan Tsiskaridze; Nicolás Rosner; Abdulbaki Aydin; Tevfik Bultan,535-546,Research Papers,conf/sigsoft/BrennanTRAB17
+10.1145/3106237.3106304,Generalized observational slicing for tree-represented modelling languages,Nicolas E. Gold; David W. Binkley; Mark Harman; Syed S. Islam; Jens Krinke; Shin Yoo,547-558,Research Papers,conf/sigsoft/GoldBHIKY17
+10.1145/3106237.3106308,On evidence preservation requirements for forensic-ready systems,Dalal Alrajeh; Liliana Pasquale; Bashar Nuseibeh,559-569,Research Papers,conf/sigsoft/AlrajehPN17
+10.1145/3106237.3106296,BDCI: behavioral driven conflict identification,Fabrizio Pastore; Leonardo Mariani; Daniela Micucci,570-581,Research Papers,conf/sigsoft/PastoreMM17
+10.1145/3106237.3106241,NoFAQ: synthesizing command repairs from examples,Loris D'Antoni; Rishabh Singh; Michael Vaughn,582-592,Research Papers,conf/sigsoft/DAntoniSV17
+10.1145/3106237.3106309,S3: syntax- and semantic-guided repair synthesis via programming by examples,Xuan-Bach Dinh Le; Duc-Hiep Chu; David Lo; Claire Le Goues; Willem Visser,593-604,Research Papers,conf/sigsoft/LeCLGV17
+10.1145/3106237.3106281,Counterexample-guided approach to finding numerical invariants,ThanhVu Nguyen; Timos Antonopoulos; Andrew Ruef; Michael Hicks,605-615,Research Papers,conf/sigsoft/NguyenARH17
+10.1145/3106237.3106279,Discovering relational specifications,Calvin Smith; Gabriel Ferns; Aws Albarghouthi,616-626,Research Papers,conf/sigsoft/SmithFA17
+10.1145/3106237.3106295,Steelix: program-state based binary fuzzing,Yuekang Li; Bihuan Chen; Mahinthan Chandramohan; Shang-Wei Lin; Yang Liu; Alwen Tiu,627-637,Research Papers,conf/sigsoft/LiCCLLT17
+10.1145/3106237.3106305,CodeMatch: obfuscation won't conceal your repackaged app,Leonid Glanz; Sven Amann; Michael Eichberg; Michael Reif; Ben Hermann; Johannes Lerch; Mira Mezini,638-648,Research Papers,conf/sigsoft/GlanzAERHLM17
+10.1145/3106237.3106248,A compiler and verifier for page access oblivious computation,Rohit Sinha; Sriram K. Rajamani; Sanjit A. Seshia,649-660,Research Papers,conf/sigsoft/0001RS17
+10.1145/3106237.3106286,Automatic generation of inter-component communication exploits for Android applications,Joshua Garcia; Mahmoud Hammad; Negar Ghorbani; Sam Malek,661-671,Research Papers,conf/sigsoft/GarciaHGM17
+10.1145/3106237.3106294,OASIS: prioritizing static analysis warnings for Android apps based on app user reviews,Lili Wei; Yepang Liu; Shing-Chi Cheung,672-682,Research Papers,conf/sigsoft/WeiLC17
+10.1145/3106237.3106289,"Recovering clear, natural identifiers from obfuscated JS names",Bogdan Vasilescu; Casey Casalnuovo; Premkumar T. Devanbu,683-693,Research Papers,conf/sigsoft/VasilescuCD17
+10.1145/3106237.3106266,DESCRY: reproducing system-level concurrency failures,Tingting Yu; Tarannum S. Zaman; Chao Wang,694-704,Research Papers,conf/sigsoft/YuZW17
+10.1145/3106237.3106292,Reproducing concurrency failures from crash stacks,Francesco A. Bianchi; Mauro Pezzè; Valerio Terragni,705-716,Research Papers,conf/sigsoft/BianchiPT17
+10.1145/3106237.3106306,Automatically analyzing groups of crashes for finding correlations,Marco Castelluccio; Carlo Sansone; Luisa Verdoliva; Giovanni Poggi,717-726,Research Papers,conf/sigsoft/CastelluccioSVP17
+10.1145/3106237.3106253,Automatic inference of code transforms for patch generation,Fan Long; Peter Amidon; Martin C. Rinard,727-739,Research Papers,conf/sigsoft/LongAR17
+10.1145/3106237.3106262,A feasibility study of using automated program repair for introductory programming assignments,Jooyong Yi; Umair Z. Ahmed; Amey Karkare; Shin Hwei Tan; Abhik Roychoudhury,740-751,Research Papers,conf/sigsoft/YiAKTR17
+10.1145/3106237.3106300,Automatically diagnosing and repairing error handling bugs in C,Yuchi Tian; Baishakhi Ray,752-762,Research Papers,conf/sigsoft/TianR17
+10.1145/3106237.3106290,Are deep neural networks the best choice for modeling source code?,Vincent J. Hellendoorn; Premkumar T. Devanbu,763-773,Research Papers,conf/sigsoft/HellendoornD17
+10.1145/3106237.3106293,Understanding the impact of support for iteration on code search,Lee Martie; André van der Hoek; Thomas Kwak,774-785,Research Papers,conf/sigsoft/MartieHK17
+10.1145/3106237.3106291,LAMP: data provenance for graph based machine learning algorithms through derivative computation,Shiqing Ma; Yousra Aafer; Zhaogui Xu; Wen-Chuan Lee; Juan Zhai; Yingqi Liu; Xiangyu Zhang,786-797,Research Papers,conf/sigsoft/MaAXLZLZ17
+10.1145/3106237.3106276,More accurate recommendations for method-level changes,Georg Dotzler; Marius Kamp; Patrick Kreutzer; Michael Philippsen,798-808,Research Papers,conf/sigsoft/DotzlerKKP17
+10.1145/3106237.3106297,Regression test selection across JVM boundaries,Ahmet Çelik; Marko Vasic; Aleksandar Milicevic; Milos Gligoric,809-820,Research Papers,conf/sigsoft/CelikVMG17
+10.1145/3106237.3106288,Measuring the cost of regression testing in practice: a study of Java projects using continuous integration,Adriaan Labuschagne; Laura Inozemtseva; Reid Holmes,821-830,Research Papers,conf/sigsoft/LabuschagneIH17
+10.1145/3106237.3106274,Better test cases for better automated program repair,Jinqiu Yang; Alexey Zhikhartsev; Yuefei Liu; Lin Tan,831-841,Research Papers,conf/sigsoft/YangZLT17

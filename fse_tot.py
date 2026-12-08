@@ -4,17 +4,25 @@
 FSE 2027 Test-of-Time Award helper  (backup pipeline)
 =====================================================
 
-Steps (each one caches what it downloads, so re-running is cheap and resumable):
+Online 'all' starts a new collection in runs/<run-id>/. Use --resume-run DIR
+to continue a specific run. Individual legacy steps use the project directories.
 
-  papers      FSE 2017 "Research Papers" from DBLP
-  citations   citation counts: Google Scholar + OpenAlex + Semantic Scholar + Crossref
-  candidates  top-N papers by citations, with all their authors + affiliations
-  pc          ICSE/FSE/ASE research-track PC members of the last three years (conf.researchr.org)
-  committee   10-15 mid-career/senior PC members without conflicts with candidate authors
-  all         everything above, in order
+  papers      FSE 2017 "Research Papers" from DBLP                      -> papers.csv
+  citations   Google Scholar + OpenAlex + Semantic Scholar + Crossref   -> citations.csv
+  candidates  top-N papers + backups per citation source               -> candidates.csv
+  pc          ICSE/FSE/ASE research-track PC members (conf.researchr.org) -> pc_members.csv
+  committee   authors of the candidate papers, conflict checks, 10-15 mid-career/senior
+              PC members                                               -> committee_shortlist.csv, report.md
+  all         everything above, in order (a test of the whole pipeline)
 
-Google Scholar uses your normal browser with count entry or saved-HTML import.
-The default workflow uses the Python 3.8+ standard library (see README.md).
+Each step reads the CSV the previous one wrote in output/, so you can edit a CSV between steps.
+
+Set google_scholar.provider in config.json to 'profiles-100' or 'profiles' for
+API-free public profile lookups (100 or 20 entries), or 'serpapi' for live results
+using google_scholar.serpapi_key. None of these providers opens a browser.
+--gs-browser = enter counts yourself; --gs-direct = plain HTTP requests.
+--gs-live = explicitly require live Scholar counts through SerpApi.
+Everything else uses only the Python 3.8+ standard library (see README.md).
 
     python3 fse_tot.py all
     python3 fse_tot.py citations --gs-top 30      # only query Google Scholar for the 30 best papers
@@ -32,6 +40,7 @@ import math
 import os
 import random
 import re
+import shlex
 import shutil
 import ssl
 import subprocess
@@ -62,7 +71,8 @@ DEFAULT_CONFIG = {
     "dblp_section_regex": r"research\s+papers",
     "expected_paper_count": 72,          # FSE 2017 accepted 72 research papers; only used for a sanity warning
     "top_n": 10,
-    "rank_by": "auto",                   # auto | gs | openalex | s2 | crossref | max
+    "paper_reserve_size": 10,            # additional papers after each source's top_n
+    "rank_by": "gs",                     # gs | openalex | s2 | crossref | max (source of the primary ranking)
     "pc_conferences": ["icse", "fse", "ase"],
     "pc_years": [2024, 2025, 2026],
     # Explicit committee pages (full URLs). If a "conf-year" key is present, auto-discovery is skipped for it.
@@ -79,6 +89,13 @@ DEFAULT_CONFIG = {
     "core_venue_prefixes": ["conf/icse/", "conf/sigsoft/", "conf/kbse/", "conf/issta/",
                             "journals/tse/", "journals/tosem/", "journals/pacmse/", "journals/ese/"],
     "gs_delay_seconds": [12, 25],        # random pause between Google Scholar queries
+    "google_scholar": None,              # optional block with provider and serpapi_key; absent = legacy mode
+    "gs_profile_reuse_hours": 72,        # profile pages other runs saved this recently are reused; 0 = never
+    # Automatic Scholar collection (scholar_browser.collect_automatic):
+    "gs_browser_channels": ["chrome", "msedge", "chromium"],   # browsers to try, in order
+    "gs_browser_headless": False,        # False = visible window, so a verification page can be seen and answered
+    "gs_verification_wait_seconds": 300, # time to answer a verification in that window; 0 = stop at once
+    "gs_browser_profile_dir": "",        # default: a per-user cache folder outside this project
 }
 
 
@@ -95,6 +112,39 @@ def load_config():
 CFG = load_config()
 OFFLINE = False
 REFRESH = False
+RUN_DIR = None
+SCHOLAR_PROFILE_PAGE_SIZES = {"profiles": 20, "profiles-100": 100}
+
+
+def serpapi_key():
+    settings = CFG.get("google_scholar") or {}
+    key = settings.get("serpapi_key", "")
+    return key.strip() or os.environ.get("SERPAPI_KEY", "").strip()
+
+
+def select_scholar_provider(args, parser, *, citation_step):
+    """Resolve the config once before creating a run, keeping explicit legacy flags."""
+    if not citation_step and not getattr(args, "gs_live", False):
+        return
+    settings = CFG.get("google_scholar")
+    if settings is not None:
+        if not isinstance(settings, dict):
+            parser.error("google_scholar in config.json must be an object.")
+        provider = settings.get("provider", "profiles-100")
+        if provider not in (*SCHOLAR_PROFILE_PAGE_SIZES, "serpapi"):
+            parser.error('google_scholar.provider in config.json must be "profiles-100", "profiles", or "serpapi".')
+        if not isinstance(settings.get("serpapi_key", ""), str):
+            parser.error("google_scholar.serpapi_key in config.json must be a string.")
+        overrides = ("no_gs", "gs_browser", "gs_direct", "gs_live")
+        if citation_step and not args.offline and not any(getattr(args, option, False) for option in overrides):
+            args.gs_profile_page_size = SCHOLAR_PROFILE_PAGE_SIZES.get(provider)
+            args.gs_profiles = args.gs_profile_page_size is not None
+            args.gs_live = provider == "serpapi"
+    if getattr(args, "gs_live", False):
+        if args.offline or args.gs_top or not citation_step:
+            parser.error("SerpApi requires an online citation collection with no --gs-top limit.")
+        if not serpapi_key():
+            parser.error("SerpApi requires google_scholar.serpapi_key in config.json or SERPAPI_KEY in your environment.")
 
 
 def log(*a):
@@ -171,7 +221,8 @@ BROWSER_UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.3
               "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
 _last_hit = {}
 HOST_DELAY = {"dblp.org": 1.5, "api.semanticscholar.org": 3.0, "conf.researchr.org": 1.0,
-              "api.openalex.org": 0.3, "api.crossref.org": 0.3, "serpapi.com": 1.0}
+              "api.openalex.org": 0.3, "api.crossref.org": 0.3, "serpapi.com": 1.0,
+              "sparql.dblp.org": 1.5}
 
 
 class FetchError(Exception):
@@ -274,39 +325,126 @@ def manual_file(*names):
 # --------------------------------------------------------------------------- #
 # CSV / JSON output helpers
 # --------------------------------------------------------------------------- #
-def write_csv(name, rows, fields):
+CITATION_SOURCES = ("gs", "openalex", "s2", "crossref")
+INT_COLUMNS = {"rank", "n_pages", "n_services", "gs_profile_page_size", *CITATION_SOURCES,
+               *("rank_" + s for s in CITATION_SOURCES), *("collected_" + s for s in CITATION_SOURCES)}
+LIST_COLUMNS = {"shortlist_sources", "backup_sources", "manual_sources", "services", "roles", "all_affiliations"}
+
+
+def write_csv(name, rows, fields, *, quiet=False):
+    """Replace output/<name> in one step, so an interrupted run never leaves half a file."""
     os.makedirs(OUT_DIR, exist_ok=True)
     path = os.path.join(OUT_DIR, name)
-    with open(path, "w", newline="", encoding="utf-8-sig") as f:      # BOM so Excel opens UTF-8 correctly
-        w = csv.DictWriter(f, fieldnames=fields, extrasaction="ignore")
-        w.writeheader()
-        for r in rows:
-            w.writerow({k: ("; ".join(map(str, v)) if isinstance(v, (list, tuple, set)) else v)
-                        for k, v in r.items()})
-    log("   wrote", os.path.relpath(path, HERE), "(%d rows)" % len(rows))
-    return path
-
-
-def save_json(name, obj):
-    os.makedirs(OUT_DIR, exist_ok=True)
     fd, temporary = tempfile.mkstemp(prefix="." + name, dir=OUT_DIR)
     try:
-        with os.fdopen(fd, "w", encoding="utf-8") as f:
-            json.dump(obj, f, ensure_ascii=False, indent=1)
+        with os.fdopen(fd, "w", newline="", encoding="utf-8-sig") as f:   # BOM so Excel opens UTF-8 correctly
+            w = csv.DictWriter(f, fieldnames=fields, extrasaction="ignore")
+            w.writeheader()
+            for r in rows:
+                w.writerow({k: ("; ".join(map(str, v)) if isinstance(v, (list, tuple, set)) else v)
+                            for k, v in r.items()})
             f.flush()
             os.fsync(f.fileno())
-        os.replace(temporary, os.path.join(OUT_DIR, name))
+        os.replace(temporary, path)
     finally:
         if os.path.exists(temporary):
             os.unlink(temporary)
+    if not quiet:
+        log("   wrote", os.path.relpath(path, HERE), "(%d rows)" % len(rows))
+    return path
 
 
-def load_json(name, needed_step):
+def _cell_int(value):
+    """'543', '1,234' and Excel's '543.0' are counts; a blank or anything else is a missing value."""
+    try:
+        number = float((value or "").replace(",", "").strip())
+    except ValueError:
+        return None
+    return int(number) if number == int(number) else None
+
+
+def read_csv(name, needed_step=""):
+    """Rows of output/<name> with numbers and lists restored. The steps hand data to each other
+    only through these files, so an edit made in a spreadsheet is what the next step uses."""
     path = os.path.join(OUT_DIR, name)
     if not os.path.exists(path):
-        sys.exit("Missing %s - run `python3 fse_tot.py %s` first." % (name, needed_step))
-    with open(path, encoding="utf-8") as f:
-        return json.load(f)
+        if needed_step:
+            sys.exit("Missing %s - run `python3 fse_tot.py %s` first." % (name, needed_step))
+        return None
+    rows = []
+    with open(path, encoding="utf-8-sig", newline="") as f:
+        for row in csv.DictReader(f):
+            item = {}
+            for key, value in row.items():
+                if key is None:
+                    continue
+                value = (value or "").strip()
+                item[key] = (_cell_int(value) if key in INT_COLUMNS else
+                             [x.strip() for x in value.split(";") if x.strip()] if key in LIST_COLUMNS else value)
+            if any(v not in ("", None, []) for v in item.values()):
+                rows.append(item)
+    return rows
+
+
+def _split(cell, separator=";"):
+    return [x.strip() for x in (cell or "").split(separator)] if (cell or "").strip() else []
+
+
+def paper_rows(papers):
+    """Papers as flat CSV rows: nested authors and OpenAlex authorships become aligned '; ' lists."""
+    rows = []
+    for p in papers:
+        oa = p.get("openalex_authorships") or []
+        row = dict(p, authors="; ".join(a["name"] for a in p["authors"]),
+                   author_pids="; ".join(a.get("pid") or "" for a in p["authors"]),
+                   author_dblp_names="; ".join(a.get("dblp_name") or "" for a in p["authors"]),
+                   openalex_authors="; ".join(a.get("name") or "" for a in oa),
+                   openalex_author_ids="; ".join(a.get("id") or "" for a in oa),
+                   openalex_institutions="; ".join(" | ".join(i for i in a.get("institutions") or [] if i)
+                                                   for a in oa))
+        evidence = p.get("gs_profile_evidence")
+        if isinstance(evidence, list):
+            row["gs_profile_evidence"] = "; ".join(
+                "%s: %s" % (e.get("profile_name") or e.get("profile_url", "?"),
+                            e["count"] if _has_count(e.get("count")) else "?") for e in evidence)
+        manual = p.get("manual_sources") or []
+        for source in CITATION_SOURCES:      # what the script itself collected, to tell your edits apart
+            row["collected_" + source] = p.get("collected_" + source) if source in manual else p.get(source)
+        rows.append(row)
+    return rows
+
+
+def papers_from_rows(rows):
+    papers = []
+    for row in rows:
+        p = dict(row)
+        names = [n for n in _split(row.get("authors")) if n]
+        pids = _split(row.get("author_pids"))
+        dblp_names = _split(row.get("author_dblp_names"))      # DBLP's own spelling, e.g. "Wei Li 0001"
+        p["authors"] = [{"name": n, "dblp_name": dblp_names[i] if i < len(dblp_names) else "",
+                         "pid": pids[i] if i < len(pids) else ""} for i, n in enumerate(names)]
+        oa_names, ids, insts = (_split(row.get(k)) for k in
+                                ("openalex_authors", "openalex_author_ids", "openalex_institutions"))
+        p["openalex_authorships"] = [
+            {"name": n, "id": ids[i] if i < len(ids) else "",
+             "institutions": [x for x in _split(insts[i], "|") if x] if i < len(insts) else []}
+            for i, n in enumerate(oa_names)]
+        for key in ("author_pids", "author_dblp_names", "openalex_authors", "openalex_author_ids", "openalex_institutions"):
+            p.pop(key, None)
+        papers.append(p)
+    return papers
+
+
+PAPER_FIELDS = ["title", "authors", "author_pids", "author_dblp_names", "doi", "pages", "n_pages", "year", "section", "dblp_key",
+                "proceedings_source", "bibliography_source", "membership_source"]
+
+
+def save_papers(papers):
+    return write_csv("papers.csv", paper_rows(papers), PAPER_FIELDS)
+
+
+def load_papers():
+    return papers_from_rows(read_csv("papers.csv", "papers"))
 
 
 # --------------------------------------------------------------------------- #
@@ -416,46 +554,70 @@ def archived_proceedings(toc):
 
 def step_papers(args):
     log("[1/5] FSE 2017 research papers from DBLP")
-    if not REFRESH and os.path.exists(os.path.join(OUT_DIR, "papers.json")):
-        papers = load_json("papers.json", "papers")
+    if not REFRESH and os.path.exists(os.path.join(OUT_DIR, "papers.csv")):
+        papers = load_papers()
         if papers:
-            log("   reusing output/papers.json (%d papers)" % len(papers))
+            log("   reusing output/papers.csv (%d papers)" % len(papers))
             return papers
     toc, sec = CFG["dblp_toc"], CFG["dblp_section_regex"]
     base = os.path.basename(toc)
+    def parse_page(text):
+        is_xml = text.lstrip().startswith("<?xml") or "<dblpcites" in text or "<bht" in text[:500]
+        records, headers = (parse_toc_xml if is_xml else parse_toc_html)(text, sec)
+        records = [p for p in records if p["title"] and p["authors"]]
+        if not records:
+            raise ValueError("No papers for /%s/. Page headings: %s" % (sec, ", ".join(headers) or "(none)"))
+        expected = CFG.get("expected_paper_count")
+        if RUN_DIR and expected and (len(records) != expected or len({p["doi"] for p in records if p["doi"]}) != expected):
+            raise ValueError("Expected %d distinct paper DOIs" % expected)
+        return records
+
     path, text = manual_file("dblp_%s.xml" % base, "dblp_%s.html" % base)
     if path:
         log("   using manual file", path)
-    else:
+        source = path
         try:
-            text = fetch("https://dblp.org/%s.xml" % toc, bad=_not_dblp)
-        except FetchError as e:
-            log("   XML failed (%s); trying the HTML page" % e)
+            papers = parse_page(text)
+        except (ET.ParseError, ValueError) as e:
+            sys.exit("Invalid proceedings file %s: %s" % (path, e))
+    else:
+        for suffix, headers in (("xml", {}), ("html", {"User-Agent": BROWSER_UA})):
+            source = "https://dblp.org/%s.%s" % (toc, suffix)
             try:
-                text = fetch("https://dblp.org/%s.html" % toc, headers={"User-Agent": BROWSER_UA}, bad=_not_dblp)
-            except FetchError as e2:
-                path, text = archived_proceedings(toc)
-                if not path:
-                    sys.exit("Could not download the DBLP page (%s).\nFallback: open https://dblp.org/%s.html in your "
-                             "browser, 'Save page as' (HTML only) to manual/dblp_%s.html and re-run." % (e2, toc, base))
-                log("   HTML failed (%s); using archived DBLP proceedings from %s" % (e2, path))
-    is_xml = text.lstrip().startswith("<?xml") or "<dblpcites" in text or "<bht" in text[:500]
-    papers, headers = (parse_toc_xml if is_xml else parse_toc_html)(text, sec)
-    papers = [p for p in papers if p["title"] and p["authors"]]
-    if not papers:
-        sys.exit("No papers found under a header matching /%s/. Headers on the page:\n  %s\n"
-                 "Adjust dblp_section_regex in config.json." % (sec, "\n  ".join(headers) or "(none)"))
+                papers = parse_page(fetch(source, headers=headers, bad=_not_dblp))
+                break
+            except (FetchError, ET.ParseError, ValueError) as e:
+                log("   DBLP %s unavailable: %s" % (suffix.upper(), e))
+        else:
+            if OFFLINE and RUN_DIR is None:
+                source, text = archived_proceedings(toc)
+                if not source:
+                    sys.exit("No saved proceedings available offline.")
+                papers = parse_page(text)
+            elif not OFFLINE and toc == "db/conf/sigsoft/fse2017" and re.search(sec, "Research Papers", re.I):
+                from live_proceedings import collect_live, PROGRAM_URL
+                log("   Querying the live conference research-track program:", PROGRAM_URL)
+                try:
+                    papers = collect_live(fetch, sec)
+                except (FetchError, ValueError) as e:
+                    sys.exit("Live proceedings collection failed: %s\nTo supply a new download, save "
+                             "https://dblp.org/%s.html from your browser to %s."
+                             % (e, toc, os.path.join(MANUAL_DIR, "dblp_%s.html" % base)))
+                source = PROGRAM_URL
+            else:
+                sys.exit("Could not obtain proceedings for " + toc)
+    log("   Proceedings source:", source)
     exp = CFG.get("expected_paper_count")
     if exp and len(papers) != exp:
         log("   WARNING: found %d papers, expected %d - check output/papers.csv" % (len(papers), exp))
     for p in papers:
+        p["proceedings_source"] = source
+        p.setdefault("bibliography_source", source)
         p["n_pages"] = ""
         m = re.match(r"(\d+)-(\d+)$", p["pages"])
         if m:
             p["n_pages"] = int(m.group(2)) - int(m.group(1)) + 1
-    save_json("papers.json", papers)
-    write_csv("papers.csv", [dict(p, authors=[a["name"] for a in p["authors"]]) for p in papers],
-              ["title", "authors", "doi", "pages", "n_pages", "section", "dblp_key"])
+    save_papers(papers)
     return papers
 
 
@@ -528,8 +690,10 @@ class ScholarBlocked(Exception):
     pass
 
 
-def gs_search_url(title):
-    return "https://scholar.google.com/scholar?hl=en&as_sdt=0,5&q=" + urllib.parse.quote('"%s"' % title)
+def gs_search_url(title, exact=True):
+    """Scholar search for a title; `exact` searches it as a quoted phrase."""
+    return ("https://scholar.google.com/scholar?hl=en&as_sdt=0,5&q="
+            + urllib.parse.quote('"%s"' % title if exact else title))
 
 
 def _gs_parse(page, title):
@@ -595,43 +759,54 @@ def gs_lookup(title, *, use_cache=True):
     return cites, ("scholar" if cites is not None else "scholar:not_found")
 
 
-def read_manual_gs():
-    """manual/gs_citations.csv with columns doi (or title) and gs_citations overrides everything else."""
-    path = os.path.join(MANUAL_DIR, "gs_citations.csv")
-    out = {}
-    if os.path.exists(path):
-        with open(path, encoding="utf-8-sig", newline="") as f:
-            for row in csv.DictReader(f):
-                v = (row.get("gs_citations") or "").replace(",", "").strip()
-                if v.isdigit():
-                    out[(row.get("doi") or "").strip().lower() or norm_title(row.get("title", ""))] = int(v)
-        log("   manual/gs_citations.csv: %d values" % len(out))
-    return out
-
-
 def _alt(p):
     vals = [p.get(k) for k in ("openalex", "s2", "crossref") if isinstance(p.get(k), int)]
     return max(vals) if vals else -1
 
 
-def rank_papers(papers, top_n):
-    mode = CFG["rank_by"]
+RANK_LABELS = {"gs": "Google Scholar", "openalex": "OpenAlex", "s2": "Semantic Scholar", "crossref": "Crossref",
+               "max": "the maximum of OpenAlex / Semantic Scholar / Crossref"}
+
+
+def rank_source(rank_by=None):
+    """The source of the primary ranking. It is always chosen explicitly; nothing switches it at run time."""
+    mode = rank_by or CFG.get("rank_by")
+    if not isinstance(mode, str) or mode not in RANK_LABELS:
+        raise ValueError('rank_by in config.json must be "gs", "openalex", "s2", "crossref", or "max" (found %r).%s'
+                         % (mode, ' "auto" was removed; "gs" is the default.' if mode == "auto" else ""))
+    return mode
+
+
+def check_config():
+    """Stop before any download or run directory when config.json holds a value the pipeline cannot use."""
+    try:
+        rank_source()
+    except ValueError as e:
+        sys.exit("config.json: %s" % e)
+
+
+def _has_count(value):
+    return type(value) is int and value >= 0
+
+
+def _counted(p, mode):
+    return _alt(p) >= 0 if mode == "max" else _has_count(p.get(mode))
+
+
+def rank_papers(papers, *, rank_by=None):
+    mode = rank_source(rank_by)
     have_gs = [p for p in papers if isinstance(p.get("gs"), int)]
+    missing = sum(not _counted(p, mode) for p in papers)
+    profiles = any(p.get("gs_profile_status") for p in papers)
     note = ""
-    if mode == "auto":
-        by_alt = sorted(papers, key=_alt, reverse=True)
-        if len(have_gs) == len(papers):
-            mode = "gs"
-        elif len(have_gs) >= top_n and all(isinstance(p.get("gs"), int) for p in by_alt[:2 * top_n]):
-            mode = "gs"
-            note = ("Google Scholar counts are available for the %d best papers by the other sources (%d of %d "
-                    "papers overall); papers without a Scholar count are ranked below them."
-                    % (2 * top_n, len(have_gs), len(papers)))
-        else:
-            mode = "max"
-            note = ("Google Scholar counts are incomplete (%d of %d papers) - ranking uses the maximum of "
-                    "OpenAlex / Semantic Scholar / Crossref instead. Fill manual/gs_citations.csv or re-run "
-                    "`citations` later, then re-run `candidates`." % (len(have_gs), len(papers)))
+    if profiles:
+        note = "Public Google Scholar profiles verified %d of %d paper counts. " % (
+            sum(p.get("gs_source") == "scholar:profile" for p in have_gs), len(papers))
+    if profiles or missing:
+        note += "Ranking uses %s." % RANK_LABELS[mode]
+    if missing:
+        note += (" %d of %d papers have no count for this ranking; they are ranked below papers with counts "
+                 "and are left out of the primary top list." % (missing, len(papers)))
     keyf = {"gs": lambda p: (p["gs"] if isinstance(p.get("gs"), int) else -1, _alt(p)),
             "openalex": lambda p: (p.get("openalex") if isinstance(p.get("openalex"), int) else -1, _alt(p)),
             "s2": lambda p: (p.get("s2") if isinstance(p.get("s2"), int) else -1, _alt(p)),
@@ -643,49 +818,169 @@ def rank_papers(papers, top_n):
     return ranked, mode, note
 
 
-CIT_FIELDS = ["rank", "title", "authors", "gs", "gs_source", "openalex", "s2", "crossref", "doi", "pages",
-              "gs_url", "dblp_key", "gs_matched_title", "gs_matched_authors", "gs_cited_by_url", "gs_retrieved_at",
-              "gs_collection_method"]
+CIT_FIELDS = ["rank", "title", "authors", "gs", "gs_source", "openalex", "s2", "crossref", "manual_sources",
+              "doi", "pages", "gs_url", "dblp_key", "gs_matched_title", "gs_matched_authors", "gs_cited_by_url",
+              "gs_retrieved_at", "gs_collection_method", "gs_profile_status", "gs_profile_url",
+              "gs_profile_page_size", "gs_profile_evidence",
+              # carried along so that the next step needs no other file
+              "author_pids", "author_dblp_names", "n_pages", "year", "section", "proceedings_source", "bibliography_source",
+              "membership_source", "openalex_authors", "openalex_author_ids", "openalex_institutions",
+              *("collected_" + source for source in CITATION_SOURCES)]
+LIVE_GS_METHOD = "serpapi:live"
+PROFILE_GS_METHOD = "profile:first-page"
 
 
-def _has_count(value):
-    return type(value) is int and value >= 0
+def profile_gs_method(page_size):
+    return PROFILE_GS_METHOD if page_size == 20 else "%s:%d" % (PROFILE_GS_METHOD, page_size)
+
+
+def _has_live_gs(paper):
+    return (_has_count(paper.get("gs")) and paper.get("gs_source") == "serpapi"
+            and paper.get("gs_collection_method") == LIVE_GS_METHOD)
 
 
 def _citation_key(paper):
     return (paper.get("doi") or "").strip().lower() or paper.get("dblp_key") or norm_title(paper["title"])
 
 
-def _citation_checkpoint(papers):
-    ranked, mode, note = rank_papers(papers, CFG["top_n"])
-    save_json("citations.json", {"rank_mode": mode, "note": note, "papers": ranked,
-                                 "retrieved": time.strftime("%Y-%m-%d")})
+SOURCE_RANK_FIELDS = ["rank_" + source for source in CITATION_SOURCES]
+CANDIDATE_FIELDS = (CIT_FIELDS[:1] + ["status", "main_list"] + CIT_FIELDS[1:8] + SOURCE_RANK_FIELDS
+                    + ["shortlist_sources", "backup_sources"] + CIT_FIELDS[8:])
+
+
+def save_citations(papers, *, quiet=False):
+    return write_csv("citations.csv", paper_rows(papers), CIT_FIELDS, quiet=quiet)
+
+
+def load_citations(needed_step="citations", *, live=None):
+    """-> (papers, live). A count cell that differs from what the script collected is your edit: it is used,
+    kept on later runs and listed in manual_sources. A blank cell changes nothing. Live SerpApi counts must
+    all be live, so there an edited Scholar cell is ignored."""
+    rows = read_csv("citations.csv", needed_step)
+    if rows is None:
+        return None, bool(live)
+    papers = papers_from_rows(rows)
+    if live is None:
+        live = any(p.get("gs_collection_method") == LIVE_GS_METHOD for p in papers)
+    for p in papers:
+        p["manual_sources"] = []
+        for source in CITATION_SOURCES:
+            value, collected = p.get(source), p.get("collected_" + source)
+            collected = collected if _has_count(collected) else None
+            p["collected_" + source] = collected
+            if not _has_count(value) or (live and source == "gs"):
+                p[source] = collected
+            elif value != collected:
+                p["manual_sources"].append(source)
+        if "gs" in p["manual_sources"]:
+            p["gs_source"] = "manual"
+        elif p.get("gs_source") == "manual":
+            p["gs_source"] = ""
+    return papers, live
+
+
+def select_candidate_papers(papers, top_n, backup_n, *, rank_by=None):
+    """Keep source-specific lists and a deduplicated pool for conflict checks.
+
+    `rank` remains the primary ranking; rank_<source> is blank without a count.
+    A shortlist place in any source takes precedence over a backup place.
+    """
+    for name, value, minimum in (("top_n", top_n, 1), ("paper_reserve_size", backup_n, 0)):
+        if type(value) is not int or value < minimum:
+            raise ValueError("%s must be an integer >= %d" % (name, minimum))
+    ranked, mode, note = rank_papers([dict(p) for p in papers], rank_by=rank_by)
+    by_key = {_citation_key(p): p for p in ranked}
+    for p in ranked:
+        p.update({field: None for field in SOURCE_RANK_FIELDS})
+        p.update(status="", main_list="", shortlist_sources=[], backup_sources=[])
+    rankings = {}
+    for source in CITATION_SOURCES:
+        # rank_papers writes `rank`, so rank copies to preserve the primary rank.
+        available = [dict(p) for p in papers if _has_count(p.get(source))]
+        ordered, _, _ = rank_papers(available, rank_by=source)
+        ordered = [by_key[_citation_key(p)] for p in ordered]
+        for i, p in enumerate(ordered, 1):
+            p["rank_" + source] = i
+        rankings[source] = {"available_count": len(ordered), "top": ordered[:top_n],
+                            "backup": ordered[top_n:top_n + backup_n]}
+    primary = [p for p in ranked if _counted(p, mode)]
+    top = primary[:top_n]
+    for p in top:
+        p["main_list"] = "yes"
+    selections = dict(rankings)
+    if mode == "max":
+        selections[mode] = {"top": top, "backup": primary[top_n:top_n + backup_n]}
+    for source, selection in selections.items():
+        for status, field in (("top", "shortlist_sources"), ("backup", "backup_sources")):
+            for p in selection[status]:
+                p[field].append(source)
+    shortlist = [p for p in ranked if p["shortlist_sources"]]
+    backup = [p for p in ranked if p["backup_sources"] and not p["shortlist_sources"]]
+    for p in shortlist:
+        p["status"] = "SHORTLIST"
+    for p in backup:
+        p["status"] = "BACKUP"
+    return {"rank_mode": mode, "note": note, "top_n": top_n, "paper_reserve_size": backup_n,
+            "top": top, "shortlist": shortlist, "backup": backup,
+            "pool": shortlist + backup, "rankings": rankings}
+
+
+def _citation_checkpoint(papers, *, live=False, quiet=True):
+    ranked, mode, note = rank_papers(papers, rank_by="gs" if live else None)
+    if live:
+        have = sum(_has_live_gs(p) for p in papers)
+        if have < len(papers):
+            mode = "incomplete"
+            note = "Live Google Scholar counts are incomplete (%d of %d). No candidate ranking was generated." % (
+                have, len(papers))
+            for paper in ranked:
+                paper["rank"] = None
+    save_citations(ranked, quiet=quiet)
     return ranked, mode, note
 
 
 def step_citations(args):
+    live = getattr(args, "gs_live", False)
+    profiles = getattr(args, "gs_profiles", False)
+    profile_page_size = getattr(args, "gs_profile_page_size", None) or 20
     explicit_browser = getattr(args, "gs_browser", False)
     if explicit_browser and (OFFLINE or args.no_gs):
         sys.exit("--gs-browser requires online mode and cannot be combined with --no-gs.")
-    browser_mode = not (args.no_gs or OFFLINE) and not getattr(args, "gs_direct", False)
-    papers = load_json("papers.json", "papers")
-    previous_path = os.path.join(OUT_DIR, "citations.json")
-    has_previous = os.path.exists(previous_path)
-    previous = load_json("citations.json", "citations").get("papers", []) if has_previous else []
+    browser_mode = explicit_browser
+    papers = load_papers()
+    has_previous = os.path.exists(os.path.join(OUT_DIR, "citations.csv"))
+    previous = load_citations("", live=live)[0] if has_previous else []
     previous = {_citation_key(p): p for p in previous}
     log("[2/5] Citation counts for %d papers (%s)" %
         (len(papers), "refreshing; preserving saved values if requests fail" if REFRESH else
          "resuming saved results" if has_previous else "new run"))
+    profile_fields = ("gs_profile_status", "gs_profile_url", "gs_profile_evidence", "gs_profile_page_size")
     provenance = ("gs_matched_title", "gs_matched_authors", "gs_cited_by_url", "gs_retrieved_at", "gs_collection_method")
     for p in papers:
         old = previous.get(_citation_key(p), {})
+        p["manual_sources"] = list(old.get("manual_sources", []))      # counts you typed into citations.csv
         for field in ("openalex", "s2", "crossref", "gs"):
             p[field] = old.get(field) if _has_count(old.get(field)) else None
+            p["collected_" + field] = old.get("collected_" + field)
+        same_provider = "gs" in p["manual_sources"] or (
+            (not live or _has_live_gs(old)) and (not profiles or
+             old.get("gs_collection_method") == profile_gs_method(profile_page_size)))
+        if not same_provider:
+            p["gs"] = None
         p["openalex_authorships"] = old.get("openalex_authorships", [])
         p["gs_source"] = old.get("gs_source", "") if _has_count(p["gs"]) else ""
-        p["gs_url"] = old.get("gs_url") or gs_search_url(p["title"])
+        p["gs_url"] = (old.get("gs_url") if same_provider else "") or gs_search_url(p["title"])
         for field in provenance:
             p[field] = old.get(field, "") if _has_count(p["gs"]) else ""
+        if not live and (not profiles or (old.get("gs_profile_page_size") or 20) == profile_page_size):
+            for field in profile_fields:
+                if old.get(field) not in (None, "", []):
+                    p[field] = old[field]
+        if profiles and not p.get("gs_profile_status"):
+            p["gs_profile_status"] = "pending"
+
+    def checkpoint():
+        return _citation_checkpoint(papers, live=live)
 
     # On resume, missing values must be retried online, not replayed from a
     # cached null / not-found response. Offline mode may only use existing cache.
@@ -693,7 +988,8 @@ def step_citations(args):
     for source, label, lookup in (("openalex", "OpenAlex", openalex_works),
                                    ("s2", "Semantic Scholar", s2_counts),
                                    ("crossref", "Crossref", crossref_counts)):
-        pending = [p for p in papers if p["doi"] and (REFRESH or not _has_count(p[source]))]
+        pending = [p for p in papers if p["doi"] and source not in p["manual_sources"]
+                   and (REFRESH or not _has_count(p[source]))]
         log("   %s: %d saved; %d to %s" %
             (label, sum(_has_count(p[source]) for p in papers), len(pending),
              "refresh" if REFRESH else "retry/fill"))
@@ -712,21 +1008,15 @@ def step_citations(args):
                          "institutions": [i.get("display_name", "") for i in a.get("institutions", [])]}
                         for a in record.get("authorships", [])]
         log("   %s: %d/%d" % (label, sum(_has_count(p[source]) for p in papers), len(papers)))
-        _citation_checkpoint(papers)
+        checkpoint()
 
-    manual = read_manual_gs()
-    from scholar_browser import collect, load_records, paper_key
+    from scholar_browser import BrowserUnavailable, collect, collect_automatic, load_records, paper_key
 
     def apply_saved_scholar(records):
         for p in papers:
-            mv = manual.get(p["doi"]) if p["doi"] else None
-            if mv is None:
-                mv = manual.get(norm_title(p["title"]))
-            if mv is not None:
-                p["gs"], p["gs_source"] = mv, "manual"
-                for field in provenance:
-                    p[field] = ""
-            elif paper_key(p) in records:
+            if "gs" in p["manual_sources"]:
+                continue
+            if paper_key(p) in records:
                 record = records[paper_key(p)]
                 p["gs"], p["gs_source"] = record["gs"], "scholar:browser"
                 p["gs_matched_title"] = record["matched_title"]
@@ -735,27 +1025,27 @@ def step_citations(args):
                 p["gs_retrieved_at"] = record["retrieved_at"]
                 p["gs_collection_method"] = record.get("collection_method", "playwright:reviewed")
                 p["gs_url"] = record.get("search_url") or p["gs_url"]
+                for field in profile_fields:
+                    p.pop(field, None)
 
-    try:
-        apply_saved_scholar(load_records())
-    except ValueError as e:
-        sys.exit(str(e))
+    if not (live or profiles):
+        try:
+            apply_saved_scholar(load_records())
+        except ValueError as e:
+            sys.exit(str(e))
     order = sorted(papers, key=_alt, reverse=True)
     selected = order if not args.gs_top else order[:args.gs_top]
     todo = [p for p in selected if p["gs_source"] != "manual"
             and (REFRESH or not _has_count(p["gs"]))]
     log("   Scholar: %d/%d saved; %d pending in selected papers" %
         (sum(_has_count(p["gs"]) for p in papers), len(papers), len(todo)))
-    _citation_checkpoint(papers)
+    checkpoint()
     problem = None
-    if browser_mode and todo:
-        try:
-            apply_saved_scholar(collect(todo, refresh=REFRESH))
-        except (RuntimeError, ValueError) as e:
-            problem = str(e)
-            # Browser may have stopped after accepting some papers.
-            apply_saved_scholar(load_records())
-    elif not (args.no_gs or OFFLINE):
+    resume = ("python3 fse_tot.py all --resume-run " + shlex.quote(RUN_DIR)) if RUN_DIR else "the same command"
+    if live and RUN_DIR:
+        resume += " --gs-live"
+
+    def direct_scholar():
         for n, p in enumerate(todo, 1):
             try:
                 count, source = gs_lookup(p["title"], use_cache=use_cache)
@@ -763,23 +1053,86 @@ def step_citations(args):
                     p["gs"], p["gs_source"] = count, source
                     for field in provenance:
                         p[field] = ""
-                    _citation_checkpoint(papers)
+                    for field in profile_fields:
+                        p.pop(field, None)
+                    checkpoint()
                 log("   Scholar %d/%d: %s  <- %s" % (n, len(todo), count, p["title"][:60]))
             except ScholarBlocked as e:
-                log("   Google Scholar blocked us (%s). Saved counts retained; rerun without --gs-direct for browser review." % e)
+                log("   Google Scholar refused the direct request (%s). Saved counts are kept." % e)
                 break
             except (FetchError, ValueError) as e:
                 log("   Scholar lookup failed for '%s': %s" % (p["title"][:50], e))
-    ranked, mode, note = _citation_checkpoint(papers)
-    if note:
+
+    if profiles:
+        from scholar_profiles import collect as collect_profiles
+        for p in papers:
+            if p["gs_profile_status"] == "pending":
+                p["gs_profile_status"] = "not_selected"
+        for p, record in zip(selected, collect_profiles(selected, refresh=REFRESH, page_size=profile_page_size)):
+            yours = p["gs"] if "gs" in p["manual_sources"] else None
+            for field in provenance + profile_fields:
+                p.pop(field, None)
+            p["gs_url"] = gs_search_url(p["title"])
+            p.update(record)
+            if yours is not None:       # keep your count; remember what the profiles say next to it
+                p["collected_gs"], p["gs"], p["gs_source"] = record.get("gs"), yours, "manual"
+    elif live and todo:
+        from scholar_live import SerpApi, SerpApiError
+        client = SerpApi(serpapi_key())
+        try:
+            client.check_allowance(len(todo))
+            log("   Scholar: requesting %d uncached results through SerpApi (no browser)" % len(todo))
+            for n, p in enumerate(todo, 1):
+                record = client.paper(p)
+                if record is not None:
+                    p.update(record)
+                    checkpoint()
+                log("   Scholar %d/%d: %s  <- %s" %
+                    (n, len(todo), record["gs"] if record is not None else "no matched count", p["title"][:60]))
+        except SerpApiError as e:
+            problem = str(e)
+    elif browser_mode and todo:
+        try:
+            apply_saved_scholar(collect(todo, refresh=REFRESH))
+        except (RuntimeError, ValueError) as e:
+            problem = str(e)
+            # Browser may have stopped after accepting some papers.
+            apply_saved_scholar(load_records())
+    elif todo and not (args.no_gs or OFFLINE):
+        if getattr(args, "gs_direct", False) or os.environ.get("SERPAPI_KEY"):
+            direct_scholar()
+        else:
+            try:
+                apply_saved_scholar(collect_automatic(todo, refresh=REFRESH))
+            except BrowserUnavailable as e:
+                log("   Scholar: cannot drive a browser - %s" % e)
+                log("   Falling back to direct requests, which Scholar usually refuses.")
+                direct_scholar()
+            except (RuntimeError, ValueError) as e:
+                log("   Scholar: %s" % e)
+                apply_saved_scholar(load_records())
+        left = sum(not _has_count(p["gs"]) for p in todo)
+        if left:
+            log("   Scholar: %d of these %d papers still have no count. Collected counts are saved; "
+                "to try only the missing ones again later, run %s" % (left, len(todo), resume))
+    ranked, mode, note = _citation_checkpoint(papers, live=live, quiet=False)
+    if note and not live:
         log("   NOTE:", note)
-    write_csv("citations.csv", [dict(p, authors=[a["name"] for a in p["authors"]]) for p in ranked], CIT_FIELDS)
-    write_csv("gs_manual_template.csv",
-              [{"rank_other_sources": i, "title": p["title"], "doi": p["doi"],
-                "gs_citations": p["gs"] if p["gs"] is not None else "", "gs_url": p["gs_url"]}
-               for i, p in enumerate(order, 1)],
-              ["rank_other_sources", "title", "doi", "gs_citations", "gs_url"])
+    edited = sum(bool(p["manual_sources"]) for p in papers)
+    if edited:
+        log("   %d papers carry counts you entered in citations.csv (column manual_sources)." % edited)
+    blanks = {s: sum(not _has_count(p[s]) for p in papers) for s in CITATION_SOURCES}
+    if any(blanks.values()):
+        log("   Missing counts: %s. You can type them into output/citations.csv before the next step."
+            % ", ".join("%s %d" % (s, n) for s, n in blanks.items() if n))
+    if live and mode == "incomplete":
+        sys.exit(" ".join(filter(None, (note, problem, "Progress saved. To continue use %s." % resume))))
+    if live:
+        log("   Live Google Scholar: %d/%d; ranking by Google Scholar." % (len(papers), len(papers)))
     if problem:
+        if RUN_DIR and problem.startswith("Browser review needs an interactive terminal"):
+            problem = ("Browser review needs an interactive terminal. To continue this run, use "
+                       "python3 fse_tot.py all --resume-run " + shlex.quote(RUN_DIR))
         sys.exit("Progress saved. " + problem)
     return ranked
 
@@ -787,12 +1140,31 @@ def step_citations(args):
 # --------------------------------------------------------------------------- #
 # DBLP persons
 # --------------------------------------------------------------------------- #
-def dblp_person(pid):
-    """-> dict(name, affiliations, pubs=[{key, year, authors=[(name, pid)]}]) or None."""
+_dblp_web_blocked = False
+
+
+def _dblp_web_available(url):
+    return (not _dblp_web_blocked and not OFFLINE) or (not REFRESH and os.path.isfile(_cache_path(url)))
+
+
+def _note_dblp_web_failure(error):
+    global _dblp_web_blocked
+    if not _dblp_web_blocked and re.search(r"\bHTTP (202|403|429)\b|anubis|verification", str(error), re.I):
+        _dblp_web_blocked = True
+        log("   DBLP web endpoints are not returning data. Skipping further live XML and author-search requests.")
+
+
+def _dblp_xml_person(pid):
+    url = "https://dblp.org/pid/%s.xml" % pid
+    if not _dblp_web_available(url):
+        return None
     try:
-        root = _xml_root(fetch("https://dblp.org/pid/%s.xml" % pid, bad=_not_dblp))
+        root = _xml_root(fetch(url, bad=_not_dblp, retries=1))
     except (FetchError, ET.ParseError) as e:
+        _note_dblp_web_failure(e)
         log("   DBLP person %s failed: %s" % (pid, e))
+        return None
+    if root.tag != "dblpperson":
         return None
     affs = [("".join(n.itertext())).strip() for n in root.findall("./person/note") if n.get("type") == "affiliation"
             and not n.get("label")]
@@ -808,15 +1180,36 @@ def dblp_person(pid):
                      "authors": [(clean_person("".join(a.itertext())), a.get("pid", ""))
                                  for a in pub.findall("author")]})
     return {"pid": pid, "name": clean_person(root.get("name", "")), "affiliations": affs,
-            "past_affiliations": past, "pubs": pubs}
+            "past_affiliations": past, "pubs": pubs, "source": url}
 
 
-def dblp_find_author(name, affiliation=""):
-    """Resolve a name to a DBLP pid. -> (pid, status) with status exact|affiliation|ambiguous|not_found."""
+def dblp_people(pids):
+    """Load known DBLP identities from the public graph in batches, with XML as fallback."""
+    from dblp_graph import PID, people
+    pids = list(dict.fromkeys(pid for pid in pids if isinstance(pid, str) and PID.fullmatch(pid)))
+    if not pids:
+        return {}
+    results = people(pids)
+    for pid in pids:
+        if pid not in results:
+            person = _dblp_xml_person(pid)
+            if person is not None:
+                results[pid] = person
+    return results
+
+
+def dblp_person(pid):
+    return dblp_people([pid]).get(pid)
+
+
+def _dblp_find_author_web(name, affiliation=""):
     url = "https://dblp.org/search/author/api?" + urllib.parse.urlencode({"q": name, "format": "json", "h": "40"})
+    if not _dblp_web_available(url):
+        return "", "unresolved"
     try:
-        js = json.loads(fetch(url, bad=_not_dblp))
+        js = json.loads(fetch(url, bad=_not_dblp, retries=1))
     except (FetchError, ValueError) as e:
+        _note_dblp_web_failure(e)
         log("   DBLP author search failed for %s: %s" % (name, e))
         return "", "error"
     hits = (js.get("result", {}).get("hits", {}) or {}).get("hit", []) or []
@@ -835,13 +1228,26 @@ def dblp_find_author(name, affiliation=""):
             cands.append((m.group(1), aff))
     if not cands:
         return "", "not_found"
-    if len(cands) == 1:
-        return cands[0][0], "exact"
+    ids = {pid for pid, _ in cands}
+    if len(ids) == 1:
+        return next(iter(ids)), "exact"
     want = norm_insts(affiliation)
-    for pid, aff in cands:
-        if want and inst_overlap(want, norm_insts(aff)):
-            return pid, "affiliation"
-    return cands[0][0], "ambiguous"
+    matches = {pid for pid, aff in cands if want and inst_overlap(want, norm_insts(aff))}
+    return (next(iter(matches)), "affiliation") if len(matches) == 1 else ("", "ambiguous")
+
+
+def dblp_find_authors(authors):
+    from dblp_graph import find_authors
+    authors = list(authors)
+    matches = find_authors(authors)
+    for person in authors:
+        if person["name"] not in matches:
+            matches[person["name"]] = _dblp_find_author_web(person["name"], person.get("affiliation", ""))
+    return matches
+
+
+def dblp_find_author(name, affiliation=""):
+    return dblp_find_authors([{"name": name, "affiliation": affiliation}])[name]
 
 
 # --------------------------------------------------------------------------- #
@@ -868,20 +1274,65 @@ def openalex_current_insts(author_ids):
 
 
 def step_candidates(args):
-    data = load_json("citations.json", "citations")
-    papers = data["papers"]
-    ranked, mode, note = rank_papers(papers, CFG["top_n"])   # re-rank (config may have changed)
-    top = ranked[:CFG["top_n"]]
-    log("[3/5] Top %d candidates (ranked by: %s) and their authors" % (len(top), mode))
-    cutoff = top[-1]
-    ties = [p for p in ranked[CFG["top_n"]:] if mode in ("gs", "openalex", "s2", "crossref")
-            and p.get(mode) == cutoff.get(mode) and p.get(mode) is not None]
-    if ties:
-        log("   NOTE: %d paper(s) tie with rank %d - see citations.csv" % (len(ties), CFG["top_n"]))
-    oa_ids = [a["id"] for p in top for a in p.get("openalex_authorships", [])]
+    """Papers only: which ones are shortlisted or backups, per citation source. No network access.
+    Their authors are worked out in the committee step, from the rows still in candidates.csv."""
+    papers, live = load_citations()
+    if live and not all(_has_live_gs(p) for p in papers):
+        sys.exit("Live Google Scholar counts are incomplete. Complete the --gs-live collection before ranking.")
+    save_citations(rank_papers(papers, rank_by="gs" if live else None)[0], quiet=True)   # ranks follow your edits
+    selection = select_candidate_papers(papers, CFG["top_n"], CFG["paper_reserve_size"],
+                                        rank_by="gs" if live else None)
+    top, pool = selection["top"], selection["pool"]
+    log("[3/5] %d shortlisted papers + %d backups across citation sources; primary ranking: %s" %
+        (len(selection["shortlist"]), len(selection["backup"]), selection["rank_mode"]))
+    if selection["note"]:
+        log("   NOTE:", selection["note"])
+    for source, lists in selection["rankings"].items():
+        log("   %s: %d/%d counts, %d shortlisted, %d backups" %
+            (source, lists["available_count"], len(papers), len(lists["top"]), len(lists["backup"])))
+        if lists["top"]:
+            cutoff = lists["top"][-1][source]
+            tied = sum(_has_count(p.get(source)) and p[source] == cutoff for p in papers)
+            selected_ties = sum(p[source] == cutoff for p in lists["top"])
+            if tied > selected_ties:
+                log("   NOTE: %s has %d additional paper(s) tied at the shortlist cutoff." %
+                    (source, tied - selected_ties))
+    write_csv("candidates.csv", paper_rows(pool), CANDIDATE_FIELDS)
+    return top
+
+
+def candidate_summary(pool, authors):
+    """What the report says about the candidate papers, rebuilt from candidates.csv (and citations.csv)."""
+    everything, live = load_citations("")
+    mode, note = rank_source("gs" if live else None), ""
+    if everything:
+        _, mode, note = rank_papers([dict(p) for p in everything], rank_by=mode)
+    rankings = {}
+    for source in CITATION_SOURCES:
+        lists = {key: sorted((p for p in pool if source in p.get(field, [])),
+                             key=lambda p: p.get("rank_" + source) or 0)
+                 for key, field in (("top", "shortlist_sources"), ("backup", "backup_sources"))}
+        rankings[source] = dict(lists, available_count=sum(_has_count(p.get(source)) for p in everything or pool))
+    return {"rank_mode": mode, "note": note, "top_n": CFG["top_n"], "paper_reserve_size": CFG["paper_reserve_size"],
+            "top": sorted((p for p in pool if p.get("main_list")), key=lambda p: p.get("rank") or 0),
+            "shortlist": [p for p in pool if p.get("status") == "SHORTLIST"],
+            "backup": [p for p in pool if p.get("status") == "BACKUP"],
+            "pool": pool, "rankings": rankings, "authors": authors,
+            "all_fse17_authors": sorted({norm_name(a["name"]) for p in everything or pool for a in p["authors"]})}
+
+
+def load_candidates():
+    """The papers still listed in candidates.csv: delete a row there and the paper, with its authors,
+    is out of the committee step."""
+    return papers_from_rows(read_csv("candidates.csv", "candidates"))
+
+
+def candidate_authors(pool):
+    """Every author of the candidate papers, with affiliations and DBLP co-authors for the conflict checks."""
+    oa_ids = [a["id"] for p in pool for a in p.get("openalex_authorships", [])]
     oa_now = openalex_current_insts(oa_ids)
     authors = {}
-    for p in top:
+    for p in pool:
         oas = p.get("openalex_authorships", [])
         for idx, a in enumerate(p["authors"]):
             oa = oas[idx] if len(oas) == len(p["authors"]) else next(
@@ -889,14 +1340,17 @@ def step_candidates(args):
             key = a["pid"] or norm_name(a["name"])
             rec = authors.setdefault(key, {"name": a["name"], "pid": a["pid"], "papers": [], "aff_paper": set(),
                                            "aff_openalex": set(), "aff_dblp": [], "aff_dblp_past": []})
-            rec["papers"].append(p["rank"])
+            rec["papers"].append(p.get("rank") or 0)
             if oa:
                 rec["aff_paper"].update(oa["institutions"])
                 rec["aff_openalex"].update(oa_now.get(oa["id"], []))
-    log("   %d distinct authors; fetching their DBLP records (affiliation + co-authors)" % len(authors))
-    for n, rec in enumerate(authors.values(), 1):
+    log("   %d distinct authors; fetching DBLP publication histories and affiliations in batches" % len(authors))
+    people = dblp_people(rec["pid"] for rec in authors.values())
+    for rec in authors.values():
         rec["coauthors"] = {}
-        person = dblp_person(rec["pid"]) if rec["pid"] else None
+        person = people.get(rec["pid"])
+        rec["dblp_profile_retrieved"] = person is not None
+        rec["dblp_profile_source"] = person.get("source", "") if person is not None else ""
         if person:
             rec["aff_dblp"], rec["aff_dblp_past"] = person["affiliations"], person["past_affiliations"]
             for pub in person["pubs"]:
@@ -907,22 +1361,20 @@ def step_candidates(args):
                     c["last"], c["n"] = max(c["last"], pub["year"]), c["n"] + 1
         else:
             log("   WARNING: no DBLP record for %s - co-author conflicts for this author cannot be checked" % rec["name"])
-        if n % 10 == 0:
-            log("   DBLP %d/%d" % (n, len(authors)))
+    log("   DBLP histories retrieved: %d/%d." % (sum(p["dblp_profile_retrieved"] for p in authors.values()), len(authors)))
     rows = []
     for rec in sorted(authors.values(), key=lambda r: (min(r["papers"]), r["name"])):
         rec["aff_paper"], rec["aff_openalex"] = sorted(rec["aff_paper"]), sorted(rec["aff_openalex"])
         rows.append({"author": rec["name"], "candidate_paper_ranks": rec["papers"],
                      "affiliation_dblp": rec["aff_dblp"], "affiliation_openalex_current": rec["aff_openalex"],
-                     "affiliation_at_paper_time": rec["aff_paper"], "n_coauthors_dblp": len(rec["coauthors"]),
+                     "affiliation_at_paper_time": rec["aff_paper"],
+                     "n_coauthors_dblp": len(rec["coauthors"]) if rec["dblp_profile_retrieved"] else "",
+                     "dblp_profile_source": rec["dblp_profile_source"],
                      "dblp_url": "https://dblp.org/pid/%s.html" % rec["pid"] if rec["pid"] else ""})
-    write_csv("candidate_authors.csv", rows, list(rows[0].keys()))
-    write_csv("candidates_top%d.csv" % CFG["top_n"],
-              [dict(p, authors=[a["name"] for a in p["authors"]]) for p in top], CIT_FIELDS)
-    save_json("candidates.json", {"rank_mode": mode, "note": note, "top": top, "authors": list(authors.values()),
-                                  "all_fse17_authors": sorted({norm_name(a["name"]) for p in papers
-                                                               for a in p["authors"]})})
-    return top
+    write_csv("candidate_authors.csv", rows,
+              ["author", "candidate_paper_ranks", "affiliation_dblp", "affiliation_openalex_current",
+               "affiliation_at_paper_time", "n_coauthors_dblp", "dblp_profile_source", "dblp_url"])
+    return list(authors.values())
 
 
 # --------------------------------------------------------------------------- #
@@ -1017,6 +1469,9 @@ def discover_pc_urls(conf, year):
     return urls
 
 
+PC_FIELDS = ["name", "affiliation", "country", "n_services", "services", "roles", "all_affiliations"]
+
+
 def step_pc(args):
     log("[4/5] ICSE/FSE/ASE research-track PC members")
     people, services, problems = {}, [], []
@@ -1065,8 +1520,9 @@ def step_pc(args):
         r["n_services"] = len(r["services"])
     if not rows:
         sys.exit("No PC members collected.")
-    save_json("pc_members.json", {"people": rows, "services": services, "problems": problems})
-    write_csv("pc_members.csv", rows, ["name", "affiliation", "country", "n_services", "services", "roles"])
+    for s in services:
+        log("   %s: %d members" % (s["service"], s["members"]))
+    write_csv("pc_members.csv", rows, PC_FIELDS)
     return rows
 
 
@@ -1074,13 +1530,23 @@ def step_pc(args):
 # Committee selection
 # --------------------------------------------------------------------------- #
 def step_committee(args):
-    cand = load_json("candidates.json", "candidates")
-    pc = load_json("pc_members.json", "pc")["people"]
+    pool = load_candidates()
+    pc = read_csv("pc_members.csv", "pc")
+    for p in pc:
+        p["n_services"] = p["n_services"] if _has_count(p.get("n_services")) else len(p["services"])
     size = args.size or CFG["committee_size"]
     since, award_year = CFG["coauthor_since"], CFG["award_year"]
-    log("[5/5] Selecting %d committee members from %d PC members" % (size, len(pc)))
+    log("[5/5] Selecting %d committee members from %d PC members; %d candidate papers in candidates.csv"
+        % (size, len(pc), len(pool)))
 
-    cand_authors = cand["authors"]
+    cand_authors = candidate_authors(pool) if pool else []
+    cand = candidate_summary(pool, cand_authors)
+    if not cand_authors:
+        sys.exit("No candidate authors available. Collect citation counts and re-run candidates before committee.")
+    missing_histories = sum(a.get("dblp_profile_retrieved") is False for a in cand_authors)
+    if missing_histories:
+        log("   WARNING: %d candidate author histories are unavailable; co-author conflict checks are incomplete." %
+            missing_histories)
     author_keys, co_name, co_pid, cand_insts = {}, {}, {}, []
     for a in cand_authors:
         for k in name_keys(a["name"]):
@@ -1141,20 +1607,25 @@ def step_committee(args):
                   "n_core": "", "seniority": "", "score": 0.0})
     pool = [p for p in pc if not p["hard"] and p["n_services"] >= CFG["min_pc_services"]]
     pool.sort(key=lambda p: (-len(p["roles"]), -p["n_services"], p["name"]))
-    log("   %d conflict-free PC members with >= %d services; resolving up to %d on DBLP for seniority"
+    log("   %d PC members with >= %d services and no initial conflict flag; resolving up to %d on DBLP for seniority"
         % (len(pool), CFG["min_pc_services"], CFG["max_dblp_lookups"]))
     core = tuple(CFG["core_venue_prefixes"])
-    for n, p in enumerate(pool[:CFG["max_dblp_lookups"]], 1):
-        pid, status = dblp_find_author(p["name"], p["affiliation"])
+    assessed = pool[:CFG["max_dblp_lookups"]]
+    matches = dblp_find_authors(assessed)
+    histories = dblp_people(pid for pid, _ in matches.values())
+    for n, p in enumerate(assessed, 1):
+        pid, status = matches[p["name"]]
         p["dblp_pid"], p["dblp_match"] = pid, status
-        person = dblp_person(pid) if pid else None
+        person = histories.get(pid)
         if person and person["pubs"]:
             years = [x["year"] for x in person["pubs"] if x["year"]]
-            p["first_pub_year"], p["n_pubs"] = min(years), len(person["pubs"])
+            p["n_pubs"] = len(person["pubs"])
             p["n_core"] = sum(1 for x in person["pubs"] if x["key"].startswith(core))
-            p["career_years"] = award_year - p["first_pub_year"]
-            p["seniority"] = ("senior" if p["career_years"] >= CFG["senior_years"] else
-                              "mid-career" if p["career_years"] >= CFG["mid_career_years"] else "junior")
+            if years:
+                p["first_pub_year"] = min(years)
+                p["career_years"] = award_year - p["first_pub_year"]
+                p["seniority"] = ("senior" if p["career_years"] >= CFG["senior_years"] else
+                                  "mid-career" if p["career_years"] >= CFG["mid_career_years"] else "junior")
             p["hard"], p["soft"] = conflicts(p, pid)          # pass 2: precise check with the DBLP id
             # co-authorship seen from the PC member's own record (covers candidate authors without a pid)
             for x in person["pubs"]:
@@ -1165,7 +1636,7 @@ def step_committee(args):
                         if not any(nm in h for h in p["hard"]):
                             p["hard"].append(msg)
         if n % 25 == 0:
-            log("   DBLP %d/%d" % (n, min(len(pool), CFG["max_dblp_lookups"])))
+            log("   DBLP %d/%d" % (n, len(assessed)))
 
     for p in pc:
         chair = sum(1 for r in p["roles"] if re.search(r"chair|area|senior", r, re.I))
@@ -1240,6 +1711,25 @@ def write_report(cand, short, reserve, pc, eligible):
         L.append("| %d | %s | %s | %s | %s | %s | %s |" % (
             p["rank"], p["title"].replace("|", "/"), ", ".join(a["name"] for a in p["authors"]),
             f(p.get("gs")), f(p.get("openalex")), f(p.get("s2")), f(p.get("crossref"))))
+    if "rankings" in cand:
+        L += ["", "## Paper shortlists and backups by citation source", "",
+              "Each source lists up to %d shortlisted papers and %d backups. Missing counts are unranked; "
+              "zero is a valid count. Source ranks are positions, with ties broken by the maximum of "
+              "OpenAlex/S2/Crossref and then saved input order." % (cand["top_n"], cand["paper_reserve_size"]),
+              "", "The combined pool contains %d shortlisted papers and %d backup-only papers. "
+              "Committee conflict checks cover authors of all %d papers. A shortlist place in any "
+              "source takes precedence over a backup place in another." %
+              (len(cand["shortlist"]), len(cand["backup"]), len(cand["pool"]))]
+        for source, lists in cand["rankings"].items():
+            L += ["", "### %s (%d papers with counts)" % (source, lists["available_count"]), "",
+                  "| Source rank | Status in this source | Paper | Citations |",
+                  "|---|---|---|---|"]
+            for status, items in (("SHORTLIST", lists["top"]), ("BACKUP", lists["backup"])):
+                for p in items:
+                    L.append("| %d | %s | %s | %s |" %
+                             (p["rank_" + source], status, p["title"].replace("|", "/"), f(p[source])))
+            if not lists["available_count"]:
+                L.append("| - | - | No citation counts available | - |")
     L.append("")
     L.append("## Proposed selection committee (%d) " % len(short))
     L.append("")
@@ -1264,7 +1754,11 @@ def write_report(cand, short, reserve, pc, eligible):
              "(DBLP); anyone at the same current institution as a candidate author (DBLP / OpenAlex / researchr "
              "affiliations); names listed in `exclude_names`." % CFG["coauthor_since"])
     L.append("- Flagged only: older co-authorships; authors of other FSE 2017 research papers; name collisions.")
-    L.append("- Pool: %d PC members in total, %d eligible (conflict-free, mid-career or senior)." % (len(pc), len(eligible)))
+    L.append("- Of %d PC members, %d met the career criteria and had no hard flags in the available records."
+             % (len(pc), len(eligible)))
+    if all("dblp_profile_retrieved" in a for a in cand["authors"]):
+        L.append("- DBLP publication histories retrieved for %d of %d nominee authors."
+                 % (sum(a["dblp_profile_retrieved"] for a in cand["authors"]), len(cand["authors"])))
     L.append("")
     L.append("## Caveats (not detectable automatically)")
     L.append("")
@@ -1283,20 +1777,41 @@ def write_report(cand, short, reserve, pc, eligible):
 
 # --------------------------------------------------------------------------- #
 def main():
-    global OFFLINE, REFRESH
+    global OFFLINE, REFRESH, RUN_DIR, MANUAL_DIR, CACHE_DIR, OUT_DIR
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("step", choices=["papers", "citations", "candidates", "pc", "committee", "all"])
     ap.add_argument("--gs-top", type=int, default=0,
                     help="query Google Scholar only for the N best papers by the other sources (0 = all)")
     gs = ap.add_mutually_exclusive_group()
     gs.add_argument("--no-gs", action="store_true", help="skip Scholar queries (saved browser/manual counts still used)")
-    gs.add_argument("--gs-browser", action="store_true", help="collect Scholar counts in a visible browser with human review")
-    gs.add_argument("--gs-direct", action="store_true", help="use legacy direct Scholar requests (or SERPAPI_KEY) instead of the default browser")
+    gs.add_argument("--gs-browser", action="store_true", help="enter Scholar counts yourself from your normal browser instead of the automatic browser")
+    gs.add_argument("--gs-direct", action="store_true", help="query Scholar with plain HTTP requests instead of the automatic browser (Scholar usually refuses them)")
+    gs.add_argument("--gs-live", action="store_true", help="require uncached Google Scholar counts via SerpApi for every paper")
     ap.add_argument("--size", type=int, default=0, help="committee size (default from config: 15)")
     ap.add_argument("--offline", action="store_true", help="use cached downloads only")
     ap.add_argument("--refresh", action="store_true", help="refresh saved data; keep existing counts if a lookup fails")
+    run = ap.add_mutually_exclusive_group()
+    run.add_argument("--fresh", action="store_true", help="start papers or all in a new empty run (default for online all)")
+    run.add_argument("--resume-run", metavar="DIR", help="explicitly use the saved data of the given run")
     args = ap.parse_args()
+    check_config()
     OFFLINE, REFRESH = args.offline, args.refresh
+    select_scholar_provider(args, ap, citation_step=args.step in ("all", "citations"))
+    if args.fresh and (OFFLINE or args.step not in ("papers", "all")):
+        ap.error("--fresh requires an online 'papers' or 'all' collection")
+    if args.resume_run:
+        RUN_DIR = os.path.abspath(args.resume_run)
+        if not all(os.path.isdir(os.path.join(RUN_DIR, key)) for key in ("cache", "manual", "output")):
+            ap.error("--resume-run must point to a run containing cache/, manual/ and output/")
+        log("Resuming the selected run:", RUN_DIR)
+    elif args.fresh or (args.step == "all" and not OFFLINE):
+        runs = os.path.join(HERE, "runs")
+        os.makedirs(runs, exist_ok=True)
+        RUN_DIR = tempfile.mkdtemp(prefix=time.strftime("%Y%m%d-%H%M%S-"), dir=runs)
+        log("Starting a fresh collection:", RUN_DIR)
+    if RUN_DIR is not None:
+        CACHE_DIR, MANUAL_DIR, OUT_DIR = (os.path.join(RUN_DIR, key) for key in ("cache", "manual", "output"))
+        log("Results directory:", OUT_DIR)
     for d in (CACHE_DIR, OUT_DIR, MANUAL_DIR):
         os.makedirs(d, exist_ok=True)
     steps = {"papers": step_papers, "citations": step_citations, "candidates": step_candidates,
@@ -1307,4 +1822,6 @@ def main():
 
 
 if __name__ == "__main__":
+    # The browser helper imports fse_tot. Share this process's run directories.
+    sys.modules["fse_tot"] = sys.modules[__name__]
     main()

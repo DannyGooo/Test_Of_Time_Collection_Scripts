@@ -1,8 +1,0 @@
-72 FSE 2017 research papers. All ranks, citation counts and author lists match the workbook.
-10 candidate papers and 41 distinct authors.
-2514 memberships across 9 research-track PCs (1042 distinct profiles).
-11 reviewed committee members from the workbook.
-200 PC members assessed, 32 eligible under the recorded rules. The 15 ranked names match the December 7 selection in order. 8 also appear in the reviewed list.
-451 reviewed member-author comparisons. 0 pairs with shared DBLP works or the same identity.
-36 of 41 nominee affiliations recorded. Conflict declarations are pending for all reviewed members in the workbook.
-Eray Tüzün — DBLP work count. Archived DBLP works: 133. Workbook: 132.

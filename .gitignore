@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# data written by the pipeline
+output/
+cache/
+manual/
+runs/

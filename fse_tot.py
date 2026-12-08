@@ -1384,7 +1384,8 @@ ROLE_RE = re.compile(r"chair|area|senior|member|reviewer|committee|coordinator|l
 
 
 class CommitteeParser(HTMLParser):
-    """Members are <a href=".../profile/<conf>/<user>"> blocks: <h3>name <small>role</small></h3> <h4>affil</h4> <h5>country</h5>."""
+    """Members are <a href=".../profile/<conf>/<user>"> blocks: <h3>name <small>role</small></h3> <h4>affil</h4> <h5>country</h5>.
+    Older sites use .../profile/<user> and put the country in <h4><small>country</small></h4>."""
 
     def __init__(self):
         super().__init__(convert_charrefs=True)
@@ -1392,7 +1393,7 @@ class CommitteeParser(HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         href = dict(attrs).get("href") or ""
-        m = re.search(r"/profile/[^/]+/([^/?#]+)", href) if tag == "a" else None
+        m = re.search(r"/profile/(?:[^/]+/)?([^/?#]+)", href) if tag == "a" else None
         if m:
             self.cur = {"user": m.group(1), "h3": [], "small": [], "h4": [], "h5": [], "chunks": []}
             self.stack = []
@@ -1415,7 +1416,9 @@ class CommitteeParser(HTMLParser):
             return
         self.cur["chunks"].append(t)
         if self.stack:
-            where = "small" if "small" in self.stack else self.stack[-1]
+            where = self.stack[-1]
+            if "small" in self.stack:
+                where = "h5" if "h4" in self.stack else "small"
             if where in self.cur:
                 self.cur[where].append(t)
 
@@ -1450,7 +1453,7 @@ def parse_committee(page):
 
 
 SKIP_SLUG = re.compile(r"shadow|emergency|artifact|student|doctoral|competition|volunteer|journal|industry|"
-                       r"demo|tool|nier|poster|workshop|tutorial|organizing|steering|award|mentor", re.I)
+                       r"demo|tool|nier|poster|workshop|tutorial|organizing|steering|award|mentor|briefing|additional", re.I)
 
 
 def discover_pc_urls(conf, year):
@@ -1460,9 +1463,11 @@ def discover_pc_urls(conf, year):
     if not page:
         page = fetch("https://conf.researchr.org/home/" + cy, headers={"User-Agent": BROWSER_UA})
     urls = []
-    for m in re.finditer(r'href="((?:https://conf\.researchr\.org)?/committee/%s/(%s-[^"#?]+))"' % (cy, cy), page):
+    # Older editions link to their own site without the edition folder,
+    # e.g. https://2023.esec-fse.org/committee/fse-2023-research-papers-program-committee
+    for m in re.finditer(r'href="((?:https://[\w.-]+)?/committee/(?:%s/)?(%s-[^"#?]+))"' % (cy, cy), page, re.I):
         slug = m.group(2)[len(cy) + 1:]
-        if re.match(r"(research|technical|papers|main)", slug) and not SKIP_SLUG.search(slug):
+        if re.match(r"(research|technical|papers|main)", slug, re.I) and not SKIP_SLUG.search(slug):
             u = m.group(1) if m.group(1).startswith("http") else "https://conf.researchr.org" + m.group(1)
             if u not in urls:
                 urls.append(u)
@@ -1504,7 +1509,7 @@ def step_pc(args):
                                               "country": "", "all_affiliations": []})
                 if label not in rec["services"]:
                     rec["services"].append(label)
-                if m["role"] and not re.fullmatch(r"(pc |committee )?member", m["role"], re.I):
+                if m["role"] and not re.fullmatch(r"(pc |committee )?member|program(me)? committee", m["role"], re.I):
                     rec["roles"].append("%s (%s)" % (m["role"], label))
                 if m["affiliation"]:
                     if m["affiliation"] not in rec["all_affiliations"]:

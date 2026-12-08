@@ -4,8 +4,6 @@ Scripts that rank the FSE 2017 research papers by citations and propose a select
 
 The work is done in **five steps that you run one at a time**. Each step reads a CSV file, writes a CSV file, and stops. You can open any of these files in a spreadsheet, correct it, and the next step uses your version.
 
-- The previous (Chinese) README, with details on the legacy Scholar browser modes, is in [docs/README_legacy_zh.md](docs/README_legacy_zh.md).
-
 ## 1. Setup
 
 The pipeline needs Python 3.8 or newer and nothing else: it uses only the standard library. A virtual environment pins which Python runs it.
@@ -20,7 +18,7 @@ python3 -m unittest              # optional self-test; uses no network
 
 - Leave the environment with `deactivate`. To rebuild it, delete `.venv/` and repeat the commands.
 - Without activating, call the interpreter directly: `.venv/bin/python fse_tot.py papers`.
-- Playwright is optional. Install it (`python3 -m pip install playwright`) only for the legacy browser-driven Scholar modes in docs/README_legacy_zh.md; the default `profiles-100` mode does not use it.
+- Playwright is optional. Install it (`python3 -m pip install playwright`) only for the legacy browser-driven Scholar modes; the default `profiles-100` mode does not use it.
 
 ## 2. Step-by-step workflow
 
@@ -166,7 +164,7 @@ Papers with no count in the `rank_by` source are ranked last and stay out of the
 | `google_scholar.serpapi_key` | `""` | Key for `serpapi`. If empty, the `SERPAPI_KEY` environment variable is used. |
 | `gs_delay_seconds` | `[12, 25]` | Shortest and longest pause, in seconds, between two Scholar requests. |
 | `gs_profile_reuse_hours` | `72` | In a `runs/` test run, reuse profile pages another run saved within this many hours. `0` means never. |
-| `gs_browser_channels`, `gs_browser_headless`, `gs_verification_wait_seconds`, `gs_browser_profile_dir` | | Legacy browser mode only; see docs/README_legacy_zh.md. |
+| `gs_browser_channels`, `gs_browser_headless`, `gs_verification_wait_seconds`, `gs_browser_profile_dir` | | Legacy browser mode only. |
 
 In `serpapi` mode every Scholar count must be live: edits to the `gs` column are ignored and the main ranking is always by Scholar.
 

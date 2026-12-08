@@ -8,13 +8,13 @@
     "provider": "profiles-100",
     "serpapi_key": ""
   },
-  "pc_years": [2024, 2025, 2026],
+  "pc_years": [2020, 2021, 2022, 2023, 2024, 2025, 2026],
   "pc_urls": {},
   "coauthor_since": 2021,
   "mid_career_years": 12,
   "senior_years": 18,
-  "min_pc_services": 5,
-  "committee_size": 10,
+  "min_pc_services": 4,
+  "committee_size": 20,
   "reserve_size": 20,
   "exclude_names": []
 }

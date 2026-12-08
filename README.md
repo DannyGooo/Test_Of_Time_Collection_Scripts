@@ -124,6 +124,14 @@ This step:
 
 Rows marked `dblp_match = ambiguous` have a namesake on DBLP: open `dblp_url` and check that it is the right person.
 
+### Web page of the results
+
+```bash
+python3 dashboard.py
+```
+
+Writes `output/dashboard.html`: one file showing the papers, the committee, the PC pool and the candidate authors, with search and sorting. Run it again after any step to refresh it. It also opens in the file previews of phone, mail and chat apps, which show all tables on one long page.
+
 ## 3. Configuration (`config.json`)
 
 `config.json` sits next to the scripts and is read once when a script starts.

@@ -1,0 +1,1227 @@
+﻿name,affiliation,country,n_services,services,roles,all_affiliations
+Dan Hao,Peking University,China,17,ICSE2020; FSE2020; ASE2021; ICSE2022; FSE2022; ASE2022; FSE2023; ASE2023; ICSE2024; FSE2024; ASE2024; ICSE2025; FSE2025; ASE2025; ICSE2026; FSE2026; ASE2026,Program Board (ICSE2020); PC Chair (ASE2021); Area Chair in Software Testing (ASE2024); Area Chair in AI and Software Engineering (ASE2025); Area Co-Chair for Testing and Analysis (ICSE2026),"Peking University; Peking University, China"
+Michael Pradel,CISPA Helmholtz Center for Information Security,Germany,17,ASE2020; ICSE2021; FSE2021; ASE2021; ICSE2022; FSE2022; ASE2022; ICSE2023; FSE2023; ASE2023; ASE2024; ICSE2025; FSE2025; ASE2025; ICSE2026; FSE2026; ASE2026,Area Chair in AI +SE (ASE2024); Area Chair in AI and Software Engineering (ASE2025); Area Co-Chair for AI for Software Engineering (ICSE2026),"University of Stuttgart, Germany; University of Stuttgart; CISPA Helmholtz Center for Information Security"
+Jonathan Bell,Northeastern University,United States,16,ICSE2020; ASE2020; ICSE2021; ASE2021; ICSE2022; FSE2022; ASE2022; FSE2023; ASE2023; ICSE2024; ASE2024; ICSE2025; ASE2025; ICSE2026; FSE2026; ASE2026,Area Co-Chair for Testing and Analysis (ICSE2026),Northeastern University
+Lars Grunske,Humboldt University of Berlin,Germany,16,ICSE2020; FSE2020; ASE2021; ICSE2022; ASE2022; FSE2023; ASE2023; ICSE2024; FSE2024; ASE2024; ICSE2025; FSE2025; ASE2025; ICSE2026; FSE2026; ASE2026,Area Co-Chair for Testing and Analysis (ICSE2025); Area Chair in Testing and Analysis (ASE2025),Humboldt-Universität zu Berlin; Humboldt University of Berlin
+Xin Xia,Zhejiang University,China,16,ICSE2020; FSE2020; ASE2020; ICSE2021; FSE2021; ASE2021; ASE2022; FSE2023; ASE2023; ICSE2024; FSE2024; ICSE2025; FSE2025; ASE2025; FSE2026; ASE2026,Area Co-Chair for AI for Software Engineering (ICSE2025); Area Chair (ASE2026),Monash University; Huawei Software Engineering Application Technology Lab; Huawei Technologies; Huawei; Zhejiang University
+Dalal Alrajeh,Imperial College London,United Kingdom,15,ICSE2020; FSE2021; ASE2021; ICSE2022; FSE2022; ASE2022; ICSE2023; ASE2023; ICSE2024; FSE2024; ASE2024; ICSE2025; FSE2025; ICSE2026; FSE2026,,Imperial College London
+David Lo,Singapore Management University,Singapore,15,ICSE2020; FSE2020; ASE2020; ASE2021; ICSE2022; ASE2022; ICSE2023; FSE2023; ASE2023; ICSE2024; FSE2024; ASE2024; ICSE2025; FSE2025; ASE2025,Program Board (ICSE2020); Program Co-Chair (ASE2020); Area Chair for Artificial Intelligence and Software Engineering (ICSE2023); Program Co-Chair (FSE2024); Program Co-Chair (ICSE2025),"Singapore Management University; School of Computing and Information Systems, Singapore Management University"
+Foutse Khomh,Polytechnique Montréal,Canada,15,FSE2020; FSE2021; ICSE2022; ASE2022; ICSE2023; FSE2023; ASE2023; ICSE2024; FSE2024; ASE2024; ICSE2025; FSE2025; ASE2025; ICSE2026; ASE2026,Area Co-Chair for AI&SE (ICSE2024),Polytechnique Montréal; Polytechnique Montréal; École Polytechnique de Montréal
+Jie M. Zhang,Mistral AI and King's College London,United Kingdom,15,FSE2020; ASE2020; ASE2021; ICSE2022; FSE2022; ASE2022; ICSE2023; ASE2023; ICSE2024; FSE2024; ICSE2025; ASE2025; ICSE2026; FSE2026; ASE2026,Area Chair in AI and Software Engineering (ASE2025); Area Co-Chair for AI for Software Engineering (ICSE2026); Area Chair (ASE2026),"University College London, UK; University College London; King's College London; King’s College London; Mistral AI and King's College London"
+Tao Yue,Beihang University,China,15,ASE2020; ICSE2021; FSE2021; ASE2021; ICSE2022; ASE2022; ICSE2023; FSE2023; ASE2023; FSE2024; ICSE2025; ASE2025; ICSE2026; FSE2026; ASE2026,Area Chair (ASE2026),"Nanjing University of Aeronautics and Astronautics; Simula Research Laboratory; Simula Research Laboratory, Norway; Beihang University"
+Alberto Bacchelli,"IfI, University of Zurich",Switzerland,14,ASE2020; FSE2021; ASE2021; ICSE2022; ASE2022; ICSE2023; FSE2023; ASE2023; ICSE2024; ASE2024; ICSE2025; ASE2025; ICSE2026; ASE2026,Area Chair in Maintenance and Evolution (ASE2025); Area Co-Chair for Analytics (ICSE2026); Area Chair (ASE2026),"University of Zurich; IfI, University of Zurich"
+Alexander Serebrenik,Eindhoven University of Technology,Netherlands,14,ICSE2020; FSE2020; ASE2020; FSE2021; ASE2021; ICSE2022; ASE2022; FSE2023; ICSE2024; FSE2024; ICSE2025; ASE2025; ICSE2026; ASE2026,Area Co-Chair for Human and Social Aspects (ICSE2025),Eindhoven University of Technology
+Hongyu Zhang,Chongqing University,China,14,ASE2020; ICSE2021; ASE2021; FSE2022; ASE2022; ASE2023; ICSE2024; FSE2024; ICSE2025; FSE2025; ASE2025; ICSE2026; FSE2026; ASE2026,Area Chair in AI and Software Engineering (ASE2025),"University of Newcastle, Australia; The University of Newcastle; University of Newcastle; Chongqing University"
+Lingming Zhang,University of Illinois at Urbana-Champaign,United States,14,ICSE2020; FSE2020; ASE2020; ASE2021; FSE2022; ASE2022; ICSE2023; FSE2023; ASE2023; ICSE2024; ASE2024; ICSE2025; ASE2025; ICSE2026,Area Chair in AI +SE (ASE2024); Program Co-Chair (ASE2025); Area Co-Chair for AI for Software Engineering (ICSE2026),"The University of Texas at Dallas; University of Illinois at Urbana-Champaign, USA; University of Illinois at Urbana-Champaign"
+Mark Harman,"Meta Platforms, Inc. and UCL",United Kingdom,14,ICSE2020; FSE2020; ASE2020; ICSE2022; FSE2022; ICSE2023; FSE2023; ASE2023; ICSE2024; FSE2024; ICSE2025; ASE2025; ICSE2026; ASE2026,Area Chair in Maintenance and Evolution (ASE2025),"Facebook and University College London; University College London, UK; University College London; Meta Platforms, Inc. and UCL; Meta Platforms Inc. and UCL"
+Shahar Maoz,Tel Aviv University,Israel,14,ICSE2020; ASE2020; FSE2021; ASE2021; ICSE2022; ASE2022; ICSE2023; ICSE2024; FSE2024; ICSE2025; ASE2025; ICSE2026; FSE2026; ASE2026,Program Co-Chair (ASE2022),"Tel Aviv University; Tel Aviv University, Israel"
+Tao Xie,Peking University,China,14,ICSE2020; FSE2020; ICSE2021; FSE2021; ASE2022; ICSE2023; ASE2023; ICSE2024; FSE2024; ICSE2025; FSE2025; ASE2025; ICSE2026; ASE2026,Program Board (ICSE2020); Program Co-Chair (ICSE2021),Peking University
+Tingting Yu,University of Connecticut,United States,14,ICSE2020; FSE2020; ASE2020; ICSE2021; FSE2021; ASE2021; FSE2022; ICSE2023; FSE2024; ICSE2025; FSE2025; ICSE2026; FSE2026; ASE2026,,University of Kentucky; University of Cincinnati; University of Connecticut
+Antonio Filieri,AWS and Imperial College London,United States,13,ICSE2020; ICSE2022; FSE2022; ASE2022; ICSE2023; ASE2023; ICSE2024; ASE2024; ICSE2025; FSE2025; ASE2025; ICSE2026; ASE2026,,Imperial College London; AWS and Imperial College London
+Christoph Treude,Singapore Management University,Singapore,13,ICSE2020; FSE2020; ASE2020; ICSE2022; FSE2022; ICSE2023; ICSE2024; FSE2024; ASE2024; ICSE2025; FSE2025; ASE2025; FSE2026,Area Chair for Human and Social aspects (ICSE2024); PC Chair (FSE2026),"The University of Adelaide; University of Adelaide, Australia; University of Melbourne; Singapore Management University"
+Denys Poshyvanyk,William & Mary,United States,13,ICSE2020; ASE2020; FSE2021; ASE2021; ASE2022; ICSE2023; FSE2023; ASE2023; FSE2024; ICSE2025; FSE2025; ICSE2026; ASE2026,Program Board (ICSE2020); PC Chair (ASE2021); Area Chair for Artificial Intelligence and Software Engineering (ICSE2023); Program Co-Chair (FSE2025),William and Mary; College of William and Mary; William & Mary
+Dirk Beyer,LMU Munich,Germany,13,FSE2020; ICSE2021; FSE2021; ICSE2022; FSE2022; ASE2022; ASE2023; ICSE2024; FSE2024; ICSE2025; FSE2025; ASE2025; FSE2026,,"LMU Munich, Germany; LMU Munich"
+Hao Zhong,Shanghai Jiao Tong University,China,13,ICSE2020; FSE2020; ASE2021; ICSE2023; FSE2023; ASE2023; ICSE2024; FSE2024; ICSE2025; FSE2025; ASE2025; ICSE2026; ASE2026,,Shanghai Jiao Tong University
+Jun Sun,Singapore Management University,Singapore,13,ICSE2020; ASE2020; ICSE2021; FSE2021; ASE2021; ASE2022; ASE2023; ICSE2024; ICSE2025; FSE2025; ASE2025; FSE2026; ASE2026,Area Chair in Formal Aspects of Software Engineering (ASE2025),"Singapore Management University; Singapore Management University, Singapore"
+Junjie Chen,Tianjin University,China,13,ASE2021; FSE2022; ASE2022; FSE2023; ASE2023; ICSE2024; FSE2024; ASE2024; ICSE2025; ASE2025; ICSE2026; FSE2026; ASE2026,Review Process Chairs (ASE2021),Tianjin University
+Lei Ma,The University of Tokyo & University of Alberta,Japan,13,ASE2020; FSE2021; ASE2021; ICSE2022; FSE2022; ASE2022; ICSE2023; FSE2023; ASE2023; ASE2024; ICSE2025; ICSE2026; FSE2026,Area Co-Chair for AI for Software Engineering (ICSE2026),"Kyushu University; University of Alberta; Kyushu University, Japan; The University of Tokyo / University of Alberta; The University of Tokyo & University of Alberta"
+Leonardo Mariani,University of Milano-Bicocca,Italy,13,ICSE2020; FSE2020; ASE2020; FSE2021; ASE2021; ASE2022; ICSE2023; FSE2023; ASE2023; FSE2024; FSE2025; ASE2025; ASE2026,,University of Milano Bicocca; University of Milano-Bicocca
+Luciano Baresi,Politecnico di Milano,Italy,13,FSE2021; ICSE2022; ASE2022; ICSE2023; ASE2023; FSE2024; ASE2024; ICSE2025; FSE2025; ASE2025; ICSE2026; FSE2026; ASE2026,,Politecnico di Milano
+Maria Kechagia,National and Kapodistrian University of Athens,Greece,13,ASE2020; ASE2021; ICSE2022; ASE2022; ASE2023; ICSE2024; ASE2024; ICSE2025; FSE2025; ASE2025; ICSE2026; FSE2026; ASE2026,Area Chair (ASE2026),University College London; National and Kapodistrian University of Athens
+Massimiliano Di Penta,"University of Sannio, Italy",Italy,13,ICSE2020; FSE2020; ASE2020; FSE2021; ICSE2022; FSE2022; ASE2022; ICSE2023; FSE2023; ICSE2024; ICSE2025; ICSE2026; ASE2026,Program Board (ICSE2020); Co-chair (FSE2021); Software Analytics Area Chair (ICSE2022); Program Co-Chair (ICSE2023),"University of Sannio; University of Sannio, Italy"
+Xusheng Xiao,Arizona State University,United States,13,ASE2020; ICSE2021; ASE2021; ASE2022; ASE2023; FSE2024; ASE2024; ICSE2025; FSE2025; ASE2025; ICSE2026; FSE2026; ASE2026,,Case Western Reserve University; Arizona State University
+Ying Zou,"Queen's University, Kingston, Ontario",Canada,13,FSE2020; ASE2020; FSE2021; ASE2021; ASE2022; ICSE2023; FSE2023; ICSE2024; FSE2024; ICSE2025; FSE2025; ASE2025; FSE2026,,"Queen's University, Kingston, Ontario"
+Baishakhi Ray,Columbia University,United States,12,ICSE2020; FSE2020; ICSE2021; FSE2021; ASE2021; ICSE2022; FSE2022; ASE2023; ICSE2024; FSE2024; ASE2024; FSE2025,"Area Co-Chair for AI&SE, Auto-coding (ICSE2024); PC Co-Chair (ASE2024)","Columbia University, New York; Columbia University, USA; Columbia University; AWS AI Labs; Columbia University, New York; AWS AI Lab"
+Bernd Fischer,Stellenbosch University,South Africa,12,ICSE2020; ASE2020; FSE2021; ASE2021; ICSE2022; ASE2022; ICSE2023; ICSE2024; FSE2024; ICSE2025; ASE2025; ASE2026,Program Board (ICSE2020),"Stellenbosch University; Stellenbosch University, South Africa"
+Bonita Sharif,"University of Nebraska-Lincoln, USA",United States,12,ICSE2020; FSE2020; ASE2020; ICSE2021; FSE2021; ASE2021; FSE2022; ASE2022; ICSE2023; ICSE2024; FSE2024; FSE2025,,"University of Nebraska - Lincoln; University of Nebraska-Lincoln, USA"
+Chao Wang,University of Southern California,United States,12,ICSE2020; ASE2020; ASE2021; ICSE2022; FSE2022; ICSE2023; ICSE2024; FSE2024; ASE2024; ICSE2025; ASE2025; ASE2026,,University of Southern California; USC
+Chunyang Chen,TU Munich,Germany,12,ASE2022; ICSE2023; ASE2023; ICSE2024; FSE2024; ASE2024; ICSE2025; FSE2025; ASE2025; ICSE2026; FSE2026; ASE2026,,Monash University; Technical University of Munich (TUM); TU Munich
+Fabio Palomba,University of Salerno,Italy,12,ASE2020; ASE2021; ICSE2023; FSE2023; FSE2024; ASE2024; ICSE2025; FSE2025; ASE2025; ICSE2026; FSE2026; ASE2026,,University of Salerno
+Gabriele Bavota,Software Institute @ Università della Svizzera Italiana,Switzerland,12,ASE2020; ICSE2021; FSE2021; ASE2021; ICSE2022; ASE2022; FSE2023; ICSE2024; FSE2024; ICSE2025; FSE2025; ICSE2026,Area Co-Chair for Evolution (ICSE2026),"USI Lugano, Switzerland; Software Institute, USI Università della Svizzera italiana; Università della Svizzera italiana (USI); Software Institute @ Università della Svizzera Italiana"
+Gordon Fraser,University of Passau,Germany,12,ICSE2020; FSE2020; FSE2021; ASE2021; ICSE2022; FSE2022; ASE2022; ICSE2023; FSE2024; ICSE2025; FSE2025; ASE2026,Program Board (ICSE2020); Area Co-Chair for Testing and Analysis (ICSE2025); Area Chair (ASE2026),University of Passau
+Iftekhar Ahmed,University of California at Irvine,United States,12,ASE2020; ICSE2023; FSE2023; ASE2023; FSE2024; ASE2024; ICSE2025; FSE2025; ASE2025; ICSE2026; FSE2026; ASE2026,,"University of California at Irvine, USA; University of California at Irvine; University of California, Irvine"
+Justyna Petke,University College London,United Kingdom,12,FSE2020; ASE2020; FSE2021; ASE2021; FSE2022; ASE2022; ICSE2023; ASE2023; ICSE2024; ASE2024; ASE2025; ASE2026,Area Chair in AI and Software Engineering (ASE2025); Program Co-Chair (ASE2026),University College London
+Li Li,Beihang University,China,12,ASE2020; ASE2021; ASE2022; ICSE2023; FSE2023; ASE2023; FSE2024; ICSE2025; ASE2025; ICSE2026; FSE2026; ASE2026,,"Monash University, Australia; Monash University; Beihang University"
+Marcel Böhme,MPI-SP - CISPA Helmholtz Center for Information Security,Germany,12,ICSE2020; ASE2020; ICSE2021; ASE2021; FSE2022; ICSE2023; ICSE2024; FSE2024; ASE2024; ICSE2025; ASE2025; ASE2026,Area Chair for Dependability and Security (ICSE2024); Area Chair in Security (ASE2024); Program Co-Chair (ASE2025),"Monash University; Monash University, Australia; MPI-SP, Germany and Monash University, Australia; MPI-SP; MPI-SP, Bochum; MPI for Security and Privacy; MPI-SP - CISPA Helmholtz Center for Information Security"
+Raula Gaikovina Kula,The University of Osaka,Japan,12,ASE2020; ICSE2021; ASE2021; ICSE2022; ASE2022; ICSE2023; ASE2023; FSE2024; ASE2024; ICSE2025; FSE2025; FSE2026,,Nara Institute of Science and Technology; NAIST; Osaka University; The University of Osaka
+Tim Menzies,North Carolina State University,United States,12,ICSE2020; ASE2021; ICSE2022; ICSE2023; FSE2024; ASE2024; ICSE2025; FSE2025; ASE2025; ICSE2026; FSE2026; ASE2026,Area Co-Chair for AI for Software Engineering (ICSE2026); Area Chair (ASE2026),North Carolina State University
+Xin Peng,Fudan University,China,12,FSE2020; ASE2020; ICSE2021; FSE2021; ASE2021; FSE2022; ICSE2023; ICSE2024; FSE2024; ICSE2025; ASE2025; FSE2026,Area Co-Chair for Evolution (ICSE2025),"Fudan University, China; Fudan University"
+Yi Li,Nanyang Technological University,Singapore,12,ASE2020; FSE2021; ASE2021; ASE2022; ICSE2023; FSE2023; ICSE2024; FSE2024; ICSE2025; ASE2025; FSE2026; ASE2026,,Nanyang Technological University
+Zhenchang Xing,CSIRO's Data61,Australia,12,ICSE2020; FSE2020; ICSE2021; ASE2021; ICSE2022; FSE2022; FSE2023; ICSE2024; ICSE2025; ASE2025; ICSE2026; FSE2026,Area Chair in Human and Social Aspects (ASE2025),"Australia National University; Australian National University, Australia; Australian National University; CSIRO’s Data61; Australian National University; Data61; CSIRO's Data61"
+Abhik Roychoudhury,National University of Singapore,Singapore,11,ICSE2020; FSE2020; ASE2020; ICSE2021; FSE2021; ASE2021; ASE2022; ICSE2023; ICSE2024; FSE2024; ICSE2026,Program Board (ICSE2020); Area Chair for Dependability (ICSE2023); Program Co-Chair (ICSE2024),"National University of Singapore, Singapore; National University of Singapore"
+Andrea Zisman,The Open University,United Kingdom,11,ICSE2020; FSE2020; ASE2020; FSE2021; ASE2021; ICSE2022; FSE2022; FSE2023; ICSE2024; ICSE2025; FSE2025,"Requirements, Modeling, and Design Area Chair (ICSE2022)",The Open University
+Andreas Zeller,CISPA Helmholtz Center for Information Security,Germany,11,ASE2020; ICSE2021; FSE2021; ICSE2022; ICSE2023; FSE2023; ICSE2025; ASE2025; ICSE2026; FSE2026; ASE2026,PC Co-Chair (ICSE2022); Area Chair in Testing and Analysis (ASE2025); Area Chair (ASE2026),"CISPA, Germany; CISPA Helmholtz Center for Information Security; CISPA"
+Andy Zaidman,TU Delft,Netherlands,11,ASE2020; ICSE2021; FSE2021; ASE2021; ICSE2022; FSE2022; ASE2022; ICSE2023; ICSE2024; ICSE2025; ICSE2026,Area Co-Chair for Analytics (ICSE2024),Delft University of Technologu; Delft University of Technology; TU Delft
+Chang Xu,Nanjing University,China,11,ICSE2020; FSE2021; ASE2022; ASE2023; ICSE2024; ASE2024; ICSE2025; FSE2025; ASE2025; FSE2026; ASE2026,,Nanjing University
+Emerson Murphy-Hill,Microsoft,United States,11,ICSE2020; FSE2020; ASE2020; ICSE2021; ICSE2022; ICSE2023; FSE2024; ICSE2025; FSE2025; ICSE2026; FSE2026,Program Board (ICSE2020),Google; Microsoft
+Jianjun Zhao,Kyushu University,Japan,11,ICSE2020; ASE2020; ICSE2021; FSE2021; ASE2021; FSE2024; ICSE2025; FSE2025; ASE2025; ICSE2026; ASE2026,,Kyushu University
+Marcelo d'Amorim,North Carolina State University,United States,11,ICSE2020; FSE2020; ICSE2021; FSE2021; FSE2022; ICSE2023; ICSE2024; ICSE2025; ASE2025; ICSE2026; ASE2026,,"Federal University of Pernambuco; North Carolina State University, United States / Federal University of Pernambuco, Brazil; North Carolina State University"
+Mike Papadakis,University of Luxembourg,Luxembourg,11,ICSE2020; FSE2020; FSE2022; ICSE2023; FSE2023; ICSE2024; FSE2024; ASE2024; ICSE2025; ICSE2026; FSE2026,"Committee Member, Cycle 1 only (ICSE2026)","University of Luxembourg; University of Luxembourg, Luxembourg"
+Nan Niu,University of North Florida,United States,11,ICSE2021; ASE2022; ASE2023; ICSE2024; FSE2024; ASE2024; ICSE2025; FSE2025; ICSE2026; FSE2026; ASE2026,,University of Cincinnati; University of North Florida
+Sam Malek,University of California at Irvine,United States,11,ICSE2020; FSE2021; FSE2022; ASE2022; FSE2023; ASE2023; ICSE2024; ASE2024; FSE2025; ASE2025; ASE2026,,"University of California, Irvine; University of California at Irvine; University of California at Irvine, USA"
+Sebastian Proksch,Delft University of Technology,Netherlands,11,ASE2020; ASE2021; ICSE2022; ASE2022; ICSE2023; ASE2023; ICSE2024; FSE2024; ICSE2025; FSE2025; ICSE2026,,"Delft University of Technology, Netherlands; Delft University of Technology"
+Sergey Mechtaev,Peking University,China,11,ASE2020; FSE2021; ASE2021; FSE2023; ICSE2024; ASE2024; ICSE2025; FSE2025; ASE2025; ICSE2026; FSE2026,,University College London; Peking University
+Shin Hwei Tan,Concordia University,Canada,11,ICSE2020; FSE2020; ASE2020; ASE2021; FSE2022; ASE2022; FSE2023; ICSE2024; FSE2024; ICSE2025; ICSE2026,,Southern University of Science and Technology; Concordia University
+Shiva Nejati,University of Ottawa,Canada,11,ICSE2020; FSE2020; FSE2021; ICSE2022; ASE2022; ICSE2023; ASE2023; ICSE2024; ICSE2025; ASE2025; ASE2026,Program Board (ICSE2020); Area Chair in AI and Software Engineering (ASE2025); Program Co-Chair (ASE2026),"University of Ottawa; University of Ottawa, Canada / University of Luxembourg, Luxembourg"
+Tegawendé F. Bissyandé,University of Luxembourg,Luxembourg,11,ASE2020; ICSE2021; ASE2021; ICSE2022; ASE2022; ICSE2023; ICSE2025; ASE2025; ICSE2026; FSE2026; ASE2026,Area Co-Chair for Analytics (ICSE2025),"University of Luxembourg, Luxembourg; SnT, University of Luxembourg; University of Luxembourg"
+Yuan Tian,"Queen's University, Kingston, Ontario",Canada,11,ASE2020; ICSE2021; ASE2021; ASE2022; ASE2023; FSE2024; ICSE2025; FSE2025; ICSE2026; FSE2026; ASE2026,,"Queens University, Kingston, Canada; Queen's University, Kingston, Ontario"
+Zhiyuan Wan,Zhejiang University,China,11,ASE2020; ICSE2022; FSE2023; FSE2024; ASE2024; ICSE2025; FSE2025; ASE2025; ICSE2026; FSE2026; ASE2026,,Zhejiang University
+Christian Bird,Microsoft Research,United States,10,ICSE2020; ASE2020; ICSE2022; FSE2022; ASE2022; ICSE2023; ASE2023; ICSE2024; FSE2024; ICSE2025,Area Co-Chair for AI for Software Engineering (ICSE2025),Microsoft Research
+Darko Marinov,University of Illinois at Urbana-Champaign,United States,10,ASE2020; ASE2021; FSE2022; ASE2022; FSE2023; ICSE2024; ASE2024; ASE2025; FSE2026; ASE2026,Area Chair in Testing and Analysis (ASE2025),University of Illinois at Urbana-Champaign
+Earl T. Barr,University College London,United Kingdom,10,ASE2020; ICSE2021; ASE2021; FSE2022; ASE2022; FSE2024; ICSE2025; ASE2025; ICSE2026; FSE2026,,"University College London; University College London, UK"
+Elena Sherman,Boise State University,United States,10,ICSE2020; ASE2020; ASE2021; FSE2022; ASE2022; ICSE2023; ASE2023; ICSE2025; FSE2025; ASE2025,,Boise State University
+Grace Lewis,Carnegie Mellon Software Engineering Institute,United States,10,ASE2020; ASE2021; ICSE2022; ASE2022; ASE2023; ICSE2024; ICSE2025; ASE2025; ICSE2026; FSE2026,,Carnegie Mellon Software Engineering Institute
+Joshua Garcia,"University of California, Irvine",United States,10,FSE2020; ASE2020; ICSE2021; ICSE2022; ICSE2023; FSE2024; ICSE2025; FSE2025; ICSE2026; FSE2026,,"University of California, Irvine"
+Jürgen Cito,TU Wien,Austria,10,FSE2020; ASE2020; FSE2021; ASE2021; ICSE2022; ICSE2023; FSE2023; ICSE2024; FSE2024; ICSE2025,,TU Wien and MIT; TU Vienna; Facebook; TU Wien and Facebook; TU Wien and Meta; TU Wien
+Lingxiao Jiang,Singapore Management University,Singapore,10,ASE2020; ASE2021; FSE2022; ICSE2023; ICSE2024; FSE2024; ICSE2025; FSE2025; ASE2025; FSE2026,,Singapore Management University
+Minghui Zhou,Peking University,China,10,ICSE2020; ASE2020; FSE2021; ASE2021; FSE2022; ICSE2023; ICSE2024; ASE2024; ICSE2026; FSE2026,PC Co-Chair (ASE2024),"Peking University; Peking University, China"
+Patanamon Thongtanunam,University of Melbourne,Australia,10,ICSE2020; FSE2020; ASE2020; FSE2021; ASE2021; ASE2022; ICSE2023; ICSE2024; FSE2025; ICSE2026,Area Co-Chair for Analytics (ICSE2026),The University of Melbourne; University of Melbourne
+Rachel Tzoref-Brill,IBM Research,Israel,10,FSE2020; ICSE2021; FSE2021; FSE2022; ASE2022; ICSE2023; ICSE2024; FSE2024; ICSE2025; ICSE2026,,IBM Research
+Shaowei Wang,University of Manitoba,Canada,10,ASE2020; ASE2022; ICSE2023; ASE2023; FSE2024; ASE2024; FSE2025; ASE2025; FSE2026; ASE2026,,"Mississippi State University; University of Manitoba; Department of Computer Science, University of Manitoba, Canada"
+Shing-Chi Cheung,Hong Kong University of Science and Technology; Guangzhou HKUST Fok Ying Tung Research Institute,Hong Kong,10,ICSE2020; ICSE2021; ASE2021; ICSE2024; FSE2024; ICSE2025; FSE2025; ASE2025; FSE2026; ASE2026,Program Board (ICSE2020),"Department of Computer Science and Engineering, The Hong Kong University of Science and Technology; Hong Kong University of Science and Technology; Hong Kong University of Science and Technology; Guangzhou HKUST Fok Ying Tung Research Institute"
+Sven Apel,Saarland University,Germany,10,ICSE2020; FSE2020; ASE2020; FSE2021; ASE2021; ASE2022; ICSE2024; FSE2024; ASE2025; ASE2026,Program Board (ICSE2020); Area Chair in Software Analytics (ASE2025); Area Chair (ASE2026),"Saarland University; Saarland University, Germany"
+Tevfik Bultan,University of California at Santa Barbara,United States,10,ICSE2020; FSE2020; ICSE2022; ICSE2024; FSE2024; ASE2024; ICSE2025; ASE2025; ICSE2026; ASE2026,Dependability Area Chair (ICSE2022),"University of California, Santa Barbara; University of California at Santa Barbara"
+Xiangyu Zhang,Purdue University,United States,10,ICSE2020; FSE2020; ASE2020; ICSE2022; FSE2022; ICSE2023; ASE2023; FSE2024; ASE2024; FSE2025,Program Board (ICSE2020); Area Chair in Program Analysis and Verification (ASE2024),"Purdue University; Purdue University, USA"
+Chengnian Sun,University of Waterloo,Canada,9,FSE2020; ASE2020; FSE2022; FSE2024; ASE2024; ICSE2025; ASE2025; ICSE2026; FSE2026,,University of Waterloo
+Christian Kästner,Carnegie Mellon University,United States,9,ICSE2020; ASE2020; FSE2021; ASE2021; ICSE2022; ICSE2024; FSE2024; FSE2025; ICSE2026,Area Co-Chair for Human and Social Aspects (ICSE2026),"Carnegie Mellon University; Carnegie Mellon University, USA"
+Corina S. Pasareanu,"Carnegie Mellon University Silicon Valley, NASA Ames Research Center",United States,9,FSE2020; ASE2021; ICSE2022; FSE2022; ASE2022; ICSE2023; ASE2023; ICSE2025; ICSE2026,Area Chair for Analysis and Testing (ICSE2023); Program Co-Chair (ICSE2025),"Carnegie Mellon University Silicon Valley, NASA Ames Research Center; Carnegie Mellon University"
+Cristian Cadar,Imperial College London,United Kingdom,9,ICSE2020; FSE2021; ICSE2022; FSE2022; ICSE2023; ICSE2024; FSE2024; ASE2024; ASE2025,Program Board (ICSE2020); Program Co-Chair (FSE2022); Area Co-Chair for Testing and Analysis (ICSE2024); Area Chair in Software Testing (ASE2024); Area Chair in Security and Other Non-Functional Properties (ASE2025),"Imperial College London; Imperial College London, UK"
+Cuiyun Gao,"Harbin Institute of Technology, Shenzhen",China,9,ASE2020; ASE2021; ASE2023; FSE2024; ASE2024; ICSE2025; FSE2025; ICSE2026; FSE2026,,"Harbin Institute of Technology; Harbin Institute of Technology, Shenzhen"
+Diomidis Spinellis,AUEB & TU Delft,Greece,9,ICSE2020; FSE2020; ICSE2022; FSE2022; ICSE2023; ICSE2024; FSE2025; ASE2025; ICSE2026,Program Board (ICSE2020),Athens University of Economics and Business; Athens University of Economics and Business; Delft University of Technology; Athens University of Economics and Business & Delft University of Technology; AUEB & TU Delft
+Domenico Bianculli,University of Luxembourg,Luxembourg,9,ASE2020; FSE2021; ICSE2022; ASE2022; ASE2023; ICSE2024; FSE2024; FSE2025; FSE2026,,University of Luxembourg
+Eunsuk Kang,Carnegie Mellon University,United States,9,ASE2020; ASE2021; ASE2022; ASE2023; ICSE2024; ICSE2025; ASE2025; ICSE2026; ASE2026,,"Carnegie Mellon University, USA; Carnegie Mellon University"
+Federica Sarro,University College London,United Kingdom,9,ICSE2020; FSE2020; FSE2021; ICSE2022; FSE2022; ASE2022; ICSE2023; ASE2023; ASE2024,Program Board (ICSE2020); Area Chair in Empirical Software Engineering (ASE2024),"University College London, UK; University College London"
+Fiorella Zampetti,"University of Sannio, Italy",Italy,9,ICSE2023; FSE2024; ASE2024; ICSE2025; FSE2025; ASE2025; ICSE2026; FSE2026; ASE2026,,"University of Sannio, Italy"
+Gail Kaiser,Columbia University,United States,9,ICSE2020; FSE2020; FSE2022; FSE2023; ICSE2024; FSE2024; ASE2024; ICSE2025; ASE2025,,Columbia University
+Haipeng Cai,"University at Buffalo, SUNY",United States,9,FSE2023; FSE2024; ASE2024; ICSE2025; FSE2025; ASE2025; ICSE2026; FSE2026; ASE2026,,"Washington State University; University at Buffalo, SUNY"
+Jacques Klein,University of Luxembourg,Luxembourg,9,ICSE2020; ASE2020; ASE2021; ASE2022; ICSE2025; ASE2025; ICSE2026; FSE2026; ASE2026,Area Co-Chair for Dependability and Security (ICSE2026),"University of Luxembourg, SnT; University of Luxembourg, Luxembourg; University of Luxembourg"
+Julia Lawall,Inria,France,9,ASE2020; ICSE2021; ASE2022; ICSE2023; ICSE2024; FSE2024; FSE2025; ICSE2026; FSE2026,PC Chair (FSE2026),Inria
+Kelly Blincoe,University of Auckland,New Zealand,9,ICSE2020; FSE2020; ICSE2021; FSE2021; FSE2022; ICSE2023; FSE2023; ICSE2025; ICSE2026,Area Chair for Software Analytics (ICSE2023); Program Co-Chair (FSE2023),University of Auckland
+Kevin Moran,University of Central Florida,United States,9,ASE2020; ASE2021; ASE2022; ICSE2023; ASE2023; ICSE2025; ASE2025; ICSE2026; ASE2026,"Review Process Chairs (ASE2021); Committee Member, Cycle 1 only (ICSE2026)",William & Mary/George Mason University; George Mason University; University of Central Florida
+Martin Pinzger,Universität Klagenfurt,Austria,9,ICSE2021; FSE2021; FSE2022; FSE2023; ICSE2024; FSE2024; ICSE2025; FSE2025; FSE2026,,Alpen-Adria-Universität Klagenfurt; Universität Klagenfurt
+Michael Lyu,Chinese University of Hong Kong,China,9,FSE2020; ICSE2021; FSE2022; FSE2023; FSE2024; ICSE2025; ASE2025; FSE2026; ASE2026,,CUHK; The Chinese University of Hong Kong; Chinese University of Hong Kong
+Ming Wen,Huazhong University of Science and Technology,China,9,ASE2021; FSE2022; ASE2023; FSE2024; ASE2024; FSE2025; ASE2025; ICSE2026; ASE2026,,Huazhong University of Science and Technology
+Nicole Novielli,University of Bari,Italy,9,ICSE2021; FSE2021; ICSE2022; FSE2022; ICSE2023; FSE2024; ICSE2025; FSE2025; ICSE2026,,University of Bari
+Paola Inverardi,Gran Sasso Science Institute,Italy,9,ICSE2020; FSE2020; ICSE2021; ICSE2023; ICSE2024; ICSE2025; FSE2025; ASE2025; FSE2026,,University of L'Aquila; Gran Sasso Science Institute (GSSI); Gran Sasso Science Institute
+Romain Robbes,"CNRS, LaBRI, University of Bordeaux",France,9,ICSE2022; FSE2022; ICSE2023; FSE2024; ICSE2025; ASE2025; ICSE2026; FSE2026; ASE2026,,"Free University of Bozen-Bolzano; CNRS, LaBRI, University of Bordeaux"
+Rui Abreu,University of Porto,Portugal,9,ICSE2021; FSE2021; ASE2022; ICSE2023; ASE2023; FSE2024; ASE2025; FSE2026; ASE2026,,"Faculty of Engineering, University of Porto, Portugal; University of Porto; Faculty of Engineering, University of Porto; Meta & University of Porto; Faculty of Engineering of the University of Porto, Portugal"
+Shiyi Wei,University of Texas at Dallas,United States,9,FSE2020; ICSE2023; FSE2023; ASE2024; ICSE2025; FSE2025; ASE2025; ICSE2026; ASE2026,,The University of Texas at Dallas; University of Texas at Dallas
+Song Wang,York University,Canada,9,FSE2020; ICSE2022; FSE2023; ASE2023; ICSE2025; ASE2025; ICSE2026; FSE2026; ASE2026,,York University
+Thomas Fritz,University of Zurich,Switzerland,9,FSE2020; ICSE2021; ICSE2022; ASE2022; ICSE2023; FSE2023; ICSE2025; ICSE2026; ASE2026,,University of Zurich
+Thorsten Berger,Ruhr University Bochum,Sweden,9,ICSE2020; FSE2020; ICSE2021; ASE2022; ICSE2023; ASE2023; ICSE2025; ICSE2026; FSE2026,,"Chalmers | University of Gothenburg; Chalmers University of Technology, Sweden / University of Gothenburg, Sweden; Ruhr University Bochum"
+Tianyi Zhang,Purdue University,United States,9,FSE2022; ASE2023; ICSE2024; ASE2024; ICSE2025; FSE2025; ASE2025; ICSE2026; ASE2026,,Purdue University
+Wei Le,Iowa State University,United States,9,FSE2020; ICSE2021; ASE2021; ICSE2022; FSE2022; ICSE2023; FSE2024; ICSE2025; FSE2026,Area Co-Chair for Software Engineering for AI (ICSE2025),"Iowa State University; Dept. of Computer Science, Iowa State University"
+Wei Yang,UT Dallas,United States,9,ICSE2021; ASE2022; ICSE2023; ASE2023; FSE2024; ASE2024; ICSE2025; ICSE2026; FSE2026,,University of Texas at Dallas; UT Dallas
+Weiyi Shang,University of Waterloo,Canada,9,ICSE2020; ICSE2021; ASE2022; ASE2023; ICSE2024; ICSE2025; FSE2025; ASE2025; ASE2026,,Concordia University; University of Waterloo
+Yijun Yu,"The Open University, UK",United Kingdom,9,ICSE2020; ASE2020; FSE2021; ASE2021; ICSE2022; FSE2024; FSE2025; ASE2025; ASE2026,,"The Open University, UK"
+Yiling Lou,University of Illinois at Urbana-Champaign,United States,9,ASE2022; ICSE2023; FSE2023; ASE2023; ICSE2024; FSE2024; ASE2024; ICSE2025; ICSE2026,,Purdue University; Fudan University; University of Illinois at Urbana-Champaign
+Yingfei Xiong,Peking University,China,9,ICSE2020; FSE2020; ICSE2021; FSE2021; FSE2022; ICSE2023; ICSE2024; ASE2025; ICSE2026,Area Chair in AI and Software Engineering (ASE2025),"Peking University, China; Peking University"
+Yu Jiang,Tsinghua University,China,9,ICSE2021; ICSE2024; FSE2024; ASE2024; ICSE2025; FSE2025; ASE2025; ICSE2026; ASE2026,,Tsinghua University
+Yutian Tang,University of Glasgow,United Kingdom,9,FSE2023; ASE2023; FSE2024; ASE2024; ICSE2025; ASE2025; ICSE2026; FSE2026; ASE2026,,"University of Glasgow; University of Glasgow, United Kingdom"
+Zhi Jin,Wuhan University; Peking University,China,9,FSE2020; ICSE2021; FSE2021; ICSE2022; ICSE2024; ASE2024; ICSE2025; ASE2025; ASE2026,Area Chair (ICSE2021),Peking University; Wuhan University; Peking University
+Ajitha Rajan,The University of Edinburgh,United Kingdom,8,FSE2022; FSE2023; ICSE2024; FSE2024; ASE2024; ASE2025; FSE2026; ASE2026,,University of Edinburgh; The University of Edinburgh
+Aldeida Aleti,Monash University,Australia,8,ASE2020; ICSE2022; FSE2022; ICSE2024; ICSE2025; ICSE2026; FSE2026; ASE2026,Area Chair (ASE2026),Monash University
+Andrea Stocco,TU Munich; fortiss,Germany,8,FSE2021; ASE2022; ASE2023; FSE2025; ASE2025; ICSE2026; FSE2026; ASE2026,Review Process Co-Chair (ASE2022); Area Chair (ASE2026),"Università della Svizzera italiana (USI); Technical University of Munich & fortiss; Technical University of Munich, fortiss; TU Munich; fortiss"
+Gregorio Robles,Universidad Rey Juan Carlos,Spain,8,FSE2020; FSE2021; ICSE2022; FSE2022; ICSE2023; ICSE2024; ICSE2025; FSE2025,,Universidad Rey Juan Carlos
+Guangdong Bai,City University of Hong Kong,Hong Kong,8,ASE2023; FSE2024; ASE2024; ICSE2025; FSE2025; ASE2025; ICSE2026; ASE2026,,University of Queensland; City University of Hong Kong
+Gunel Jahangirova,King's College London,United Kingdom,8,ICSE2023; FSE2023; ASE2023; ICSE2024; FSE2024; ICSE2025; ICSE2026; ASE2026,,King's College London; Università della Svizzera italiana
+Guowei Yang,University of Queensland,Australia,8,ICSE2023; ASE2023; FSE2024; ICSE2025; FSE2025; ASE2025; ICSE2026; FSE2026,,University of Queensland
+Ipek Ozkaya,Carnegie Mellon University,United States,8,ASE2020; ICSE2022; FSE2022; ASE2022; ASE2023; ICSE2024; ICSE2025; ICSE2026,Area Co-Chair for Software Engineering for AI (ICSE2026),Carnegie Mellon Software Engineering Institute; Carnegie Mellon University
+Jiajun Jiang,Tianjin University,China,8,ASE2021; ASE2023; ICSE2024; FSE2024; ICSE2025; FSE2025; ASE2025; ASE2026,,Tianjin University
+Jooyong Yi,UNIST,South Korea,8,ICSE2021; FSE2022; FSE2024; ICSE2025; FSE2025; ASE2025; FSE2026; ASE2026,,UNIST (Ulsan National Institute of Science and Technology); UNIST
+Juan Zhai,University of Massachusetts at Amherst,United States,8,ASE2023; FSE2024; ASE2024; ICSE2025; FSE2025; ASE2025; ICSE2026; ASE2026,,"University of Massachusetts Amherst; University of Massachusetts, Amherst; University of Massachusetts at Amherst"
+Julia Rubin,The University of British Columbia,Canada,8,ASE2020; ICSE2021; ASE2021; ASE2022; ICSE2023; ICSE2024; ASE2025; FSE2026,Program Co-Chair (ASE2022); Area Chair in Testing and Analysis (ASE2025),"University of British Columbia, Canada; University of British Columbia; The University of British Columbia"
+Liliana Pasquale,University College Dublin & Lero,Ireland,8,ICSE2020; ICSE2021; FSE2022; ICSE2023; ICSE2025; FSE2025; ASE2025; FSE2026,,University College Dublin & Lero
+Lingfeng Bao,Zhejiang University,China,8,ASE2020; ASE2021; FSE2024; ASE2024; ICSE2025; FSE2025; ASE2025; ASE2026,,Zhejiang University
+Mario Linares-Vásquez,Universidad de los Andes,Colombia,8,ICSE2020; ICSE2021; FSE2021; ASE2021; ICSE2022; FSE2023; ASE2023; FSE2025,,Universidad de los Andes
+Marsha Chechik,University of Toronto,Canada,8,ICSE2020; FSE2020; FSE2021; FSE2022; ICSE2023; FSE2023; FSE2024; ASE2025,Program Board (ICSE2020); Co-chair (FSE2021); Area Chair in Security and Other Non-Functional Properties (ASE2025),University of Toronto
+Mehrdad Sabetzadeh,University of Ottawa,Canada,8,ICSE2020; ICSE2021; FSE2021; ICSE2022; ASE2022; ASE2023; ASE2025; FSE2026,,"University of Ottawa; EECS, University of Ottawa"
+Michael Vierhauser,University of Innsbruck,Austria,8,ICSE2020; ASE2020; ASE2021; ICSE2022; ASE2022; ASE2023; ICSE2024; ICSE2025,,Johannes Kepler University Linz; JKU Linz; University of Innsbruck
+Pinjia He,"Chinese University of Hong Kong, Shenzhen",China,8,FSE2023; ICSE2024; FSE2024; ASE2024; ICSE2025; FSE2025; ASE2025; ICSE2026,,"The Chinese University of Hong Kong, Shenzhen; Chinese University of Hong Kong, Shenzhen"
+Reyhaneh Jabbarvand,University of Illinois at Urbana-Champaign,United States,8,FSE2022; ICSE2023; ICSE2024; FSE2024; FSE2025; ASE2025; ICSE2026; FSE2026,,University of Illinois at Urbana-Champaign
+Saba Alimadadi,Simon Fraser University,Canada,8,ASE2020; ICSE2021; ICSE2022; ASE2022; ICSE2024; ICSE2025; ASE2025; ICSE2026,,Simon Fraser University
+Shane McIntosh,University of Waterloo,Canada,8,ICSE2020; FSE2020; ICSE2021; ICSE2023; FSE2023; ICSE2025; ICSE2026; ASE2026,Area Chair (ASE2026),McGill University; University of Waterloo
+Shin Yoo,KAIST,South Korea,8,ICSE2020; FSE2020; ASE2020; FSE2021; FSE2022; ICSE2024; ICSE2025; ASE2026,Area Co-Chair for Testing and Analysis (ICSE2024); Area Chair (ASE2026),Korea Advanced Institute of Science and Technology; KAIST
+Sudipta Chattopadhyay,"University of Missouri - Kansas City (UMKC), United States of America",,8,FSE2022; ASE2022; ICSE2023; ASE2023; FSE2024; ICSE2025; ASE2025; ASE2026,,"Singapore University of Technology and Design; University of Missouri - Kansas City (UMKC), United States of America"
+Tao Zhang,Macau University of Science and Technology,Macao SAR China,8,FSE2023; ASE2023; FSE2024; ASE2024; ICSE2025; ICSE2026; FSE2026; ASE2026,,Macau University of Science and Technology
+Vladimir Kovalenko,JetBrains Research,Netherlands,8,ASE2022; ASE2023; FSE2024; ICSE2025; FSE2025; ASE2025; ICSE2026; ASE2026,,JetBrains Research
+Xiaoyuan Xie,Wuhan University,China,8,ASE2020; ICSE2021; ASE2023; ICSE2024; FSE2024; ICSE2025; FSE2026; ASE2026,,"Wuhan University, China; School of Computer Science, Wuhan University, China; Wuhan University"
+Xing Hu,Zhejiang University,China,8,ASE2023; ASE2024; ICSE2025; FSE2025; ASE2025; ICSE2026; FSE2026; ASE2026,,Zhejiang University
+Yan Cai,Institute of Software at Chinese Academy of Sciences,China,8,ICSE2021; FSE2022; ASE2024; ICSE2025; FSE2025; ASE2025; ICSE2026; ASE2026,,"Institute of Software, Chinese Academy of Sciences; Institute of Software at Chinese Academy of Sciences"
+Yang Liu,Nanyang Technological University,Singapore,8,ASE2020; ICSE2021; ASE2021; ASE2022; ICSE2024; ICSE2025; ASE2025; ASE2026,,"Nanyang Technological University, Singapore; Nanyang Technological University"
+Yepang Liu,Southern University of Science and Technology,China,8,ASE2020; ASE2021; ASE2024; ICSE2025; FSE2025; ASE2025; ICSE2026; ASE2026,,Southern University of Science and Technology
+Yiming Tang,Rochester Institute of Technology,United States,8,FSE2023; ASE2023; ASE2024; ICSE2025; ASE2025; ICSE2026; FSE2026; ASE2026,,Rochester Institute of Technology
+Ying Wang,Northeastern University,China,8,ASE2022; ASE2023; ASE2024; ICSE2025; FSE2025; ASE2025; FSE2026; ASE2026,,"Northeastern University, China; Northeastern University"
+Yulei Sui,University of New South Wales,Australia,8,ICSE2021; FSE2022; ASE2022; ASE2023; ICSE2024; ICSE2025; ASE2025; FSE2026,,"University of Technology Sydney; University of New South Wales; University of New South Wales, Sydney; UNSW"
+Yun Lin,Shanghai Jiao Tong University,China,8,FSE2023; FSE2024; ICSE2025; FSE2025; ASE2025; ICSE2026; FSE2026; ASE2026,,Shanghai Jiao Tong University
+Zhen Dong,Fudan University,China,8,ASE2022; ASE2023; ICSE2024; ASE2024; ICSE2025; FSE2025; ASE2025; ICSE2026,,"Fudan University, China; Fudan University"
+Alessandro Garcia,PUC-Rio,Brazil,7,ICSE2020; FSE2020; ICSE2022; FSE2022; ASE2022; ICSE2023; FSE2023,,PUC-Rio
+Amiangshu Bosu,Wayne State University,United States,7,ASE2021; ICSE2024; FSE2024; ICSE2025; FSE2025; ASE2025; FSE2026,,Wayne State University
+Antonia Bertolino,"National Research Council, Italy",Italy,7,ICSE2020; FSE2021; ICSE2022; FSE2022; ICSE2023; FSE2023; ICSE2024,Program Board (ICSE2020); Area Co-Chair for Testing and Analysis (ICSE2024),"CNR-ISTI; ISTI-CNR; National Research Council, Italy"
+Arie van Deursen,TU Delft,Netherlands,7,ICSE2020; ASE2020; ICSE2021; ASE2022; ASE2023; ICSE2025; ASE2025,Program Board (ICSE2020); Program Co-Chair (ICSE2021),"Delft University of Technology; Delft University of Technology, Netherlands; TU Delft"
+August Shi,University of Texas at Austin,United States,7,ASE2021; ASE2023; FSE2024; ASE2024; FSE2025; ASE2025; ASE2026,,University of Texas at Austin; The University of Texas at Austin
+Chunrong Fang,Nanjing University,China,7,ASE2022; FSE2023; ASE2023; ASE2024; FSE2025; ASE2025; ASE2026,,Nanjing University
+Claire Le Goues,Carnegie Mellon University,United States,7,ASE2020; ICSE2022; ASE2022; ICSE2023; ICSE2024; ASE2024; FSE2025,"Program Co-Chair (ASE2020); Area Co-Chair for AI&SE, Auto-coding (ICSE2024); Area Chair in AI +SE (ASE2024)",Carnegie Mellon University
+Collin McMillan,University of Notre Dame,United States,7,ICSE2020; ASE2021; ASE2022; ICSE2023; ASE2023; FSE2025; FSE2026,,University of Notre Dame
+Dongmei Zhang,Microsoft,China,7,ICSE2020; ICSE2021; FSE2021; ICSE2022; ICSE2024; FSE2024; FSE2025,Program Board (ICSE2020); Area Chair (ICSE2021); Area Co-Chair for Analytics (ICSE2024); Program Co-Chair (FSE2025),"Microsoft Research, China; Microsoft Research; Microsoft"
+Hamid Bagheri,University of Nebraska-Lincoln,United States,7,FSE2020; ASE2023; ASE2024; FSE2025; ASE2025; FSE2026; ASE2026,,"University of Nebraska-Lincoln, USA; University of Nebraska-Lincoln"
+Haoyu Wang,Huazhong University of Science and Technology,China,7,ASE2022; FSE2024; ASE2024; FSE2025; ASE2025; FSE2026; ASE2026,,"Huazhong University of Science and Technology, China; Huazhong University of Science and Technology"
+Jin L.C. Guo,McGill University,Canada,7,ICSE2020; FSE2020; FSE2021; ICSE2022; FSE2022; ICSE2023; ICSE2024,,McGill University
+Jinqiu Yang,Concordia University,Canada,7,ASE2020; FSE2024; ICSE2025; ASE2025; ICSE2026; FSE2026; ASE2026,,"Concordia University, Montreal, Canada; Concordia University"
+Kla Tantithamthavorn,Monash University,Australia,7,FSE2020; ICSE2021; ASE2021; ICSE2022; ASE2022; ICSE2023; FSE2025,,"Monash University, Australia; Monash University"
+Lili Wei,McGill University,Canada,7,FSE2022; ASE2022; FSE2023; ICSE2025; ASE2025; ICSE2026; ASE2026,,McGill University
+Maleknaz Nayebi,York University,Canada,7,ASE2020; ICSE2021; ASE2022; ASE2023; ICSE2025; ICSE2026; ASE2026,Area Chair (ASE2026),Polytechnique Montréal; York University
+Mattia Fazzini,University of Minnesota,United States,7,ASE2021; ASE2022; ASE2023; ASE2024; ICSE2025; FSE2025; FSE2026,,University of Minnesota
+Mukul Prasad,Amazon Web Services,United States,7,ASE2020; ICSE2021; ASE2021; FSE2023; ICSE2024; FSE2024; ICSE2025,,Fujitsu Laboratories of America; Fujitsu Research of America; Amazon Web Services
+Myra Cohen,Iowa State University,United States,7,ICSE2020; FSE2020; ICSE2021; FSE2021; FSE2022; ICSE2023; ASE2026,Program Board (ICSE2020); Co-chair (FSE2020); Area Chair for Analysis and Testing (ICSE2023); Area Chair (ASE2026),Iowa State University
+Paige Rodeghero,Clemson University,United States,7,FSE2020; ICSE2021; FSE2021; FSE2022; ASE2022; ICSE2023; ICSE2025,,Clemson University
+Paul Grünbacher,"Johannes Kepler University Linz, Austria",Austria,7,ICSE2020; FSE2020; ASE2020; ICSE2021; ASE2021; ASE2022; ASE2023,,"Johannes Kepler University Linz, Austria"
+Preetha Chatterjee,"Drexel University, USA",United States,7,FSE2023; ICSE2024; FSE2024; ICSE2025; FSE2025; ASE2025; ICSE2026,,"Drexel University, USA"
+Rahul Purandare,University of Nebraska-Lincoln,United States,7,ASE2020; ASE2021; FSE2022; FSE2024; ASE2024; ICSE2025; FSE2025,,IIIT-Delhi; University of Nebraska-Lincoln
+Ridwan Salihin Shariffdeen,SonarSource,Singapore,7,FSE2024; ASE2024; ICSE2025; ASE2025; ICSE2026; FSE2026; ASE2026,,National University of Singapore; SonarSource
+Robert Dyer,University of Nebraska-Lincoln,United States,7,FSE2020; ASE2023; ASE2024; FSE2025; ASE2025; ICSE2026; ASE2026,,University of Nebraska - Lincoln; University of Nebraska-Lincoln
+Sarfraz Khurshid,University of Texas at Austin,United States,7,ICSE2020; ASE2020; FSE2021; FSE2024; ICSE2025; FSE2025; FSE2026,Program Board (ICSE2020); Area Co-Chair for Testing and Analysis (ICSE2025),"University of Texas at Austin, USA; University of Texas at Austin"
+Tien N. Nguyen,University of Texas at Dallas,United States,7,ICSE2020; ASE2021; ICSE2025; ASE2025; ICSE2026; FSE2026; ASE2026,Program Board (ICSE2020),University of Texas at Dallas
+Tuba Yavuz,University of Florida,United States,7,ASE2020; ICSE2021; ICSE2022; FSE2022; ASE2023; ICSE2024; ICSE2025,,University of Florida
+Venera Arnaoudova,Washington State University,United States,7,FSE2020; ASE2020; FSE2021; ICSE2022; ASE2022; ICSE2023; ICSE2024,,Washington State University
+Wing-Kwong Chan,City University of Hong Kong,China,7,FSE2020; ASE2020; ICSE2021; ASE2021; FSE2024; ICSE2025; FSE2026,,"City University of Hong Kong, Hong Kong; City University of Hong Kong"
+Xiaoyin Wang,University of Texas at San Antonio,United States,7,ICSE2021; ASE2021; ASE2023; FSE2024; ICSE2025; ASE2025; ASE2026,,University of Texas at San Antonio
+Yannic Noller,Ruhr University Bochum,Germany,7,ASE2022; ICSE2023; ICSE2024; ICSE2025; ASE2025; FSE2026; ASE2026,,National University of Singapore; Singapore University of Technology and Design; Ruhr University Bochum
+Yasutaka Kamei,Kyushu University,Japan,7,FSE2020; ICSE2021; FSE2021; ICSE2022; ICSE2023; ICSE2025; FSE2025,,Kyushu University
+Alessandra Gorla,IMDEA Software Institute,Spain,6,FSE2020; ASE2023; FSE2024; ASE2024; FSE2025; ASE2026,,IMDEA Software Institute
+Alex Groce,Northern Arizona University,United States,6,ASE2020; ASE2021; ICSE2022; ICSE2024; ICSE2025; ASE2026,,Northern Arizona University
+Andreas Vogelsang,"paluno – The Ruhr Institute for Software Technology, University of Duisburg-Essen",Germany,6,ICSE2022; ICSE2023; FSE2024; ICSE2025; ASE2025; ASE2026,,"University of Cologne; paluno, University of Duisburg-Essen; paluno – The Ruhr Institute for Software Technology, University of Duisburg-Essen"
+Andrian Marcus,George Mason University,United States,6,ICSE2020; ICSE2021; FSE2021; ICSE2023; FSE2023; FSE2024,Area Chair for Software Evolution (ICSE2023),University of Texas at Dallas; George Mason University
+Andrzej Wąsowski,"IT University of Copenhagen, Denmark",Denmark,6,ICSE2021; FSE2021; ASE2022; ICSE2023; ICSE2025; ASE2026,,"IT University of Copenhagen, Denmark"
+Anita Sarma,Oregon State University,United States,6,FSE2020; ICSE2021; FSE2021; ICSE2022; FSE2023; ICSE2024,Social Aspects of Software Engineering Area Chair (ICSE2022),"Oregon State University, USA; Oregon State University"
+Antonio Mastropaolo,William & Mary,United States,6,ASE2024; FSE2025; ASE2025; ICSE2026; FSE2026; ASE2026,,"William and Mary, USA; William & Mary"
+Bihuan Chen,Fudan University,China,6,ASE2020; ASE2021; ASE2025; ICSE2026; FSE2026; ASE2026,,"Fudan University, China; Fudan University"
+Cindy Rubio-González,University of California at Davis,United States,6,ICSE2020; ICSE2021; FSE2022; ICSE2024; ICSE2025; ICSE2026,Program Board (ICSE2020); Area Co-Chair for Testing and Analysis (ICSE2026),"University of California, Davis; University of California at Davis"
+Dietmar Pfahl,University of Tartu,Estonia,6,ICSE2021; FSE2023; FSE2024; ICSE2025; FSE2026; ASE2026,,University of Tartu
+Dongsun Kim,Korea University,South Korea,6,ICSE2023; ICSE2025; ASE2025; ICSE2026; FSE2026; ASE2026,,Kyungpook National University; Korea University
+Eric Bodden,"Heinz Nixdorf Institut, Paderborn University and Fraunhofer IEM",Germany,6,ASE2020; ICSE2021; ICSE2022; FSE2022; ICSE2023; ICSE2024,Area Chair (ICSE2021),"Heinz Nixdorf Institut, Paderborn University and Fraunhofer IEM; University of Paderborn; Fraunhofer IEM"
+Francisco Servant,"ITIS Software, University of Malaga",Spain,6,ASE2020; ASE2021; ICSE2023; FSE2023; FSE2024; FSE2025,,"Virginia Tech; Universidad Rey Juan Carlos; Universidad de Málaga; ITIS Software, University of Malaga"
+Gemma Catolino,University of Salerno,Italy,6,ICSE2022; ASE2022; ICSE2024; ICSE2025; ICSE2026; ASE2026,,Tilburg University & ​Jheronimus Academy of Data Science; University of Salerno
+Georgios Gousios,Endor Labs & Delft University of Technology,Netherlands,6,ICSE2020; FSE2020; ICSE2021; FSE2022; FSE2024; FSE2025,,Delft University of Technology; Facebook & Delft University of Technology; Endor Labs & Delft University of Technology
+Giovanni Denaro,University of Milano - Bicocca,,6,FSE2022; FSE2023; ICSE2024; FSE2024; ICSE2025; ASE2026,,"University of Milano-Bicocca, Italy; University of Milano - Bicocca"
+Giuseppe Scanniello,University of Salerno,Italy,6,ICSE2023; FSE2023; FSE2024; ICSE2025; FSE2025; ICSE2026,,University of Salerno
+Hadi Hemmati,York University,Canada,6,FSE2020; ASE2022; ASE2023; ICSE2025; ASE2025; ASE2026,,University of Calgary; York University
+He Ye,University College London,United Kingdom,6,ASE2024; ICSE2025; ASE2025; ICSE2026; FSE2026; ASE2026,,Carnegie Mellon University; University College London (UCL); University College London
+Hridesh Rajan,Tulane University,United States,6,ASE2022; ASE2023; ICSE2024; ASE2024; ICSE2025; ICSE2026,Area chair in Software Architecture and Requirements (ASE2024),Iowa State University; Tulane University
+Hui Liu,Beijing Institute of Technology,China,6,ASE2022; FSE2023; ASE2023; FSE2025; FSE2026; ASE2026,,Beijing Institute of Technology
+James C. Davis,Purdue University,United States,6,ASE2021; FSE2023; ASE2024; ICSE2025; FSE2025; ICSE2026,,"Purdue University, USA; Purdue University"
+Jane Cleland-Huang,University of Notre Dame,United States,6,ICSE2022; ICSE2023; ICSE2024; ICSE2025; ASE2025; ASE2026,Area Chair for Requirements (ICSE2024); Area Chair in Requirements and Design (ASE2025),University of Notre Dame
+Jialun Cao,Hong Kong University of Science and Technology,Hong Kong,6,ICSE2025; FSE2025; ASE2025; ICSE2026; FSE2026; ASE2026,,Hong Kong University of Science and Technology
+Jordan Samhi,"University of Luxembourg, Luxembourg",Luxembourg,6,ASE2024; ICSE2025; ASE2025; ICSE2026; FSE2026; ASE2026,,"University of Luxembourg, Luxembourg"
+Junjie Wang,Institute of Software at Chinese Academy of Sciences,China,6,FSE2023; FSE2024; ICSE2025; ASE2025; FSE2026; ASE2026,,"Institute of Software, Chinese Academy of Sciences; Institute of Software at Chinese Academy of Sciences"
+Laurie Williams,North Carolina State University,United States,6,ICSE2020; FSE2021; ICSE2022; FSE2022; FSE2025; ICSE2026,Area Co-Chair for Dependability and Security (ICSE2026),North Carolina State University
+Mali Izadi,Google & TU Delft,Switzerland,6,ASE2023; ICSE2025; FSE2025; ASE2025; ICSE2026; FSE2026,,Delft University of Technology; TU Delft; Google & TU Delft
+Margaret-Anne Storey,University of Victoria,Canada,6,ICSE2020; FSE2021; ICSE2022; ASE2022; ICSE2023; ICSE2024,Program Board (ICSE2020); Area Chair for Social Aspects (ICSE2023); Program Co-Chair (ICSE2024),University of Victoria
+Muhammad Ali Gulzar,Virginia Tech,United States,6,FSE2022; ICSE2024; FSE2024; ASE2024; ICSE2025; FSE2025,,"Virginia Tech, USA; Virginia Tech"
+Raffi Khatchadourian,CUNY Hunter College,United States,6,ICSE2024; ASE2024; ICSE2025; ASE2025; ICSE2026; ASE2026,,City University of New York (CUNY) Hunter College; CUNY Hunter College
+Saikat Chakraborty,Microsoft Research,United States,6,FSE2023; ASE2023; ICSE2024; ICSE2025; FSE2025; ICSE2026,,Microsoft Research
+Sarah Fakhoury,Microsoft Research,United States,6,FSE2023; ASE2023; ICSE2024; ICSE2025; ASE2025; ICSE2026,,Microsoft Research
+Sarah Nadi,New York University Abu Dhabi,United Arab Emirates,6,ICSE2021; ICSE2022; FSE2023; ICSE2024; ICSE2025; ASE2025,Area Co-Chair for Analytics (ICSE2025); Area Chair in AI and Software Engineering (ASE2025),"University of Alberta; New York University Abu Dhabi, University of Alberta; New York University Abu Dhabi"
+Satish Chandra,"Google, Inc",United States,6,FSE2020; ICSE2022; FSE2022; ICSE2023; ICSE2025; FSE2025,,"Facebook, USA; Facebook; Meta Platforms; Google, Inc"
+Sebastian Baltes,Heidelberg University,Germany,6,ASE2020; ICSE2023; ICSE2024; FSE2024; ICSE2025; ICSE2026,,QAware GmbH and The University of Adelaide; SAP SE & University of Adelaide; University of Bayreuth; Heidelberg University
+Shangwen Wang,National University of Defense Technology,China,6,ASE2024; ICSE2025; ASE2025; ICSE2026; FSE2026; ASE2026,,National University of Defense Technology
+Shaukat Ali,Simula Research Laboratory and Oslo Metropolitan University,Norway,6,FSE2020; FSE2021; ASE2021; FSE2023; ASE2024; ICSE2026,,"Simula Research Laboratory, Norway; Simula Research Lab; Simula Research Laboratory and Oslo Metropolitan University"
+Shuai Wang,Hong Kong University of Science and Technology,Hong Kong,6,ASE2022; FSE2023; ASE2023; FSE2024; ASE2025; ASE2026,,Hong Kong University of Science and Technology; The Hong Kong University of Science and Technology
+Sonia Haiduc,Florida State University,United States,6,ICSE2020; FSE2020; ICSE2021; ASE2021; ICSE2022; ICSE2024,Software Evolution Area Chair (ICSE2022),Florida State University
+Sukyoung Ryu,KAIST,South Korea,6,ICSE2020; ICSE2021; ASE2021; FSE2022; FSE2023; ICSE2024,,KAIST
+Sébastien Bardin,CEA List - Université Paris-Saclay,France,6,FSE2022; ICSE2024; FSE2024; ASE2025; ICSE2026; ASE2026,,"CEA LIST, University Paris-Saclay; CEA List - Université Paris-Saclay"
+Thomas Zimmermann,"University of California, Irvine",United States,6,ICSE2020; FSE2020; ICSE2021; FSE2021; ICSE2025; ICSE2026,Program Board (ICSE2020); Co-chair (FSE2020); Area Chair (ICSE2021); Program Co-Chair (ICSE2026),"Microsoft Research; University of California, Irvine"
+Timo Kehrer,University of Bern,Switzerland,6,ASE2020; ASE2021; ICSE2025; ICSE2026; FSE2026; ASE2026,,Humboldt-Universtität zu Berlin; Humboldt University of Berlin; University of Bern
+Ting Su,East China Normal University,China,6,ICSE2022; FSE2023; ASE2023; ASE2024; FSE2025; FSE2026,,East China Normal University
+Vincent J. Hellendoorn,Google DeepMind,United States,6,ICSE2022; FSE2023; ICSE2024; FSE2024; FSE2025; ICSE2026,,Carnegie Mellon University; Google DeepMind
+Wensheng Dou,Institute of Software Chinese Academy of Sciences,China,6,FSE2020; ASE2024; FSE2025; ASE2025; FSE2026; ASE2026,,"Institute of Software, Chinese Academy of Sciences; Institute of Software Chinese Academy of Sciences"
+Xiapu Luo,Hong Kong Polytechnic University,Hong Kong,6,ASE2022; ASE2023; FSE2024; ASE2025; FSE2026; ASE2026,,Hong Kong Polytechnic University; The Hong Kong Polytechnic University
+Xin Tan,Beihang University,China,6,FSE2023; FSE2024; ASE2024; ICSE2025; FSE2025; ICSE2026,,"Beihang University,; Beihang University"
+Yanjie Jiang,Tianjin University,China,6,FSE2023; ASE2024; ICSE2025; ASE2025; FSE2026; ASE2026,,Peking University; Tianjin University
+Yanlin Wang,Sun Yat-sen University,China,6,ICSE2024; FSE2025; ASE2025; ICSE2026; FSE2026; ASE2026,,Sun Yat-sen University
+Yuanfang Cai,Drexel University,United States,6,ICSE2020; FSE2020; ICSE2021; FSE2024; ASE2024; ICSE2025,Area chair in Software Architecture and Requirements (ASE2024); Area Co-Chair for Architecture and Design + Requirements and Modeling (ICSE2025),Drexel University
+Zeyu Sun,Institute of Software at Chinese Academy of Sciences,China,6,ASE2023; ASE2024; ASE2025; ICSE2026; FSE2026; ASE2026,,"Zhongguancun Laboratory; Institute of Software, Chinese Academy of Sciences; Institute of Software at Chinese Academy of Sciences"
+Zhenpeng Chen,Tsinghua University,China,6,ASE2023; ASE2024; ICSE2025; ASE2025; ICSE2026; FSE2026,,University College London; Nanyang Technological University; Tsinghua University
+Zhongxin Liu,Zhejiang University,China,6,ASE2024; ICSE2025; FSE2025; ASE2025; ICSE2026; FSE2026,,Zhejiang University
+Akond Rahman,"Auburn University, USA",United States,5,FSE2023; ICSE2024; ASE2024; ICSE2025; ICSE2026,,"Auburn University; Auburn University, USA"
+Alastair F. Donaldson,Imperial College London,United Kingdom,5,ASE2022; ASE2023; ICSE2025; ASE2025; ASE2026,Area Chair (ASE2026),Imperial College London
+Alessandro Orso,Georgia Tech,United States,5,ICSE2020; FSE2021; ASE2021; FSE2022; ICSE2023,,Georgia Tech
+Alessio Ferrari,Consiglio Nazionale delle Ricerche (CNR) and University College Dublin (UCD),Italy,5,ICSE2020; ICSE2022; ICSE2023; ASE2023; ICSE2025,,CNR-ISTI; Consiglio Nazionale delle Ricerche (CNR) and University College Dublin (UCD)
+Amjed Tahir,Massey University,New Zealand,5,ICSE2023; ASE2023; FSE2024; ICSE2025; FSE2026,,Massey University
+Ana Milanova,Rensselaer Polytechnic Institute,United States,5,ASE2020; FSE2021; ASE2021; ICSE2023; ICSE2025,,Rensselaer Polytechnic Institute
+Anne Koziolek,Karlsruhe Institute of Technology,Germany,5,ICSE2021; ICSE2022; ASE2022; ASE2023; ICSE2025,,Karlsruhe Institute of Technology
+Annibale Panichella,Delft University of Technology,Netherlands,5,ICSE2021; FSE2021; ASE2022; FSE2026; ASE2026,,Delft University of Technology; Delft University of Technology; University of Luxembourg
+Ayushi Rastogi,"University of Groningen, The Netherlands",Netherlands,5,FSE2020; ICSE2022; ICSE2024; FSE2024; ICSE2026,,"University of Groningen, The Netherlands"
+Barbara Russo,"Free University of Bozen/Bolzano, Italy",Italy,5,ICSE2021; ICSE2022; ICSE2023; ICSE2025; ASE2025,,"Free University of Bolzano; Free University of Bozen/Bolzano, Italy"
+Bo Wang,Beijing Jiaotong University,China,5,ASE2023; ASE2024; FSE2025; ASE2025; ASE2026,,Beijing Jiaotong University
+Bogdan Vasilescu,Carnegie Mellon University,United States,5,FSE2021; ICSE2023; FSE2023; ICSE2025; ICSE2026,,"Carnegie Mellon University, USA; Carnegie Mellon University; Raj Reddy Associate Professor of Software and Societal Systems, Carnegie Mellon University, USA"
+Bowen Xu,North Carolina State University,United States,5,FSE2024; ASE2024; ICSE2025; FSE2025; ICSE2026,Review Process Co-Chairs (ICSE2025); Review Process Co-Chair (FSE2025),North Carolina State University
+Bram Adams,"Queen's University, Kingston, Ontario",Canada,5,ICSE2020; FSE2020; ASE2022; ICSE2023; FSE2023,Area Chair for Software Analytics (ICSE2023),"MCIS, Polytechnique Montréal; Queen's University, Kingston, Ontario; Queens University"
+Brittany Johnson,George Mason University,United States,5,FSE2020; ASE2020; ICSE2021; ICSE2023; ASE2023,,George Mason University; University of Massachusetts Amherst
+Chengyu Zhang,Loughborough University,United Kingdom,5,FSE2023; ASE2024; ASE2025; ICSE2026; FSE2026,,ETH Zurich; Loughborough University
+Christine Julien,University of Texas at Austin,United States,5,FSE2021; FSE2022; ICSE2023; FSE2024; ICSE2025,,The University of Texas at Austin; University of Texas at Austin
+Ciera Jaspan,Google,United States,5,ICSE2020; FSE2022; ICSE2023; ICSE2024; FSE2026,,Google
+Crista Lopes,University of California Irvine,United States,5,FSE2021; ICSE2022; FSE2022; FSE2025; FSE2026,,"University of California, Irvine; University of California Irvine"
+Davide Di Ruscio,University of L'Aquila,Italy,5,FSE2021; ICSE2023; ICSE2025; ICSE2026; ASE2026,,University of L'Aquila
+Ding Li,Peking University,China,5,ASE2022; ASE2023; ASE2024; ASE2025; ASE2026,,Peking University
+DongGyun Han,"Royal Holloway, University of London",United Kingdom,5,FSE2024; ASE2024; FSE2025; ASE2025; ICSE2026,,"Royal Holloway, University of London"
+Elisabetta Di Nitto,Politecnico di Milano,Italy,5,FSE2020; ASE2020; ICSE2022; FSE2022; FSE2024,,Politecnico di Milano
+Emma Söderberg,Lund University,Sweden,5,ASE2020; ICSE2022; ASE2022; ASE2023; FSE2026,,Lund University
+Ezekiel Soremekun,Singapore University of Technology and Design,Singapore,5,ASE2023; ASE2024; ICSE2025; FSE2026; ASE2026,,"Royal Holloway, University of London; Singapore University of Technology and Design"
+Fatemeh Hendijani Fard,"University of British Columbia, Okanagan",Canada,5,FSE2023; ASE2023; FSE2024; ASE2025; FSE2026,,"University of British Columbia; University of British Columbia, Okanagan"
+Fernanda Madeiral,Universidade Federal de Pernambuco,Brazil,5,FSE2023; ASE2023; FSE2024; ICSE2026; FSE2026,,Vrije Universiteit Amsterdam; Universidade Federal de Pernambuco
+Gias Uddin,York University,Canada,5,FSE2023; ASE2024; FSE2025; ASE2025; ASE2026,,"University of Calgary, Canada; York University, Canada; York University"
+Gregory Gay,Chalmers University of Technology and University of Gothenburg,Sweden,5,ASE2020; ASE2021; ICSE2022; ICSE2026; ASE2026,Review Process Co-Chair (ASE2026),Chalmers and the University of Gothenburg; Chalmers University of Technology and University of Gothenburg
+Gregory Kapfhammer,Allegheny College,United States,5,ASE2020; ASE2021; ICSE2025; FSE2026; ASE2026,,"Allegheny College, USA; Allegheny College"
+Gül Calikli,University of Glasgow,United Kingdom,5,ASE2022; ASE2023; ICSE2025; ICSE2026; FSE2026,,University of Glasgow
+Hakjoo Oh,Korea University,Republic of Korea,5,ICSE2021; ICSE2024; ICSE2025; ASE2025; ASE2026,,Korea University
+Hideaki Hata,Shinshu University,Japan,5,ASE2020; ASE2021; ICSE2024; ICSE2025; ICSE2026,,Nara Institute of Science and Technology; Shinshu University
+Hoa Khanh Dam,University of Wollongong,Australia,5,ASE2020; ASE2021; ICSE2022; ASE2022; ASE2023,,University of Wollongong
+Igor Steinmacher,"RESHAPE LAB, Northern Arizona University, USA",United States,5,ICSE2022; ICSE2023; ICSE2024; ICSE2025; ICSE2026,Area Co-Chair for Human and Social Aspects (ICSE2026),"Northern Arizona University; NAU RESHAPE LAB; RESHAPE LAB, Northern Arizona University, USA"
+Jennifer Horkoff,Chalmers and the University of Gothenburg,Sweden,5,ICSE2020; ICSE2021; ICSE2023; FSE2024; ICSE2025,,Chalmers and the University of Gothenburg
+Jingling Xue,UNSW Sydney,Australia,5,ICSE2021; ASE2022; ASE2023; ASE2025; ASE2026,,UNSW Sydney; UNSW; University of New South Wales
+Joanna C. S. Santos,University of Notre Dame,United States,5,FSE2023; ICSE2024; ICSE2025; FSE2025; ICSE2026,,University of Notre Dame
+John Grundy,Monash University,Australia,5,ICSE2020; ICSE2022; ASE2022; ASE2024; ICSE2025,Program Board (ICSE2020),Monash University
+Julian Dolby,IBM Research,United States,5,ICSE2021; ICSE2022; ASE2022; ASE2023; ASE2025,,"IBM Research, USA; IBM Research"
+Lu Xiao,Stevens Institute of Technology,United States,5,ASE2022; ASE2023; ICSE2025; ASE2025; ASE2026,,Stevens Institute of Technology
+Mairieli Wessel,Radboud University,Netherlands,5,FSE2023; ICSE2024; ICSE2025; ICSE2026; FSE2026,,Radboud University
+Manuel Rigger,National University of Singapore,Singapore,5,ICSE2022; FSE2022; ICSE2024; ICSE2025; ICSE2026,,ETH Zurich; National University of Singapore
+Marianne Huchard,"Université de Montpellier, LIRMM, France",France,5,ASE2020; FSE2021; ASE2021; ICSE2023; ASE2023,,"Université de Montpellier, LIRMM, France; LIRMM, Université de Montpellier; LIRMM"
+Masud Rahman,Dalhousie University,Canada,5,FSE2024; ASE2024; FSE2025; ASE2025; ASE2026,,Dalhousie University
+Maxime Cordy,"University of Luxembourg, Luxembourg",,5,FSE2023; FSE2025; ASE2025; ICSE2026; FSE2026,,"SnT, University of Luxembourg; University of Luxembourg, Luxembourg"
+Mei Nagappan,University of Waterloo,Canada,5,ICSE2020; FSE2020; ICSE2021; FSE2025; ICSE2026,,University of Waterloo
+Meng Yan,Chongqing University,China,5,ASE2024; ICSE2025; ASE2025; FSE2026; ASE2026,,Chongqing University
+Michele Tufano,Google,United States,5,ASE2021; ICSE2023; ASE2024; FSE2025; FSE2026,,Microsoft; Google
+Milos Gligoric,The University of Texas at Austin,United States,5,ICSE2020; ASE2021; ICSE2022; ICSE2023; ASE2025,,The University of Texas at Austin; University of Texas at Austin
+Moonzoo Kim,KAIST / VPlusLab Inc.,South Korea,5,ICSE2020; ICSE2021; FSE2023; ICSE2025; FSE2025,Program Board (ICSE2020),KAIST / VPlusLab Inc.; KAIST and V+Lab; KAIST
+Nazareno Aguirre,"University of Rio Cuarto/CONICET, Argentina, and Guangdong Technion-Israel Institute of Technology, China",Argentina,5,ASE2020; ASE2021; ICSE2025; ASE2025; ASE2026,,"UNRC/CONICET; University of Rio Cuarto and CONICET, Argentina; University of Rio Cuarto and CONICET; University of Rio Cuarto/CONICET, Argentina, and Guangdong Technion-Israel Institute of Technology, China"
+Neil Ernst,University of Victoria,Canada,5,ICSE2021; ICSE2022; ICSE2023; ICSE2025; ICSE2026,,University of Victoria
+Oscar Chaparro,William & Mary,United States,5,ASE2021; ICSE2023; FSE2023; ICSE2024; FSE2025,Review Process Co-Chair (FSE2025),College of William & Mary; College of William and Mary; William & Mary
+Paolo Arcaini,Simula Research Laboratory,Norway,5,ASE2023; ASE2024; ASE2025; ICSE2026; ASE2026,,National Institute of Informatics; Simula Research Laboratory
+Paolo Tonella,USI Lugano,Switzerland,5,ICSE2021; ICSE2022; FSE2022; ICSE2023; FSE2023,Program Co-Chair (FSE2023),"USI Lugano, Switzerland; USI Lugano"
+Patrizio Pelliccione,"Gran Sasso Science Institute, L'Aquila, Italy",Italy,5,ICSE2020; FSE2021; ICSE2025; ICSE2026; FSE2026,,"University of L'Aquila and Chalmers | University of Gothenburg; Gran Sasso Science Institute (GSSI) and Chalmers | University of Gothenburg; Gran Sasso Science Institute, L'Aquila, Italy"
+Peter Rigby,Concordia University; Meta,Canada,5,ICSE2021; ICSE2022; ICSE2023; FSE2025; FSE2026,,"Concordia University, Montreal, Canada; Concordia University; Meta"
+Philipp Leitner,Chalmers | University of Gothenburg,Sweden,5,ASE2022; ICSE2023; ASE2023; FSE2024; FSE2025,,"Chalmers University of Technology, Sweden / University of Gothenburg, Sweden; Chalmers | University of Gothenburg"
+Prem Devanbu,University of California at Davis,United States,5,ICSE2020; ICSE2022; ICSE2023; ICSE2024; FSE2024,,"University of California; Department of Computer Science, University of California, Davis; University of California at Davis"
+Qinghua Lu,"Data61, CSIRO",Australia,5,FSE2023; FSE2024; ICSE2025; ICSE2026; FSE2026,Area Co-Chair for Software Engineering for AI (ICSE2026),"CSIRO’s Data61; Data61, CSIRO"
+Raghavan Komondoor,"Indian Institute of Science, India",India,5,ASE2020; ICSE2021; ICSE2023; ICSE2024; ICSE2025,,"Indian Institute of Science, Bangalore; IISc Bengaluru; Indian Institute of Science, India"
+Reid Holmes,University of British Columbia,Canada,5,ICSE2022; ASE2022; ICSE2023; ICSE2024; ASE2025,,University of British Columbia
+René Just,University of Washington,United States,5,FSE2020; ICSE2021; FSE2021; ICSE2023; ICSE2025,,"University of Washington, USA; University of Washington"
+Ronnie de Souza Santos,University of Calgary,Canada,5,FSE2024; ASE2024; ICSE2025; ICSE2026; ASE2026,Area Chair (ASE2026),University of Calgary
+Rosalia Tufano,Università della Svizzera Italiana,Switzerland,5,ICSE2025; FSE2025; ASE2025; ICSE2026; FSE2026,,Università della Svizzera Italiana
+Saeid Tizpaz-Niari,University of Illinois Chicago,United States,5,FSE2024; ASE2024; ASE2025; ICSE2026; ASE2026,,University of Texas at El Paso; University of Illinois Chicago
+Seongmin Lee,University of California at Los Angeles,United States,5,ASE2023; ASE2024; ICSE2026; FSE2026; ASE2026,,Max Planck Institute for Security and Privacy (MPI-SP); UCLA; University of California at Los Angeles
+Shanshan Li,National University of Defense Technology,China,5,ASE2023; FSE2024; ASE2024; ICSE2025; FSE2026,,National University of Defense Technology
+Shaohua Wang,Central University of Finance and Economics,China,5,FSE2023; ASE2024; ICSE2025; ICSE2026; FSE2026,,Central University of Finance and Economics
+Silvia Abrahão,Universitat Politècnica de València,Spain,5,ICSE2022; ASE2022; ICSE2024; ICSE2025; ICSE2026,,Universitat Politècnica de València
+Simone Scalabrino,University of Molise,Italy,5,ASE2021; ICSE2025; FSE2025; ASE2025; ASE2026,,University of Molise
+Sumon Biswas,Case Western Reserve University,United States,5,ASE2023; ICSE2024; ASE2024; ICSE2025; FSE2026,,Carnegie Mellon University; Case Western Reserve University
+Tayana Conte,Universidade Federal do Amazonas,Brazil,5,ASE2020; ICSE2021; ICSE2022; ICSE2024; FSE2026,,Universidade Federal do Amazonas
+Vincenzo Riccio,University of Udine,Italy,5,FSE2024; ASE2024; ASE2025; ICSE2026; ASE2026,,University of Udine
+Wenwen Wang,University of Georgia,United States,5,ASE2023; FSE2024; FSE2025; ASE2025; ASE2026,,University of Georgia
+Wing Lam,George Mason University,United States,5,ASE2022; FSE2024; ICSE2025; ASE2025; ASE2026,,University of Illinois at Urbana-Champaign; George Mason University
+Xiaofei Xie,Singapore Management University,Singapore,5,ASE2023; ICSE2025; ASE2025; ICSE2026; ASE2026,,Singapore Management University
+Xiaoning Du,Monash University,Australia,5,FSE2023; ASE2024; ICSE2025; ASE2025; ICSE2026,,"Monash University, Australia; Monash University"
+Xiaoxue Ren,Zhejiang University; Hangzhou High-Tech Zone (Binjiang) Institute of Blockchain and Data Security,China,5,ICSE2025; FSE2025; ASE2025; FSE2026; ASE2026,,Zhejiang University; Zhejiang University; Hangzhou High-Tech Zone (Binjiang) Institute of Blockchain and Data Security
+Xiaoyu Sun,"Australian National University, Australia",Australia,5,ASE2024; ICSE2025; FSE2025; ASE2025; ICSE2026,,"Australian National University, Australia"
+Xuan-Bach D. Le,The University of Melbourne,Australia,5,ASE2020; ASE2021; ICSE2023; ICSE2025; ASE2025,,"The University of Melbourne; Singapore Management University, Singapore"
+Yintong Huo,Singapore Management University,Singapore,5,ICSE2025; ASE2025; ICSE2026; FSE2026; ASE2026,,"Singapore Management University, Singapore; Singapore Management University"
+Zhiqiang Zuo,Nanjing University,China,5,FSE2022; ASE2023; FSE2024; FSE2025; FSE2026,,Nanjing University
+Zishuo Ding,Hong Kong University of Science and Technology,China,5,ASE2023; ASE2024; ASE2025; FSE2026; ASE2026,,University of Waterloo; The Hong Kong University of Science and Technology (Guangzhou); Hong Kong University of Science and Technology
+Alberto Martin-Lopez,"Software Institute - USI, Lugano",Switzerland,4,ASE2023; ASE2024; ICSE2026; FSE2026,,"Università della Svizzera Italiana (Lugano); Software Institute - USI, Lugano"
+Alessio Gambi,Austrian Institute of Technology (AIT),Austria,4,ASE2023; FSE2025; ASE2025; ASE2026,,IMC University of Applied Sciences Krems; Austrian Institute of Technology (AIT)
+Alexandre Bartel,Umeå University,Sweden,4,ASE2023; FSE2024; FSE2025; FSE2026,,Umeå University
+Alexandre Bergel,University of Chile,Chile,4,ICSE2022; ASE2022; ICSE2023; ICSE2024,,University of Chile
+Ali Mesbah,University of British Columbia,Canada,4,ICSE2020; ICSE2021; FSE2021; ICSE2025,,University of British Columbia; University of British Columbia (UBC)
+Amel Bennaceur,"The Open University, UK",United Kingdom,4,ICSE2022; ICSE2023; ICSE2025; ASE2025,,"The Open University; The Open University, UK"
+Andreea Vescan,Babes-Bolyai University,Romania,4,ASE2023; ASE2024; ASE2025; ASE2026,,Babes-Bolyai University
+Anthony Cleve,University of Namur,Belgium,4,FSE2021; ICSE2023; FSE2023; FSE2025,,University of Namur
+Antinisca Di Marco,University of L'Aquila,Italy,4,ASE2024; ASE2025; FSE2026; ASE2026,,University of L'Aquila
+Audris Mockus,University of Tennessee,United States,4,ICSE2020; ICSE2022; ICSE2023; FSE2026,,University of Tennessee - Knoxville; The University of Tennessee; University of Tennessee
+Barbora Buhnova,Masaryk University,Czechia,4,FSE2020; ASE2022; ICSE2023; FSE2023,† 2024 (FSE2020); † 2024 (ASE2022); † 2024 (ICSE2023); † 2024 (FSE2023),Masaryk University
+Chaiyong Ragkhitwetsagul,Mahidol University,Thailand,4,ASE2020; ICSE2025; ASE2025; ICSE2026,,"Mahidol University, Thailand; Mahidol University"
+Chanchal K. Roy,University of Saskatchewan,Canada,4,ASE2024; ASE2025; FSE2026; ASE2026,,"University of Saskatchewan, Canada; University of Saskatchewan"
+Chao Peng,Tencent,China,4,FSE2025; ASE2025; FSE2026; ASE2026,,ByteDance; Tencent
+Christoph Csallner,University of Texas at Arlington,United States,4,ASE2020; ASE2021; ICSE2022; ICSE2024,,University of Texas at Arlington
+Claudio Menghi,University of Bergamo; McMaster University,Italy,4,ASE2022; ASE2024; ASE2025; ASE2026,,"McMaster University, Canada; University of Bergamo; McMaster University"
+Daniela Micucci,"University of Milano-Bicocca, Italy",Italy,4,ASE2022; ASE2023; FSE2025; ICSE2026,,"University of Milano-Bicocca, Italy"
+David C. Shepherd,Louisiana State University,United States,4,FSE2021; ASE2021; ICSE2023; FSE2023,,Virginia Commonwealth University; Louisiana State University
+Davide Falessi,"University of Rome Tor Vergata, Italy",Italy,4,FSE2024; ICSE2025; FSE2025; ICSE2026,,"University of Rome Tor Vergata, Italy"
+Dehai Zhao,Zhejiang University,China,4,ASE2024; ASE2025; FSE2026; ASE2026,,CSIRO's Data61; Zhejiang University
+Dimitris Mitropoulos,University of Athens,Greece,4,FSE2023; ASE2024; FSE2025; ICSE2026,,University of Athens
+Diptikalyan Saha,IBM Research India,India,4,FSE2020; ICSE2021; FSE2021; FSE2024,,IBM Research India
+Djamel Eddine Khelladi,CNRS; University of Rennes; Inria; IRISA,France,4,ASE2025; ICSE2026; FSE2026; ASE2026,,"CNRS, IRISA, University of Rennes; CNRS; University of Rennes; Inria; IRISA"
+Eray Tüzün,Bilkent University,Turkey,4,ICSE2024; ASE2024; ICSE2026; FSE2026,,Bilkent University
+Fei He,Tsinghua University,China,4,FSE2022; ICSE2023; ICSE2024; ICSE2025,,Tsinghua University
+Fitsum Kifetew,Fondazione Bruno Kessler,Italy,4,ASE2020; ASE2021; ASE2025; ASE2026,,Fondazione Bruno Kessler
+Foyzul Hassan,University of Michigan at Dearborn,United States,4,ASE2024; ASE2025; ICSE2026; ASE2026,,University of Michigan at Dearborn
+Gabin An,Korea University,South Korea,4,ASE2024; ICSE2025; ASE2025; ASE2026,,Korea Advanced Institute of Science and Technology; KAIST; Korea University
+Guido Salvaneschi,University of St. Gallen,Switzerland,4,ICSE2022; ASE2025; ICSE2026; ASE2026,,University of St. Gallen
+Hitesh Sajnani,The Trade Desk,United States,4,FSE2020; ASE2020; ASE2021; FSE2025,,"Engineering Systems Group, Microsoft; Microsoft; The Trade Desk"
+Hong Jin Kang,University of Sydney,Australia,4,ICSE2025; ASE2025; FSE2026; ASE2026,,University of Sydney
+Huiyan Wang,Nanjing University,China,4,ASE2023; ICSE2025; ASE2025; ASE2026,,"State Key Lab. for Novel Software Tech. and Dept. of Comp. Sci. and Tech., Nanjing University, Nanjing, China; Nanjing University"
+Ivan Beschastnikh,The University of British Columbia,Canada,4,ASE2020; ASE2022; ICSE2023; ICSE2026,,"Computer Science, University of British Columbia; University of British Columbia; The University of British Columbia"
+Jacob Krüger,Eindhoven University of Technology,Netherlands,4,ASE2022; FSE2023; ASE2024; ASE2025,,Eindhoven University of Technology
+Jan Oliver Ringert,Bauhaus-University Weimar,Germany,4,ASE2022; ASE2023; ASE2024; ASE2026,,King's College London; Bauhaus-University Weimar
+Jeff Huang,Texas A&M University,United States,4,FSE2020; ICSE2021; ICSE2022; FSE2024,,Texas A&M University
+Jesus M. Gonzalez-Barahona,Universidad Rey Juan Carlos,Spain,4,ICSE2021; ICSE2022; ICSE2023; ICSE2025,,Universidad Rey Juan Carlos
+Jian Zhang,Beihang University,China,4,ICSE2023; ASE2024; ASE2025; ASE2026,,"State Key Laboratory of Computer Science, Institute of Software, Chinese Academy of Sciences, Beijing, China; Nanyang Technological University; Beihang University"
+Jieshan Chen,CSIRO,Australia,4,ASE2023; ICSE2025; ASE2025; ICSE2026,,CSIRO's Data61; CSIRO
+Johan Linåker,RISE Research Institutes of Sweden,Sweden,4,ICSE2022; ICSE2024; ICSE2026; FSE2026,,Lund University; RISE Research Institutes of Sweden
+Jon Whittle,CSIRO's Data61 and Monash University,Australia,4,ICSE2020; FSE2021; ICSE2022; ICSE2023,Program Board (ICSE2020),Monash University; CSIRO's Data61 and Monash University
+José Pablo Cambronero,"Google, USA",United States,4,ICSE2024; ASE2024; ASE2025; ASE2026,,"Microsoft; Google, USA"
+Kevin Borgolte,Ruhr University Bochum,Germany,4,ASE2023; ASE2024; ASE2025; ASE2026,,Ruhr University Bochum
+Leandro Minku,"University of Birmingham, UK",United Kingdom,4,ICSE2022; ICSE2023; FSE2024; ICSE2025,,"University of Birmingham, UK"
+Leopoldo Teixeira,Federal University of Pernambuco,Brazil,4,ICSE2025; ASE2025; ICSE2026; ASE2026,,Federal University of Pernambuco
+Lin Shi,Beihang University,China,4,FSE2023; FSE2024; ICSE2025; FSE2026,,"Beihang University, China; Beihang University"
+Lin Tan,Purdue University,United States,4,FSE2022; ICSE2023; FSE2024; ICSE2025,Program Co-Chair (FSE2024); Area Co-Chair for AI for Software Engineering (ICSE2025),Purdue University
+Lina Marsso,Polytechnique Montreal,Canada,4,ASE2024; ICSE2025; ASE2025; ASE2026,,University of Toronto; École Polytechnique de Montréal; Polytechnique Montreal
+Lingling Fan,Nankai University,China,4,ASE2022; ASE2023; ICSE2024; FSE2026,,Nankai University
+Lori Pollock,"University of Delaware, USA",United States,4,FSE2020; ICSE2021; ICSE2022; ICSE2023,Area Chair (ICSE2021); Program Co-Chair (ICSE2023),"University of Delaware, USA"
+Lu Zhang,Peking University,China,4,ASE2020; FSE2021; ASE2021; ASE2025,,"Peking University, China; Peking University"
+Man Zhang,Beihang University,China,4,ASE2023; ASE2025; FSE2026; ASE2026,,"Kristiania University College, Norway; Beihang University, China; Beihang University"
+Martin P. Robillard,McGill University,Canada,4,FSE2021; ICSE2022; ICSE2024; ASE2026,,McGill University
+Maxime Lamothe,Polytechnique Montréal,Canada,4,ASE2023; ASE2025; FSE2026; ASE2026,,Polytechnique Montréal; Polytechnique Montreal; Polytechnique Montréal
+Michael Hilton,Carnegie Mellon University,United States,4,ASE2020; ASE2021; ASE2025; ASE2026,,"Carnegie Mellon University, USA; Carnegie Mellon University"
+Michael Whalen,Amazon Web Services and the University of Minnesota,United States,4,ICSE2021; ICSE2022; ICSE2024; ICSE2025,,"University of Minnesota, USA; Amazon Web Services and the University of Minnesota"
+Ming Li,Nanjing University,China,4,ASE2020; ASE2021; ICSE2023; ICSE2025,,Nanjing University
+Mira Mezini,TU Darmstadt; hessian.AI; National Research Center for Applied Cybersecurity ATHENE,Germany,4,FSE2021; ICSE2022; FSE2022; ICSE2026,Program Co-Chair (ICSE2026),"TU Darmstadt, Germany; TU Darmstadt; TU Darmstadt; hessian.AI; National Research Center for Applied Cybersecurity ATHENE"
+Miryung Kim,UCLA and Amazon Web Services,United States,4,ICSE2021; FSE2021; FSE2022; ICSE2024,Program Co-Chair (FSE2022); Area Chair for Evolution (ICSE2024),"University of California at Los Angeles, USA; University of California at Los Angeles; UCLA and Amazon Web Services"
+Na Meng,Virginia Tech,United States,4,ICSE2020; ICSE2021; ICSE2024; FSE2026,Program Board (ICSE2020),"Virginia Tech; Virginia Tech, USA"
+Neil Walkinshaw,The University of Sheffield,United Kingdom,4,ASE2020; ASE2021; ASE2025; ASE2026,,The University of Leicester; University of Sheffield; The University of Sheffield
+Nelly Bencomo,Durham University,United Kingdom,4,ICSE2021; FSE2021; ICSE2022; ICSE2023,,Aston University; Durham University
+Olga Baysal,Carleton University,Canada,4,ICSE2021; ICSE2022; ICSE2023; ICSE2026,,Carleton University
+Owolabi Legunsen,Cornell University,United States,4,ASE2020; ICSE2022; FSE2022; ICSE2025,,Cornell University
+Paola Spoletini,Kennesaw State University,United States,4,ICSE2022; ICSE2023; ICSE2024; ICSE2025,,Kennesaw State University
+Patrizia Scandurra,"University of Bergamo, Italy",Italy,4,ASE2024; ICSE2025; ASE2025; ASE2026,,"University of Bergamo, Italy"
+Paul Ralph,Dalhousie University,Canada,4,ICSE2020; FSE2020; ICSE2021; ICSE2022,,Dalhousie University
+Pengyu Nie,University of Waterloo,Canada,4,ASE2024; ASE2025; ICSE2026; ASE2026,,University of Waterloo
+Phuong T. Nguyen,University of L’Aquila,Italy,4,FSE2023; FSE2024; FSE2025; ICSE2026,,University of L’Aquila
+Qi Xin,Wuhan University,China,4,ICSE2024; FSE2024; ASE2024; ASE2025,,Wuhan University
+Qirun Zhang,Georgia Institute of Technology,United States,4,FSE2020; ICSE2021; FSE2023; FSE2024,,"Georgia Institute of Technology, USA; Georgia Institute of Technology"
+Raffaela Mirandola,KIT,Germany,4,ICSE2024; ICSE2025; ICSE2026; ASE2026,Area Co-Chair for Dependability and Security (ICSE2025),Karlsruhe Institute of Technology (KIT); KIT
+Rahul Gopinath,University of Sydney,Australia,4,ICSE2022; FSE2023; FSE2024; ASE2026,,"CISPA, Germany; University of Sydney"
+Rangeet Pan,IBM Research,United States,4,FSE2023; ASE2024; ICSE2025; ICSE2026,,IBM Research
+Robert Feldt,"Chalmers University of Technology, Sweden",Sweden,4,ICSE2020; ASE2021; ICSE2022; ICSE2024,Program Board (ICSE2020),"Chalmers | University of Gothenburg, Blekinge Institute of Technology; Chalmers University of Technology, Sweden"
+Roberto Pietrantuono,Università di Napoli Federico II,,4,ICSE2023; ICSE2025; ICSE2026; FSE2026,,Università di Napoli Federico II
+Rongxin Wu,Xiamen University,China,4,ASE2021; ASE2023; FSE2024; FSE2025,,"Xiamen University; School of Informatics, Xiamen University"
+Ruoxi Sun,CSIRO,Australia,4,ASE2024; ASE2025; ICSE2026; ASE2026,,CSIRO's Data61; CSIRO
+Sasa Misailovic,University of Illinois at Urbana-Champaign,United States,4,ICSE2020; FSE2020; FSE2025; ASE2025,,University of Illinois at Urbana-Champaign
+Sepideh Ghanavati,University of Maine,United States,4,FSE2023; ICSE2024; ICSE2025; ICSE2026,,University of Maine
+Shurui Zhou,University of Toronto,Canada,4,FSE2022; ASE2022; FSE2023; ICSE2024,,University of Toronto
+Shuvendu K. Lahiri,Microsoft Research,United States,4,ICSE2020; ICSE2024; ASE2024; ASE2025,,Microsoft Research
+Simos Gerasimou,Cyprus University of Technology,Cyprus,4,ASE2024; ASE2025; FSE2026; ASE2026,,University of York; Cyprus University of Technology
+Sira Vegas,Universidad Politecnica de Madrid,Spain,4,ASE2022; ASE2023; ICSE2025; ICSE2026,,Universidad Politecnica de Madrid
+Sridhar Chimalakonda,Indian Institute of Technology Tirupati,India,4,ASE2022; ASE2023; ASE2024; ICSE2026,"Committee Member, Cycle 1 only (ICSE2026)","Indian Institute of Technology Tirupati; IIT Tirupati; Indian Institute of Technology, Tirupati"
+Thomas Bach,SAP,,4,ASE2022; ASE2023; ASE2025; ASE2026,,SAP
+Thomas D. LaToza,George Mason University,United States,4,FSE2020; ICSE2022; ICSE2023; FSE2025,,"George Mason University, USA; George Mason University"
+Thomas Thüm,TU Braunschweig,Germany,4,ICSE2023; FSE2024; FSE2025; ICSE2026,,University of Ulm; Paderborn University; TU Braunschweig
+Thuan Pham,University of Melbourne,Australia,4,ICSE2024; ICSE2025; ASE2025; FSE2026,,The University of Melbourne; University of Melbourne
+Ting Liu,Xi'an Jiaotong University,China,4,FSE2020; ASE2020; ASE2021; FSE2025,,Xi'an Jiaotong University
+Tse-Hsun (Peter) Chen,Concordia University,Canada,4,FSE2024; FSE2025; ASE2025; ICSE2026,,Concordia University
+Vadim Zaytsev,University of Twente,Netherlands,4,ASE2022; ASE2023; ASE2025; ASE2026,,"University of Twente, Netherlands; University of Twente"
+Van-Hoang Le,"University of Luxembourg, Luxembourg",Luxembourg,4,ASE2024; ASE2025; FSE2026; ASE2026,,"The University of Newcastle; University of Luxembourg, Luxembourg"
+Walid Maalej,University of Hamburg,Germany,4,ICSE2020; ICSE2022; ICSE2023; ICSE2024,"Program Board (ICSE2020); Area Chair for Requirements, modeling, and design (ICSE2023)",University of Hamburg
+Xi Zheng,Macquarie University,Australia,4,FSE2022; FSE2024; ICSE2026; FSE2026,,Macquarie University
+Xiao Liu,"School of Information Technology, Deakin University",Australia,4,ASE2024; ASE2025; ICSE2026; ASE2026,,"School of Information Technology, Deakin University"
+Xiwei (Sherry) Xu,"Data61, CSIRO",Australia,4,FSE2023; FSE2024; ICSE2025; FSE2025,,"CSIRO’s Data61; Data61, CSIRO"
+Yangruibo Ding,"University of California, Los Angeles (UCLA)",United States,4,ASE2024; ASE2025; ICSE2026; ASE2026,,"Columbia University; University of California, Los Angeles (UCLA)"
+Yanjie Zhao,Huazhong University of Science and Technology,China,4,FSE2025; ASE2025; FSE2026; ASE2026,,Huazhong University of Science and Technology
+Yanyan Jiang,Nanjing University,China,4,ASE2021; ASE2023; ASE2025; ASE2026,,Nanjing University
+Yaroslav Golubev,JetBrains Research,Serbia,4,ASE2024; ASE2025; ICSE2026; ASE2026,,JetBrains Research
+Yuqun Zhang,Southern University of Science and Technology,China,4,ICSE2025; ASE2025; ICSE2026; FSE2026,,Southern University of Science and Technology
+Yuriy Brun,University of Massachusetts,United States,4,ICSE2020; ASE2020; FSE2024; ICSE2025,Area Co-Chair for Software Engineering for AI (ICSE2025),"University of Massachusetts Amherst; University of Massachusetts at Amherst, USA; University of Massachusetts"
+Yuxia Zhang,Beijing Institute of Technology,China,4,FSE2023; ICSE2024; ICSE2026; FSE2026,,Beijing Institute of Technology
+Yvonne Dittrich,"IT University of Copenhagen, Denmark",Denmark,4,ICSE2021; FSE2021; ICSE2022; ICSE2023,,"IT University of Copenhagen, Denmark; IT University of Copenhagen"
+Zhenhao Li,York University,Canada,4,ASE2025; ICSE2026; FSE2026; ASE2026,,York University
+Zhenyu Chen,Nanjing University,China,4,ASE2020; ICSE2021; ASE2021; ICSE2025,,Nanjing University
+Zhou Yang,University of Alberta; Alberta Machine Intelligence Institute,Canada,4,ASE2025; ICSE2026; FSE2026; ASE2026,,"University of Alberta, Alberta Machine Intelligence Institute; University of Alberta; CIFAR AI Chair; Alberta Machine Intelligence Institute; University of Alberta; Alberta Machine Intelligence Institute"
+Ziqi Zhang,University of Illinois Urbana-Champaign,China,4,ASE2024; ASE2025; FSE2026; ASE2026,,University of Illinois Urbana-Champaign
+Abhishek Tiwari,University of Southern Denmark,Denmark,3,ASE2024; ASE2025; ASE2026,,"University of Southern Denmark, SDU Software Engineering; University of Southern Denmark"
+Adriana Sejfia,University of Edinburgh,United Kingdom,3,ASE2024; ICSE2026; FSE2026,,University of Edinburgh
+Aitor Arrieta,Mondragon University,Spain,3,ASE2023; ASE2025; ASE2026,Area Chair (ASE2026),Mondragon University
+Alessandra Russo,Imperial College London,United Kingdom,3,ICSE2020; FSE2020; FSE2022,Program Board (ICSE2020),Imperial College London
+Alexandra Bugariu,University of Zurich,Switzerland,3,ASE2025; ICSE2026; ASE2026,,Max Planck Institute for Software Systems (MPI-SWS); University of Zurich
+Allison Sullivan,University of Texas at Arlington,United States,3,ICSE2025; ASE2025; ASE2026,,University of Texas at Arlington
+Amin Milani Fard,New York Institute of Technology,Canada,3,ASE2024; ASE2025; ASE2026,,New York Institute of Technology
+Ana Paiva,"INESC TEC, Faculty of Engineering, University of Porto",Portugal,3,FSE2021; ICSE2022; ICSE2025,,"Faculty of Engineering of the University of Porto; Faculty of Engineering, University of Porto and INESC TEC; INESC TEC, Faculty of Engineering, University of Porto"
+Anastasia Mavridou,KBR Inc / NASA Ames Research Center,United States,3,ICSE2023; ICSE2025; ASE2026,,KBR / NASA Ames Research Center; KBR Inc / NASA Ames Research Center
+Anders Møller,Aarhus University,Denmark,3,ICSE2021; ICSE2022; ICSE2024,Area Chair (ICSE2021),Aarhus University
+Andrew Begel,Carnegie Mellon University,United States,3,ICSE2024; ASE2024; ICSE2025,Area Chair in Human-centric SE (ASE2024),Carnegie Mellon University
+Anil Koyuncu,Bilkent University,Turkey,3,ICSE2025; ICSE2026; ASE2026,,Bilkent University
+Austin Mordahl,University of Illinois Chicago,United States,3,ASE2025; ICSE2026; ASE2026,,University of Illinois Chicago
+Awais Rashid,"University of Bristol, UK",United Kingdom,3,ICSE2020; ICSE2025; ICSE2026,,"University of Bristol, UK"
+Benoit Baudry,Université de Montréal,Canada,3,ICSE2020; ASE2021; FSE2026,,KTH Royal Institute of Technology; KTH; Université de Montréal
+Betty H.C. Cheng,Michigan State University,United States,3,ICSE2020; FSE2021; ICSE2022,,Michigan State University
+Bin Lin,Hangzhou Dianzi University,China,3,ICSE2024; ICSE2025; ICSE2026,,Radboud University; Hangzhou Dianzi University
+Birgit Penzenstadler,Chalmers Tekniska Högskola and Gothenburg University and Lappenranta University of Technology,United States,3,ICSE2022; ICSE2024; ICSE2026,,Chalmers; Chalmers Tekniska Högskola and Gothenburg University and Lappenranta University of Technology
+Breno Miranda,Federal University of Pernambuco,Brazil,3,ASE2022; ICSE2023; FSE2026,,Federal University of Pernambuco
+Caitlin Sadowski,Google,United States,3,ICSE2020; ICSE2022; ICSE2023,,Google
+Caroline Lemieux,University of British Columbia,Canada,3,ASE2022; ICSE2024; FSE2026,Review Process Co-Chair (ASE2022),University of British Columbia
+Chengpeng Wang,National University of Singapore,Singapore,3,FSE2025; ASE2025; FSE2026,,Purdue University; National University of Singapore
+Chenguang Zhu,University of Texas at Austin,United States,3,ICSE2025; ASE2025; ASE2026,,Meta AI; University of Texas at Austin
+Chetan Arora,Monash University,Australia,3,FSE2023; FSE2024; ICSE2026,,Monash University
+Chong Wang,Nanyang Technological University,Singapore,3,FSE2025; ICSE2026; FSE2026,,Nanyang Technological University
+Chris Poskitt,Singapore Management University,Singapore,3,FSE2023; ICSE2025; FSE2026,,Singapore Management University
+Christoph Reichenbach,Lund University,Sweden,3,ASE2021; ICSE2022; FSE2026,,Lund University
+Christopher Vendome,Miami University,United States,3,ASE2021; ASE2023; FSE2025,,Miami University
+Cor-Paul Bezemer,University of Alberta,Canada,3,ASE2020; ICSE2021; ICSE2025,,"University of Alberta, Canada; University of Alberta"
+Daniel Strüber,Chalmers | University of Gothenburg / Radboud University,Sweden,3,ASE2022; ASE2023; ICSE2025,,Chalmers | University of Gothenburg / Radboud University
+Daniela Damian,University of Victoria,Canada,3,ICSE2021; ICSE2022; FSE2024,Area Chair (ICSE2021); PC Co-Chair (ICSE2022),University of Victoria
+Danny Dig,"University of Colorado Boulder, JetBrains Research",United States,3,ICSE2020; ICSE2025; FSE2026,Program Board (ICSE2020),"University of Colorado, Boulder; University of Colorado Boulder, JetBrains Research"
+Dario Di Nucci,University of Salerno,Italy,3,FSE2024; FSE2025; FSE2026,,University of Salerno
+Davide Fucci,Blekinge Institute of Technology,Sweden,3,ICSE2025; ICSE2026; ASE2026,,Blekinge Institute of Technology
+Daye Nam,"University of California, Irvine",United States,3,ASE2025; ICSE2026; ASE2026,,"Google; University of California, Irvine"
+Denae Ford,Microsoft Research,United States,3,FSE2020; ICSE2021; FSE2023,,Microsoft Research
+Diego Elias Costa,"Concordia University, Canada",Canada,3,ICSE2025; FSE2026; ASE2026,,"Concordia University, Canada"
+Diego Garbervetsky,"Departamento de Computación, FCEyN, UBA",Argentina,3,FSE2020; ICSE2021; FSE2026,,"University of Buenos Aires and CONICET, Argentina; Departamento de Computación, FCEyN, UBA"
+Dong Wang,Tianjin University,China,3,ASE2025; FSE2026; ASE2026,,Tianjin University
+Donghwan Shin,University of Sheffield,United Kingdom,3,ASE2023; ICSE2024; ASE2026,,University of Sheffield
+Eman Abdullah AlOmar,"Stevens Institute of Technology, USA",United States,3,ASE2024; ICSE2025; ASE2026,,"Stevens Institute of Technology; Stevens Institute of Technology, USA"
+Emily First,Rutgers University,United States,3,ICSE2025; ICSE2026; ASE2026,,"University of California, San Diego; Rutgers University"
+Ewen Denney,NASA Ames Research Center,United States,3,ASE2020; ASE2021; ASE2022,,KBR / NASA; NASA Ames Research Center
+Fan Long,University of Toronto,Canada,3,ASE2020; ASE2022; ICSE2026,,University of Toronto
+Feifei Niu,Graz University of Technology,Austria,3,ASE2025; ICSE2026; ASE2026,,University of Ottawa; Graz University of Technology
+Gema Rodríguez-Pérez,University of British Columbia (UBC),Canada,3,ICSE2023; FSE2023; ICSE2024,,University of British Columbia (UBC)
+Gian Luca Scoccia,Gran Sasso Science Institute,,3,ASE2024; ASE2025; ASE2026,,Gran Sasso Science Institute
+Gregory J. Duck,National University of Singapore,Singapore,3,ASE2024; ASE2025; ASE2026,,National University of Singapore
+Guancheng Wang,"Lero, University of Limerick, Ireland",Ireland,3,ASE2025; FSE2026; ASE2026,,"Lero, University of Limerick, Ireland"
+Gustavo Pinto,Federal University of Pará (UFPA) and Zup Innovation,Brazil,3,FSE2021; ICSE2023; ICSE2024,,Federal University of Pará (UFPA) and Zup Innovation
+Haoye Tian,Aalto University,Finland,3,ICSE2025; ICSE2026; FSE2026,,University of Melbourne; Aalto University
+He Jiang,"School of Software, Dalian University of Technology",China,3,ASE2020; ICSE2021; ASE2021,,"School of Software, Dalian University of Technology"
+Hector Menendez,King's College London,United Kingdom,3,ASE2023; ASE2025; ASE2026,,King’s College London; King's College London
+Heng Li,Polytechnique Montréal,Canada,3,ASE2025; ICSE2026; ASE2026,,Polytechnique Montréal
+Hironori Washizaki,Waseda University,Japan,3,FSE2025; ICSE2026; FSE2026,,Waseda University
+Houari Sahraoui,"DIRO, Université de Montréal",Canada,3,ASE2022; ASE2023; ASE2026,Area Chair (ASE2026),"Université de Montréal; DIRO, Université de Montréal"
+Hung Viet Pham,York University,Canada,3,FSE2024; ICSE2025; FSE2026,,York University
+Hyunsook Do,University of North Texas,United States,3,ICSE2021; ICSE2025; ASE2026,,University of North Texas
+Ina Schaefer,KIT,Germany,3,FSE2021; ICSE2023; ICSE2026,,TU Braunschweig; KIT
+Irit Hadar,University of Haifa,Israel,3,ICSE2022; ICSE2023; ICSE2024,,University of Haifa
+Ivano Malavolta,Vrije Universiteit Amsterdam,Netherlands,3,ICSE2022; ICSE2023; ICSE2025,,Vrije Universiteit Amsterdam
+Janet Siegmund,Chemnitz University of Technology,Germany,3,ASE2020; ICSE2023; ICSE2024,,Chemnitz University of Technology
+Jason Minhui Xue,CSIRO’s Data61,Australia,3,ICSE2022; ICSE2023; FSE2023,,The University of Adelaide; CSIRO’s Data61
+Jean-Rémy Falleri,"Univ. Bordeaux, Bordeaux INP, CNRS, LaBRI. Institut Universitaire de France.",France,3,ASE2020; ASE2021; ASE2023,,"Bordeaux INP; Univ. Bordeaux, Bordeaux INP, CNRS, LaBRI. Institut Universitaire de France."
+Ji Wang,National University of Defense Technology,China,3,ASE2025; ICSE2026; FSE2026,,National University of Defense Technology
+Jianmei Guo,East China Normal University,China,3,ASE2024; ASE2025; ASE2026,,East China Normal University
+Jiawei Liu,Nanjing University,China,3,ASE2024; ASE2025; ASE2026,,University of Illinois at Urbana-Champaign; Nanjing University
+Jingbo Wang,Purdue University,,3,ASE2024; ICSE2025; ASE2025,,The University of Texas at Austin; Purdue University
+Jingyi Wang,Zhejiang University,China,3,ICSE2025; ASE2025; ASE2026,,Zhejiang University
+Jinhao Dong,Peking University,China,3,ASE2024; ASE2025; ICSE2026,"Committee Member, Cycle 1 only (ICSE2026)",Peking University
+Jocelyn Simmonds,University of Chile,Chile,3,FSE2020; FSE2021; FSE2023,,University of Chile
+João F. Ferreira,INESC-ID; University of Porto,Portugal,3,ICSE2024; ASE2025; ASE2026,,"INESC-ID and IST, University of Lisbon; Faculty of Engineering, University of Porto & INESC-ID; INESC-ID; University of Porto"
+Juan Pablo Galeotti,University of Buenos Aires,Argentina,3,ICSE2020; FSE2020; ICSE2023,,University of Buenos Aires
+Kaifeng Huang,Tongji University,China,3,ASE2024; ASE2025; FSE2026,,Tongji University
+Kevin Leach,Vanderbilt University,United States,3,ICSE2024; FSE2025; FSE2026,,Vanderbilt University
+Klaas-Jan Stol,Lero; University College Cork; SINTEF Digital,Ireland,3,ICSE2022; ICSE2023; ICSE2024,,"University College Cork, Lero, SINTEF; Lero; University College Cork; SINTEF Digital"
+Kostadin Damevski,Virginia Commonwealth University,United States,3,ICSE2023; ICSE2025; FSE2025,,Virginia Commonwealth University
+Lech Madeyski,Wroclaw University of Science and Technology,Poland,3,ASE2023; FSE2025; ICSE2026,,Wroclaw University of Science and Technology
+Linghui Luo,Amazon Web Services,Germany,3,FSE2023; ICSE2025; ICSE2026,,Amazon Web Services
+Mahmoud Alfadel,University of Calgary,Canada,3,ASE2024; ICSE2026; FSE2026,,University of Calgary
+Manu Sridharan,University of California at Riverside,United States,3,ICSE2020; ICSE2022; ICSE2026,,University of California Riverside; University of California at Riverside
+Maria Christakis,MPI-SWS,Germany,3,ICSE2021; ICSE2022; FSE2022,,MPI-SWS
+Maria Teresa Baldassarre,"Department of Computer Science, University of Bari",Italy,3,ICSE2022; ICSE2024; ICSE2025,,"Department of Computer Science, University of Bari"
+Markus Borg,CodeScene,Sweden,3,ICSE2020; ICSE2023; ASE2026,,RISE Research Institutes of Sweden AB; CodeScene
+Mary Lou Soffa,University of Virginia,,3,FSE2020; ICSE2023; FSE2024,,University of Virginia
+Matteo Biagiola,USI Lugano; University of St. Gallen,Switzerland,3,ICSE2026; FSE2026; ASE2026,,University of St. Gallen and Università della Svizzera italiana; USI Lugano; University of St. Gallen
+Matteo Camilli,Politecnico di Milano,Italy,3,ICSE2025; ICSE2026; ASE2026,,Politecnico di Milano
+Matthew B Dwyer,University of Virginia,United States,3,FSE2021; ICSE2023; ICSE2024,,University of Virginia
+Max Hort,Simula Research Laboratory,Norway,3,ASE2024; ASE2025; ICSE2026,,Simula Research Laboratory
+Maya Daneva,University of Twente,Netherlands,3,ICSE2021; ICSE2022; ASE2022,,University of Twente
+Mehdi Mirakhorli,Rochester Institute of Technology,United States,3,ICSE2020; FSE2020; ICSE2026,,Rochester Institute of Technology
+Michaël Marcozzi,Université Paris-Saclay; CEA List,France,3,ASE2024; ASE2025; ASE2026,,"CEA, LIST, Université Paris Saclay; Université Paris-Saclay, CEA, List; Université Paris-Saclay; CEA List"
+Michele Pasqua,University of Verona,Italy,3,ASE2024; ASE2025; ASE2026,,University of Verona
+Mijung Kim,UNIST,Republic of Korea,3,ICSE2025; ASE2025; ASE2026,,UNIST
+Minghua Ma,Microsoft,United States,3,ASE2023; FSE2025; ASE2025,,Microsoft Research; Microsoft
+Mingwei Liu,Sun Yat-Sen University,China,3,ASE2025; FSE2026; ASE2026,,Sun Yat-Sen University
+Mohamed Wiem Mkaouer,University of Michigan - Flint,United States,3,FSE2024; ASE2024; ASE2025,,University of Michigan - Flint
+Mohammad Hamdaqa,Polytechnique Montreal,Canada,3,ASE2023; ASE2025; ASE2026,,Polytechnique Montréal; Polytechnique Montreal
+Muneera Bano,CSIRO's Data61,Australia,3,ICSE2022; ICSE2023; ICSE2024,,"School of Information Technology, Deakin University; CSIRO's Data61"
+Nico Rosner,Amazon Web Services,United States,3,FSE2023; ASE2023; ICSE2025,,Amazon Web Services
+Nikita Mehrotra,Microsoft Research,,3,ASE2024; ASE2025; ICSE2026,,Microsoft Research
+Nimrod Busany,"Traigent LTD | Tel-Hai University, Israel",Israel,3,ASE2022; FSE2023; ASE2026,,"Accenture Labs; Traigent LTD | Tel-Hai University, Israel"
+Ningyu He,Hong Kong Polytechnic University,Hong Kong,3,ASE2025; ICSE2026; ASE2026,,Hong Kong Polytechnic University
+Paul Gazzillo,University of Central Florida,United States,3,ASE2024; FSE2025; FSE2026,,University of Central Florida
+Phil McMinn,University of Sheffield,United Kingdom,3,FSE2022; FSE2025; ASE2026,Area Chair (ASE2026),University of Sheffield
+Pooyan Jamshidi,University of South Carolina,United States,3,ICSE2020; ICSE2024; ASE2026,,University of South Carolina
+Qian Zhang,University of California at Riverside,United States,3,ICSE2024; FSE2024; FSE2025,,"University of California, Riverside; University of California at Riverside"
+Qiang Hu,Tianjin University,China,3,ASE2024; ASE2025; ASE2026,,The University of Tokyo; Tianjin University
+Qingkai Shi,Nanjing University,China,3,ASE2024; ASE2025; ASE2026,,Nanjing University
+Rafael Prikladnicki,School of Technology at PUCRS University,Brazil,3,ICSE2023; ICSE2024; ICSE2025,,School of Technology at PUCRS University
+Ray Buse,Google,United States,3,ASE2020; ASE2021; FSE2022,,Google
+Renzo Degiovanni,Luxembourg Institute of Science and Technology,Luxembourg,3,ASE2023; ASE2025; ASE2026,,"SnT, University of Luxembourg; Luxembourg Institute of Science and Technology"
+Renáta Hodován,University of Szeged,Hungary,3,ASE2024; ASE2025; ASE2026,,"University of Szeged, Hungary; University of Szeged"
+Ripon Saha,Meta,United States,3,ASE2020; ASE2021; ICSE2026,,"Fujitsu Laboratories of America, Inc.; Meta"
+Robert J. Hall,AT&T Labs Research,,3,ASE2021; ASE2022; ASE2023,,AT&T Labs Research
+Rocco Oliveto,University of Molise,Italy,3,ICSE2021; ICSE2025; FSE2025,,University of Molise
+Rohan Padhye,Carnegie Mellon University,United States,3,ICSE2022; FSE2022; ASE2025,,Carnegie Mellon University
+Sabrina Marczak,PUCRS,Brazil,3,ICSE2021; ICSE2022; ICSE2024,,PUCRS
+Sandeep Kuttal,North Carolina State University,United States,3,ASE2024; ASE2025; ASE2026,,North Carolina State University
+Sebastian Uchitel,Universidad de Buenos Aires / Imperial College,Argentina,3,ICSE2022; FSE2022; ASE2022,,Universidad de Buenos Aires / Imperial College
+Sebastiano Panichella,University of Bern,Switzerland,3,ASE2022; ICSE2023; FSE2025,,Zurich University of Applied Sciences; University of Bern
+Sen Chen,Tianjin University,China,3,ASE2022; FSE2023; ASE2023,,"Tianjin University; College of Intelligence and Computing, Tianjin University"
+Shi Han,Microsoft Research,China,3,ICSE2020; ICSE2021; ASE2023,,Microsoft Research Asia; Microsoft Research
+Shinpei Hayashi,Institute of Science Tokyo,Japan,3,ASE2020; ASE2021; FSE2025,,Tokyo Institute of Technology; Institute of Science Tokyo
+Sonal Mahajan,Uber Technologies Inc.,United States,3,FSE2020; ICSE2023; ICSE2024,,"Fujitsu Labs, USA; Uber Technologies Inc."
+Tamara Lopez,The Open University,United Kingdom,3,ICSE2022; ICSE2024; ICSE2026,,The Open University
+Tapajit Dey,Carnegie Mellon University Software Engineering Institute,United States,3,ICSE2023; ICSE2024; ICSE2025,,Carnegie Mellon University Software Engineering Institute
+Thomas Degueule,CNRS,France,3,ASE2024; ASE2025; FSE2026,,CNRS
+Thomas Vogel,Humboldt-Universtität zu Berlin,Germany,3,ICSE2024; ASE2025; ASE2026,Review Process Co-Chair (ASE2026),Humboldt-Universtität zu Berlin
+Tianxiao Gu,TikTok Inc.,United States,3,ASE2020; ASE2021; ASE2025,,Alibaba Group; TikTok Inc.
+Tim Storer,University of Glasgow,United Kingdom,3,ASE2023; ASE2025; ASE2026,,University of Glasgow
+Timofey Bryksin,JetBrains Research,Cyprus,3,ASE2022; ASE2023; ICSE2025,,JetBrains Research
+Ting Zhang,Monash University,Australia,3,ICSE2025; FSE2026; ASE2026,,Singapore Management University; Monash University
+Tingting Bi,The University of Melbourne,Australia,3,ICSE2025; ICSE2026; FSE2026,,"The University of Melbourne; Data61, CSIRO & University of Western Australia"
+Titus Barik,Apple,United States,3,ASE2020; FSE2023; ICSE2026,,"Microsoft, USA; Apple"
+Valentina Lenarduzzi,University of Southern Denmark,Denmark,3,ICSE2023; ICSE2024; ICSE2026,,University of Oulu; University of Southern Denmark
+Valerio Terragni,University of Auckland,New Zealand,3,FSE2023; FSE2026; ASE2026,,University of Auckland
+Vittorio Cortellessa,University of L'Aquila,Italy,3,FSE2021; FSE2023; ASE2026,,"University of L'Aquila; Università dell'Aquila, Italy"
+Wesley K.G. Assunção,North Carolina State University,United States,3,ICSE2024; ASE2024; FSE2025,,North Carolina State University
+XUEQING Liu,Stevens Institute of Technology,,3,ASE2023; ASE2025; ASE2026,,Stevens Institute of Technology
+Xavier Devroey,University of Namur,Belgium,3,ASE2022; ASE2023; ASE2025,,University of Namur
+Xiaobing Sun,Yangzhou University,China,3,FSE2024; ICSE2025; FSE2025,,Yangzhou University
+Yakun Zhang,Harbin Institute of Technology (Shenzhen),China,3,ASE2025; ICSE2026; ASE2026,,Harbin Institute of Technology (Shenzhen)
+Yan Xiao,Sun Yat-sen University,China,3,FSE2024; ICSE2025; FSE2026,,Sun Yat-sen University
+Yang Feng,Nanjing University,China,3,ASE2022; ASE2023; FSE2026,,Nanjing University
+Yongqiang Tian,"Monash University, Australia",Australia,3,ASE2025; FSE2026; ASE2026,,"Monash University; Monash University, Australia"
+Yu Huang,Vanderbilt University,United States,3,ICSE2024; ICSE2025; ICSE2026,,Vanderbilt University
+Yue Yu,PengCheng Lab,China,3,FSE2024; ASE2024; FSE2026,,National University of Defense Technology; PengCheng Lab
+Yuekang Li,University of New South Wales,Australia,3,ASE2023; ASE2025; ASE2026,,University of New South Wales; UNSW
+Yun Peng,Fudan University,China,3,ASE2025; FSE2026; ASE2026,,The Chinese University of Hong Kong; Fudan University
+Yves Le Traon,"University of Luxembourg, Luxembourg",Luxembourg,3,ICSE2021; ICSE2022; ICSE2025,,"University of Luxembourg, Luxembourg"
+Zhen Ming (Jack) Jiang,York University,Canada,3,FSE2025; FSE2026; ASE2026,,York University
+Zhenbang Chen,National University of Defense Technology,China,3,ASE2024; ASE2025; ASE2026,,"College of Computer, National University of Defense Technology; National University of Defense Technology"
+Zhipeng Gao,Zhejiang University,China,3,FSE2025; FSE2026; ASE2026,,Shanghai Institute for Advanced Study - Zhejiang University; Zhejiang University
+Zhuo Zhang,Columbia University,United States,3,ASE2024; ICSE2025; ICSE2026,,Purdue University; Columbia University
+Árpád Beszédes,"Department of Software Engineering, University of Szeged",Hungary,3,ICSE2022; FSE2022; FSE2023,,"Department of Software Engineering, University of Szeged"
+Ştefan Stănciulescu,University of California at Davis,United States,3,ASE2021; ASE2022; ASE2023,,"Hitachi ABB Power Grids Research; University of California, Davis; University of California at Davis"
+Abbas Heydarnoori,Bowling Green State University,United States,2,FSE2026; ASE2026,,Bowling Green State University
+Abram Hindle,University of Alberta,Canada,2,ICSE2025; ICSE2026,,University of Alberta
+Aditya Kanade,"Microsoft Research, India",,2,ICSE2021; ICSE2024,,"Indian Institute of Science, Bangalore; Microsoft Research, India"
+Ahmad Abdellatif,University of Calgary,Canada,2,ICSE2026; ASE2026,,University of Calgary
+Akash Lal,Microsoft Research,India,2,FSE2021; FSE2022,,Microsoft Research
+Akinori Ihara,Wakayama University,Japan,2,ASE2020; ASE2021,,Wakayama University
+Alejandra Garrido,"LIFIA, University of La Plata & CONICET, Argentina",,2,ICSE2022; ICSE2023,,"LIFIA, University of La Plata & CONICET, Argentina"
+Alexander Nolte,Eindhoven University of Technology,Netherlands,2,ICSE2025; ICSE2026,,Eindhoven University of Technology
+Alexandra Mendes,"Faculty of Engineering, University of Porto, Portugal",Portugal,2,ICSE2024; ASE2026,,"University of Porto and HASLab, INESC TEC; Faculty of Engineering, University of Porto, Portugal"
+Ali Ouni,"ÉTS Montreal, University of Québec",Canada,2,FSE2023; ASE2026,,"ETS Montreal, University of Quebec; ÉTS Montreal, University of Québec"
+Andre van der Hoek,"University of California, Irvine",United States,2,ICSE2022; ICSE2023,,"University of California, Irvine"
+Andrea Di Sorbo,University of Sannio,Italy,2,ICSE2023; ICSE2025,,University of Sannio
+Andreea Costea,TU Delft,Netherlands,2,ICSE2024; ICSE2025,,National University of Singapore; TU Delft
+André N. Meyer,University of Zurich,Switzerland,2,FSE2023; FSE2025,,University of Zurich
+Ann Barcomb,"Schulich School of Engineering, University of Calgary",Canada,2,ICSE2024; FSE2026,,"Department of Electrical and Software Engineering, Schulich School of Engineering, University of Calgary; Schulich School of Engineering, University of Calgary"
+Anna Liu,Amazon Web Services,United States,2,ICSE2020; ICSE2025,,Amazon Web Services
+Antonio Carzaniga,Università della Svizzera italiana,Switzerland,2,ICSE2020; FSE2022,,Università della Svizzera italiana
+Arie Gurfinkel,University of Waterloo,Canada,2,FSE2021; ASE2022,,University of Waterloo
+Bianca Trinkenreich,Colorado State University,United States,2,ICSE2025; ICSE2026,,Colorado State University
+Binhang Qi,National University of Singapore,Singapore,2,ASE2025; ASE2026,,National University of Singapore
+Carolyn Seaman,University of Maryland Baltimore County,United States,2,ICSE2023; ICSE2024,,University of Maryland Baltimore County
+Casper Lassenius,"Aalto University, Finland and Simula Metropolitan Center for Digital Engineering, Norway",Finland,2,ICSE2022; ICSE2024,,"Aalto University, Finland and Simula Metropolitan Center for Digital Engineering, Norway"
+Catia Trubiani,Gran Sasso Science Institute,Italy,2,ICSE2026; ASE2026,,Gran Sasso Science Institute
+Cedric Richter,University of Luxembourg,Luxembourg,2,ASE2025; ASE2026,,"University of Luxembourg, Luxembourg; University of Luxembourg"
+Cen Zhang,"Microsoft, USA",United States,2,ASE2025; ASE2026,,"Nanyang Technological University; Microsoft, USA"
+Charles Sutton,Google Research,United States,2,ICSE2024; ICSE2026,Area Co-Chair for AI for Software Engineering (ICSE2026),Google Research
+Charles Zhang,The Hong Kong University of Science and Technology,China,2,ASE2022; ICSE2024,,Hong Kong University of Science and Technology; The Hong Kong University of Science and Technology
+Chengcheng Wan,East China Normal University,China,2,ASE2024; ICSE2026,,East China Normal University
+Chris Parnin,North Carolina State University,United States,2,ICSE2021; ICSE2023,,North Carolina State University
+Christian D. Newman,Rochester Institute of Technology,United States,2,ASE2021; FSE2025,,Rochester Institute of Technology
+Christina von Flach,Federal University of Bahia,Brazil,2,ICSE2022; ICSE2025,,Federal University of Bahia
+Claudio Di Sipio,Johannes Kepler University Linz,Austria,2,ASE2024; ASE2026,,University of L'Aquila; Johannes Kepler University Linz
+Coen De Roover,Vrije Universiteit Brussel,Belgium,2,ASE2020; ASE2021,,Vrije Universiteit Brussel
+Cristian-Alexandru Staicu,CISPA Helmholtz Center for Information Security,Germany,2,FSE2024; ICSE2026,,CISPA Helmholtz Center for Information Security
+Cristina David,University of Bristol,United Kingdom,2,ICSE2023; ICSE2024,,University of Bristol
+Csaba Nagy,"Software Institute - USI, Lugano",Switzerland,2,ASE2022; ASE2023,,"Software Institute - USI, Lugano"
+Daniel Russo,"Department of Computer Science, Aalborg University",Denmark,2,ICSE2023; FSE2025,,"Department of Computer Science, Aalborg University"
+Daphne Yao,Virginia Tech,United States,2,ICSE2021; ASE2026,,Virginia Tech
+David Shriver,Software Engineering Institute,United States,2,ICSE2025; ICSE2026,,Software Engineering Institute
+Dayi Lin,"Centre for Software Excellence, Huawei Canada",Canada,2,FSE2025; ICSE2026,,"Centre for Software Excellence, Huawei Canada"
+Divya Gopinath,NASA Ames (KBR Inc.),,2,ICSE2023; ICSE2025,,NASA Ames (KBR Inc.)
+Dongdong She,Hong Kong University of Science and Technology,China,2,ASE2025; ASE2026,,HKUST (The Hong Kong University of Science and Technology); Hong Kong University of Science and Technology
+Dongjie He,"Chongqing University, China",China,2,ASE2023; ASE2024,,"UNSW; Chongqing University, China"
+Eduardo Figueiredo,Federal University of Minas Gerais,Brazil,2,ICSE2025; ICSE2026,,Federal University of Minas Gerais
+Eleni Constantinou,University of Cyprus,Cyprus,2,ICSE2022; ICSE2024,,Eindhoven University of Technology; University of Cyprus
+Elisa Yumi Nakagawa,University of São Paulo,Brazil,2,ICSE2026; ASE2026,,University of São Paulo
+Elizabeth Bjarnason,"Lund University, Sweden",Sweden,2,ICSE2022; ICSE2024,,"Lund University, Sweden"
+Emad Shihab,Concordia University,Canada,2,FSE2020; ICSE2024,,Concordia University
+Emelie Engstrom,Lund University,Sweden,2,ICSE2020; ICSE2023,,Lund University
+Eva Darulova,Uppsala University,Sweden,2,FSE2022; ICSE2024,,Uppsala University
+Fabiano Dalpiaz,Utrecht University,Netherlands,2,ICSE2021; ICSE2024,,Utrecht University
+Fabrizio Pastore,University of Luxembourg,Luxembourg,2,ASE2023; ASE2025,,University of Luxembourg
+Filippo Ricca,"DIBRIS, Università di Genova",Italy,2,ICSE2025; ASE2026,,"DIBRIS, Università di Genova"
+Frank Tip,Northeastern University,United States,2,ICSE2022; ASE2022,Testing and Analysis Area Chair (ICSE2022),Northeastern University
+Franz Wotawa,Technische Universitaet Graz,Austria,2,ICSE2025; ASE2026,,Graz University of Technology; Technische Universitaet Graz
+Gouri Ginde (Deshpande),University of Calgary,Canada,2,FSE2023; FSE2025,,University of Calgary
+Grischa Liebel,Reykjavik University,Iceland,2,ICSE2024; ICSE2026,,Reykjavik University
+Han Zheng,EPFL,Switzerland,2,ASE2025; ASE2026,,EPFL
+Hana Chockler,King's College London,United Kingdom,2,FSE2021; FSE2024,,King's College London
+Hausi Müller,University of Victoria,Canada,2,ICSE2022; ICSE2023,,University of Victoria
+Helen Sharp,The Open University,United Kingdom,2,ICSE2020; ICSE2021,,The Open University
+Hongyu Kuang,Nanjing University,China,2,ASE2025; ASE2026,,Nanjing University
+Huaming Chen,The University of Sydney,Australia,2,ICSE2026; FSE2026,,The University of Sydney
+Hui Xu,Fudan University,China,2,ASE2025; ASE2026,,Fudan University
+Huong Ha,RMIT University,Australia,2,ASE2025; ASE2026,,RMIT University
+Indranil Saha,IIT Kanpur,India,2,FSE2022; FSE2025,,IIT Kanpur
+Jaco Geldenhuys,Stellenbosch University,,2,ASE2020; ICSE2021,,Stellenbosch University
+Jaechang Nam,Handong Global University,South Korea,2,ASE2020; ASE2021,,Handong Global University
+Jaemin Hong,UNIST,South Korea,2,ASE2025; ASE2026,,KAIST; UNIST
+James Noble,Victoria University of Wellington,New Zealand,2,ICSE2021; FSE2021,,Victoria University of Wellington
+Jan-Philipp Steghöfer,XITASO GmbH IT & Software Solutions,Germany,2,ICSE2020; ICSE2024,,Chalmers | University of Gothenburg; XITASO GmbH IT & Software Solutions
+Jason Tsay,IBM Research,United States,2,FSE2023; ICSE2024,,IBM Research
+Jean-Marc Jézéquel,"Univ Rennes, IUF, INRIA, CNRS, IRISA",France,2,ICSE2020; ICSE2025,,"Univ Rennes - IRISA; Univ Rennes, IUF, INRIA, CNRS, IRISA"
+Jeongju Sohn,Kyungpook National University,South Korea,2,ICSE2024; ASE2026,,University of Luxembourg; Kyungpook National University
+Jia Li,Tsinghua University,China,2,ASE2025; ASE2026,,Tsinghua University
+Jiachi Chen,Zhejiang University,China,2,ICSE2025; FSE2026,,Sun Yat-sen University; Zhejiang University
+Jiakun Liu,Harbin Institute of Technology,,2,ICSE2026; FSE2026,,Harbin Institute of Technology
+Jian-Guang Lou,Microsoft Research,China,2,ICSE2021; ICSE2024,,Microsoft Research
+Jianwei Niu,University of Texas at San Antonio,United States,2,ICSE2021; ASE2026,,University of Texas at San Antonio
+Jianwen Li,"East China Normal University, China",,2,ASE2025; ASE2026,,"East China Normal University, China"
+Jifeng Xuan,Wuhan University,China,2,ASE2020; ASE2021,,Wuhan University
+Jihyeok Park,Korea University,Republic of Korea,2,ICSE2024; ASE2026,,Korea University
+Jinfeng Wen,Beijing University of Posts and Telecommunications,China,2,ASE2025; ASE2026,,Beijing University of Posts and Telecommunications
+Jing Sun,"School of Computer Science, University of Auckland",New Zealand,2,ASE2020; ASE2021,,"University of Auckland, New Zealand; School of Computer Science, University of Auckland"
+Jingyue Li,Norwegian University of Science and Technology (NTNU),Norway,2,FSE2024; ICSE2026,,Norwegian University of Science and Technology (NTNU)
+Jinsheng Ba,"The Chinese University of Hong Kong, Shenzhen",China,2,ASE2025; ASE2026,,"ETH Zürich; The Chinese University of Hong Kong, Shenzhen"
+Joanne M. Atlee,University of Waterloo,Canada,2,ICSE2020; FSE2021,,University of Waterloo
+John-Paul Ore,North Carolina State University,United States,2,ICSE2022; FSE2025,,North Carolina State University
+Jonathan I. Maletic,Kent State University,,2,ICSE2023; FSE2025,,Kent State University
+José Miguel Rojas,University of Sheffield,United Kingdom,2,FSE2020; ICSE2025,,"University of Leicester, UK; University of Sheffield"
+Jun Yan,"Institute of Software, Chinese Academy of Sciences",China,2,FSE2022; FSE2025,,"Institute of Software at Chinese Academy of Sciences; University of Chinese Academy of Sciences; Institute of Software, Chinese Academy of Sciences"
+Kaixuan Li,Nanyang Technological University,Singapore,2,ICSE2026; FSE2026,,Nanyang Technological University
+Karim Ali,NYU Abu Dhabi,United Arab Emirates,2,ICSE2022; ICSE2026,Area Co-Chair for Testing and Analysis (ICSE2026),University of Alberta; NYU Abu Dhabi
+Karthik Vaidhyanathan,IIIT Hyderabad,India,2,FSE2024; ICSE2026,,IIIT Hyderabad
+Kathryn Stolee,North Carolina State University,United States,2,ICSE2021; ICSE2024,,North Carolina State University
+Kexin Pei,The University of Chicago,United States,2,ASE2024; ICSE2026,,The University of Chicago
+Kihong Heo,KAIST,South Korea,2,ICSE2024; ICSE2025,,KAIST
+Kisub Kim,DGIST,South Korea,2,FSE2026; ASE2026,,DGIST
+Kristin Yvonne Rozier,Iowa State University,United States,2,ASE2020; FSE2021,,Iowa State University
+Laura Moreno,Colorado State University,United States,2,FSE2020; FSE2021,,Colorado State University
+Lei Bu,Nanjing University,China,2,ASE2025; ASE2026,,Nanjing University
+Lionel Briand,University of Luxembourg; University of Ottawa,Luxembourg,2,ICSE2020; ICSE2022,Program Board (ICSE2020); AI and Software Engineering Area Chair (ICSE2022),SnT Centre/University of Luxembourg; University of Luxembourg; University of Ottawa
+Luís Pina,University of Illinois at Chicago,United States,2,FSE2022; ICSE2024,,University of Illinois at Chicago
+Lwin Khin Shar,Singapore Management University,Singapore,2,ICSE2025; ASE2026,,Singapore Management University
+Mandana Vaziri,IBM Research,,2,ICSE2022; ICSE2025,,IBM Research
+Marco Gerosa,Northern Arizona University,United States,2,ICSE2024; ICSE2026,,Northern Arizona University
+Marco Tulio Valente,"Federal University of Minas Gerais, Brazil",,2,ICSE2021; ICSE2023,,"Federal University of Minas Gerais, Brazil"
+Maria Spichkova,"RMIT University, Australia",Australia,2,ICSE2025; ICSE2026,,"RMIT University, Australia"
+Marieke Huisman,University of Twente,Netherlands,2,ICSE2020; ASE2026,,University of Twente
+Martin Kellogg,New Jersey Institute of Technology,United States,2,FSE2025; FSE2026,,New Jersey Institute of Technology
+Martin White,Syneos Health,United States,2,ICSE2023; FSE2025,,Booz Allen Hamilton; Syneos Health
+Mauro Pezze,USI Università della Svizzera Italiana & SIT Schaffhausen Institute of Technology,Switzerland,2,FSE2020; FSE2024,,"USI Lugano, Switzerland; USI Università della Svizzera Italiana & SIT Schaffhausen Institute of Technology"
+Michael Coblenz,"University of California, San Diego",United States,2,ICSE2025; ASE2026,,"UC San Diego; University of California, San Diego"
+Michael Goedicke,University of Duisburg-Essen / paluno,,2,ASE2021; ASE2022,,University of Duisburg-Essen / paluno
+Mika Mäntylä,University of Helsinki and University of Oulu,Finland,2,ICSE2022; ICSE2024,,University of Oulu; University of Helsinki and University of Oulu
+Mingxue Zhang,Chinese University of Hong Kong,China,2,FSE2023; ICSE2025,,Chinese University of Hong Kong
+Minxue Pan,Nanjing University,China,2,ICSE2026; FSE2026,,Nanjing University
+Mohammad Reza Mousavi,King's College London,United Kingdom,2,ICSE2026; ASE2026,Area Chair (ASE2026),King's College London
+Moritz Beller,"Meta Platforms, Inc., USA",,2,ICSE2022; ICSE2024,,"Facebook, USA; Meta Platforms, Inc., USA"
+NIANYU LI,"ZGC Lab, China",China,2,ASE2024; ASE2025,,"ZGC Lab, China"
+Nachiappan Nagappan,"Meta Platforms, Inc.",United States,2,ICSE2022; FSE2026,,"Microsoft Research; Meta Platforms, Inc."
+Nadia Alshahwan,Meta Platforms,United Kingdom,2,ICSE2020; ASE2025,,Facebook; Meta Platforms
+Naipeng Dong,University of Queensland,Australia,2,ICSE2023; ICSE2024,,University of Queensland
+Nan Jiang,Purdue University,United States,2,ASE2025; ASE2026,,Purdue University
+Nancy Day,"University of Waterloo, Canada",Canada,2,ASE2025; ASE2026,,"University of Waterloo, Canada"
+Nenad Medvidović,University of Southern California,United States,2,ICSE2022; ICSE2023,,"University of Southern California, USA; University of Southern California"
+Nikolaos Tsantalis,Concordia University,Canada,2,ASE2022; FSE2023,,Concordia University
+Norbert Siegmund,Leipzig University,Germany,2,FSE2020; FSE2026,,Bauhaus-University Weimar; Leipzig University
+Oscar Dieste,Universidad Politécnica de Madrid,Spain,2,ICSE2024; ICSE2025,,Universidad Politécnica de Madrid
+Patricia Lago,Vrije Universiteit Amsterdam,Netherlands,2,ICSE2022; ICSE2024,,Vrije Universiteit Amsterdam
+Patrick Mäder,Technische Universität Ilmenau,Germany,2,ICSE2020; ICSE2023,,Technische Universität Ilmenau
+Patrícia G. F. Matsubara,Federal University of Mato Grosso do Sul (UFMS),Brazil,2,ICSE2025; ICSE2026,,Federal University of Mato Grosso do Sul (UFMS)
+Paul Marinescu,Meta,United Kingdom,2,FSE2022; ICSE2024,,Meta
+Paulo Borba,Federal University of Pernambuco,Brazil,2,ICSE2021; FSE2021,,Federal University of Pernambuco
+Pei Wang,Google,,2,ICSE2021; ASE2023,,Google
+Peisen Yao,Zhejiang University,China,2,ASE2025; ASE2026,,Zhejiang University
+Per Runeson,Lund University,Sweden,2,ICSE2020; ICSE2021,,Lund University
+Peter Schrammel,University of Sussex and Diffblue Ltd,United Kingdom,2,FSE2024; ICSE2026,,University of Sussex and Diffblue Ltd
+Preethu Rose Anish,TCS Research,India,2,ASE2024; ASE2025,,TCS Research
+Profir-Petru Pârțachi,Institute of Science Tokyo,Japan,2,FSE2025; ICSE2026,,Institute of Science Tokyo
+Radu Calinescu,"University of York, UK",United Kingdom,2,ICSE2025; ASE2026,,"University of York, UK"
+Rahul Pandita,Phase Change Software,United States,2,ASE2020; ASE2021,,Phase Change Software
+Rahul Yedida,LexisNexis,United States,2,ICSE2026; FSE2026,,North Carolina State University; LexisNexis
+Ravi Mangal,Colorado State University,United States,2,ICSE2025; ASE2026,,Colorado State University
+Robert Hierons,The University of Sheffield,United Kingdom,2,ICSE2020; ASE2026,,University of Sheffield; The University of Sheffield
+Robyn Lutz,Iowa State University,United States,2,ICSE2021; ICSE2024,,Iowa State University
+Romina Spalazzese,Malmö University,Sweden,2,ICSE2025; ASE2026,,Malmö University
+Ruben Martins,Carnegie Mellon University,United States,2,ICSE2023; ICSE2024,,Carnegie Mellon University
+Rudolf Ferenc,University of Szeged,Hungary,2,ICSE2023; FSE2025,,University of Szeged
+Ruijie Meng,Cispa Helmholtz Center for Information Security,Germany,2,ASE2025; ASE2026,,"National University of Singapore, Singapore; Cispa Helmholtz Center for Information Security"
+Ruzanna Chitchyan,University of Bristol,United Kingdom,2,ICSE2020; ASE2025,,University of Bristol
+Saikat Dutta,Cornell University,United States,2,ASE2024; ICSE2026,,Cornell University
+Sallam Abualhaija,University of Luxembourg,Luxembourg,2,ASE2025; ASE2026,,University of Luxembourg
+Sang Kil Cha,KAIST,South Korea,2,ICSE2024; ICSE2025,,KAIST
+Sarra Habchi,Ubisoft,Canada,2,FSE2024; FSE2026,,Ubisoft
+Saurabh Sinha,IBM Research,United States,2,ICSE2020; FSE2020,,IBM Research
+Sebastian Elbaum,University of Virginia,United States,2,ICSE2020; ICSE2023,,"University of Virginia, USA; University of Virginia"
+Sebastian Götz,Technische Universität Dresden,Germany,2,ASE2025; ASE2026,,Technische Universität Dresden
+Seok-Won Lee,Ajou University,South Korea,2,ICSE2022; ICSE2023,,Ajou University
+Seung Yeob Shin,University of Luxembourg,,2,ASE2025; ASE2026,,SnT Centre/University of Luxembourg; University of Luxembourg
+Shalini Chakraborty,University of Bayreuth,Germany,2,ASE2025; ASE2026,,University of Bayreuth
+Shamsa Abid,Lahore University of Management Sciences,,2,ASE2025; ASE2026,,National University of Computer and Emerging Sciences; Lahore University of Management Sciences
+Shaohua Li,The Chinese University of Hong Kong,Hong Kong SAR China,2,ASE2025; ASE2026,,The Chinese University of Hong Kong
+Shengcheng Yu,Technical University of Munich,Germany,2,ASE2025; ASE2026,,Technical University of Munich
+Shengjian Guo,Amazon Web Services,United States,2,ASE2024; ASE2025,,Amazon Web Services
+Shidong Pan,New York University,United States,2,ASE2025; ASE2026,,Columbia University & New York University; New York University
+Shin Hong,Chungbuk National University,South Korea,2,ASE2025; ASE2026,,Chungbuk National University
+Shrikanth N C,Oracle America Inc,United States,2,ASE2024; ASE2025,,Oracle America Inc
+Sidong Feng,Chinese University of Hong Kong,China,2,ASE2025; ASE2026,,Monash University; Chinese University of Hong Kong
+Sigrid Eldh,"Ericsson AB, Mälardalen University, Carleton Unviersity",Sweden,2,ICSE2022; ICSE2023,,"Ericsson AB, Mälardalen University, Carleton Unviersity"
+Sinem Getir Yaman,University of York (UK),United Kingdom,2,ASE2025; ASE2026,,"University of York, UK; University of York (UK)"
+Smita Ghaisas,Independent Researcher and Consultant,India,2,ICSE2024; ASE2024,,TCS Research; Independent Researcher and Consultant
+Stefan Sobernig,"Vienna University of Business and Economics (WU Vienna), Austria",,2,ASE2025; ASE2026,,"Vienna University of Economics and Business (WU); Vienna University of Business and Economics (WU Vienna), Austria"
+Stefan Wagner,Technical University of Munich,Germany,2,ICSE2021; ICSE2026,,University of Stuttgart; Technical University of Munich
+Steffen Herbold,University of Passau,Germany,2,ASE2023; ICSE2026,,University of Passau
+Steven Arzt,Fraunhofer SIT; ATHENE,Germany,2,ASE2023; ICSE2026,,Fraunhofer SIT; ATHENE
+Sungmin Kang,National University of Singapore,Singapore,2,ICSE2026; ASE2026,,NUS; National University of Singapore
+Sven Peldszus,Chalmers | University of Gothenburg,Sweden,2,ASE2025; ASE2026,,IT University of Copenhagen; Chalmers | University of Gothenburg
+T.H. Tse,"The University of Hong Kong, Pokfulam, Hong Kong",Hong Kong SAR China,2,FSE2024; FSE2025,,"The University of Hong Kong, Hong Kong; The University of Hong Kong, Pokfulam, Hong Kong"
+Taher A. Ghaleb,Trent University,Canada,2,FSE2026; ASE2026,,Trent University
+Tao Chen,University of Birmingham,United Kingdom,2,FSE2023; ICSE2025,,University of Birmingham
+Tao Xiao,Kyushu University,Japan,2,FSE2026; ASE2026,,Kyushu University
+Thibaud Lutellier,University of Alberta,Canada,2,FSE2024; ICSE2025,,University of Alberta
+Thomas Durieux,KTH,Sweden,2,ASE2020; ASE2021,,"KTH Royal Institute of Technology, Sweden; KTH"
+Tianyin Xu,University of Illinois at Urbana-Champaign,United States,2,ICSE2021; FSE2026,,University of Illinois Urbana-Champaign; University of Illinois at Urbana-Champaign
+Toufique Ahmed,IBM,United States,2,ICSE2026; FSE2026,,IBM
+Travis Breaux,Carnegie Mellon University,United States,2,ICSE2020; ICSE2022,,Carnegie Mellon University
+Tushar Sharma,Dalhousie University,Canada,2,ICSE2024; ICSE2025,,Dalhousie University
+Valeria Pontillo,Gran Sasso Science Institute,Italy,2,ICSE2026; FSE2026,,Gran Sasso Science Institute
+Valerie Issarny,Inria,France,2,ICSE2020; FSE2021,† 2022 Programme Committee (ICSE2020); † 2022 (FSE2021),Inria
+Vijay Walunj,Teladoc Health,United States,2,ASE2024; ASE2025,,Teladoc Health
+Vincenzo Gervasi,University of Pisa,Italy,2,FSE2021; ICSE2022,,University of Pisa
+Víctor Braberman,ICC (UBA-CONICET),Argentina,2,ICSE2020; FSE2025,Program Board (ICSE2020),ICC (UBA-CONICET)
+Weihang Wang,University of Southern California,United States,2,FSE2020; FSE2024,,"University at Buffalo, SUNY; University of Southern California"
+Weisong Sun,Nanyang Technological University,Singapore,2,ASE2025; ASE2026,,Nanyang Technological University
+Wenxi Wang,University of Virgina,United States,2,ASE2024; ICSE2026,,University of Virgina
+Westley Weimer,"University of Michigan, USA",,2,ICSE2020; ASE2020,,"University of Michigan, USA"
+Willem Visser,Stellenbosch University,South Africa,2,FSE2022; FSE2024,,Stellenbosch University
+William G.J. Halfond,University of Southern California,United States,2,ICSE2020; ASE2021,,University of Southern California
+Wuqi Zhang,MegaETH,Hong Kong SAR China,2,ASE2025; ASE2026,,MegaETH
+Xiang Gao,Beihang University,China,2,ICSE2024; ICSE2025,,Beihang University
+Xiangping Chen,Sun Yat-sen University,China,2,ASE2025; ASE2026,,Sun Yat-sen University
+Xiao Cheng,Macquarie University,Australia,2,FSE2026; ASE2026,,Macquarie University
+Xiaodong Gu,Shanghai Jiao Tong University,China,2,ASE2025; ASE2026,,Shanghai Jiao Tong University
+Xueling Zhang,Rochester Institute of Technology,,2,ASE2025; ASE2026,,Rochester Institute of Technology
+Xueying Du,National University of Singapore,Singapore,2,ASE2025; ASE2026,,Fudan University; National University of Singapore
+Xujie Si,University of Toronto,,2,ASE2025; ASE2026,,University of Toronto
+Xutong Ma,Inria Paris,,2,ICSE2026; FSE2026,,Inria Paris
+Yanqi Su,Technical University of Munich,,2,ASE2025; ASE2026,,Technical University of Munich
+Yao Wan,Huazhong University of Science and Technology,China,2,ASE2025; ASE2026,,Huazhong University of Science and Technology
+Ye Yang,Stevens Institute of Technology,United States,2,ICSE2021; ASE2022,,Stevens institute of technology; Stevens Institute of Technology
+Yinghua Li,Nanjing University of Science and Technology,China,2,ICSE2026; FSE2026,,Nanjing University of Science and Technology
+Yunho Kim,Hanyang University,South Korea,2,FSE2023; ICSE2024,,Hanyang University
+Zainab Masood,Prince Sultan University,Saudi Arabia,2,FSE2023; ICSE2025,,Prince Sultan University
+Zhendong Su,ETH Zurich,Switzerland,2,FSE2020; FSE2022,,ETH Zurich
+Zohreh Sharafi,Polytechnique Montréal,Canada,2,FSE2025; ICSE2026,"Committee Member, Cycle 1 only (ICSE2026)",Polytechnique Montréal
+Adolfo Neto,Federal University of Technology - Paraná,Brazil,1,ASE2025,,Federal University of Technology - Paraná
+Adriana Meza Soria,MIT-IBM Watson AI Lab,,1,ICSE2026,,MIT-IBM Watson AI Lab
+Adwait Nadkarni,William & Mary,,1,ASE2021,,William & Mary
+Aishwarya Sivaraman,Meta,,1,ASE2024,,Meta
+Alessandro Midolo,University of Catania,Italy,1,FSE2026,,University of Catania
+Alex Gyori,Facebook,United States,1,ASE2022,,Facebook
+Alex Potanin,Australian National University,Australia,1,ICSE2025,Review Process Co-Chairs (ICSE2025),Australian National University
+Alexander Egyed,Johannes Kepler University Linz,Austria,1,ICSE2023,,Johannes Kepler University Linz
+Alexander Pretschner,TU Munich; fortiss,Germany,1,ASE2026,,TU Munich; fortiss
+Ali Ghanbari,Auburn University,United States,1,FSE2025,,Auburn University
+Alicia M. Grubb,Smith College,United States,1,ICSE2022,,Smith College
+Amey Karkare,IIT Kanpur,India,1,ICSE2024,,IIT Kanpur
+Amin Alipour,University of Houston,United States,1,ASE2026,,University of Houston
+Ana Cavalcanti,University of York,United Kingdom,1,ASE2025,,University of York
+Ana Moreira,NOVA University of Lisbon and NOVA LINCS,Portugal,1,ICSE2021,,NOVA University of Lisbon and NOVA LINCS
+"Anas ""Nash"" Mahmoud",Louisiana State University,United States,1,FSE2025,,Louisiana State University
+Andrea Arcuri,Kristiania University College and Oslo Metropolitan University,Norway,1,ASE2025,,Kristiania University College and Oslo Metropolitan University
+Andrea De Lucia,University of Salerno,Italy,1,ICSE2026,,University of Salerno
+Andrea Janes,Free University of Bozen-Bolzano,Italy,1,ICSE2026,,Free University of Bozen-Bolzano
+Andreas Metzger,University of Duisburg-Essen,Germany,1,FSE2020,,University of Duisburg-Essen
+Anindya Iqbal,"Bangladesh University of Engineering and Technology Dhaka, Bangladesh",,1,FSE2022,,"Bangladesh University of Engineering and Technology Dhaka, Bangladesh"
+Ankit Agrawal,"Saint Louis University, Missouri",United States,1,ICSE2026,,"Saint Louis University, Missouri"
+Anna Perini,Fondazione Bruno Kessler,Italy,1,ICSE2020,,Fondazione Bruno Kessler
+Anne Etien,"Université de Lille, CNRS, Inria, Centrale Lille, UMR 9189 –CRIStAL",France,1,ICSE2021,,"Université de Lille, CNRS, Inria, Centrale Lille, UMR 9189 –CRIStAL"
+Anthony Peruma,University of Hawai‘i at Mānoa,United States,1,ASE2024,,University of Hawai‘i at Mānoa
+Antonino Sabetta,SAP Security Research,France,1,FSE2020,,SAP Security Research
+Antonio Ruiz-Cortés,University of Seville,Spain,1,ICSE2021,,University of Seville
+Artur Andrzejak,Heidelberg University,Germany,1,ASE2020,,Heidelberg University
+Aurora Ramírez,University of Córdoba,Spain,1,ASE2023,,University of Córdoba
+Ayse Tosun,Istanbul Technical University,Turkey,1,ICSE2025,,Istanbul Technical University
+Aysu Betin Can,Middle East Technical University,,1,ASE2023,,Middle East Technical University
+Azzurra Ragone,University of Bari,Italy,1,ICSE2025,,University of Bari
+Banani Roy,University of Saskatchewan,Canada,1,ASE2026,,University of Saskatchewan
+Ben Hermann,University of Stuttgart,Germany,1,ICSE2026,,University of Stuttgart
+Benoit Combemale,"Inria, Univ Rennes, CNRS, IRISA",France,1,ASE2026,,"Inria, Univ Rennes, CNRS, IRISA"
+Bentley Oakes,Polytechnique Montréal,Canada,1,ASE2026,,Polytechnique Montréal
+Boqi Chen,University of Ottawa,Canada,1,ASE2026,,University of Ottawa
+Boyuan Chen,"Centre for Software Excellence, Huawei Canada",,1,ASE2024,,"Centre for Software Excellence, Huawei Canada"
+Brian Fitzgerald,Lero - The Irish Software Research Centre and University of Limerick,,1,ICSE2020,,Lero - The Irish Software Research Centre and University of Limerick
+Bruno Cafeo,University of Campinas (Unicamp),Brazil,1,FSE2025,,University of Campinas (Unicamp)
+Bruno Cartaxo,"Federal Institute for Education, Science, and Technology of Pernamuco (IFPE)",Brazil,1,ICSE2024,,"Federal Institute for Education, Science, and Technology of Pernamuco (IFPE)"
+Burak Turhan,University of Oulu,Finland,1,ASE2021,,University of Oulu
+Burcu Kulahcioglu Ozkan,Delft University of Technology,Netherlands,1,ICSE2026,,Delft University of Technology
+Carina Alves,Universidade Federal de Pernambuco,Brazil,1,ICSE2022,,Universidade Federal de Pernambuco
+Carlo A. Furia,Università della Svizzera italiana (USI),Switzerland,1,ASE2025,,Università della Svizzera italiana (USI)
+Carol Hanna,University College London,United Kingdom,1,ASE2026,,University College London
+Catherine Letondal,ENAC,France,1,ICSE2022,,ENAC
+Cecile Peraire,Carnegie Mellon University Silicon Valley,United States,1,ICSE2024,,Carnegie Mellon University Silicon Valley
+Cemal Yilmaz,Sabancı University,,1,ICSE2020,,Sabancı University
+Chaiyong Rakhitwetsagul,"Mahidol University, Thailand",Thailand,1,ASE2021,,"Mahidol University, Thailand"
+Chakkrit (Kla) Tantithamthavorn,Monash University,,1,ASE2020,,Monash University
+Chao Liu,Chongqing University,,1,ASE2023,,Chongqing University
+Charles Weir,Lancaster University,United Kingdom,1,ICSE2026,,Lancaster University
+Chen Lyu,Shandong Normal University,China,1,ASE2026,,Shandong Normal University
+Chengwei Liu,Nankai University,China,1,ICSE2026,,Nankai University
+Chris Brown,Virginia Tech,United States,1,ICSE2025,,Virginia Tech
+Christoph Becker,University of Toronto,,1,ICSE2023,,University of Toronto
+Christoph Mayr-Dorn,Johannes Kepler University Linz,Austria,1,ICSE2020,,Johannes Kepler University Linz
+Christopher Gerking,Karlsruhe Institute of Technology (KIT),Germany,1,ICSE2025,,Karlsruhe Institute of Technology (KIT)
+Christos Tsigkanos,"University of Bern, Switzerland",,1,FSE2023,,"University of Bern, Switzerland"
+Chuanyi Li,Nanjing University,China,1,ICSE2025,,Nanjing University
+Chunqiu Steven Xia,University of Illinois at Urbana-Champaign,United States,1,ASE2025,,University of Illinois at Urbana-Champaign
+Clay Stevens,Iowa State University,,1,ICSE2025,,Iowa State University
+Cleidson de Souza,"Federal University of Pará, Brazil",,1,FSE2026,,"Federal University of Pará, Brazil"
+Cody Watson,Washington and Lee University,United States,1,ASE2021,,Washington and Lee University
+César França,Universidade Federal Rural de Pernambuco (UFRPE),Brazil,1,ICSE2026,"Committee Member, Cycle 1 only (ICSE2026)",Universidade Federal Rural de Pernambuco (UFRPE)
+Dan Pei,Tsinghua University,China,1,ASE2026,,Tsinghua University
+Daniel Alencar Da Costa,University of Otago,New Zealand,1,ASE2022,,University of Otago
+Daniel Feitosa,University of Groningen,Netherlands,1,ICSE2026,,University of Groningen
+Daniel Mendez,Blekinge Institute of Technology,Sweden,1,FSE2020,,Blekinge Institute of Technology
+Daniel Varro,Linköping University,Sweden,1,ASE2026,Area Chair (ASE2026),Linköping University
+Daniela Cruzes,Norwegian University of Science and Technology,,1,ICSE2022,,Norwegian University of Science and Technology
+Daniela S. Cruzes,SINTEF,,1,ICSE2021,,SINTEF
+Danning Xie,Purdue University,,1,ICSE2026,,Purdue University
+Danny Weyns,KU Leuven,Belgium,1,FSE2022,,KU Leuven
+Daoyuan Wu,Hong Kong University of Science and Technology,China,1,ICSE2025,,Hong Kong University of Science and Technology
+Darja Šmite,Blekinge Institute of Technology,,1,ICSE2021,,Blekinge Institute of Technology
+Davi Viana,Federal University of Maranhão,Brazil,1,ICSE2026,,Federal University of Maranhão
+David Redmiles,"University of California, Irvine",United States,1,ICSE2024,,"University of California, Irvine"
+Di Wang,Peking University,China,1,ASE2023,,Peking University
+Dinghao Wu,Pennsylvania State University,United States,1,ICSE2021,,Pennsylvania State University
+Dominik Helm,University of Stuttgart,Germany,1,ICSE2026,,University of Stuttgart
+Dominik Winterer,University of Manchester,Switzerland,1,ASE2025,,University of Manchester
+Dong Huang,The University of Hong Kong,,1,ASE2026,,The University of Hong Kong
+Eduardo Almeida,Federal University of Bahia,,1,FSE2024,,Federal University of Bahia
+Eduardo Fernandes,Clever Devices,Brazil,1,ICSE2026,,Clever Devices
+Elise Paradis,Meta,United States,1,ICSE2023,,Meta
+Elizabeth Dinella,Bryn Mawr College,United States,1,ICSE2026,,Bryn Mawr College
+Emanuela Guglielmi,University of Molise,Italy,1,ICSE2026,,University of Molise
+Emily Winter,Lancaster University,United Kingdom,1,ICSE2024,,Lancaster University
+Emitzá Guzmán,Vrije Universiteit Amsterdam,Netherlands,1,ICSE2026,,Vrije Universiteit Amsterdam
+Emmanuel Letier,University College London,United Kingdom,1,ICSE2020,,University College London
+Erik Fredericks,Grand Valley State University,United States,1,ICSE2024,,Grand Valley State University
+Esther Guerra,Universidad Autonoma de Madrid,Spain,1,ICSE2021,,Universidad Autonoma de Madrid
+Eunjong Choi,Kyoto Institute of Technology,Japan,1,ICSE2021,,Kyoto Institute of Technology
+Ezio Bartocci,Technische Universität Wien,Austria,1,ASE2026,,Technische Universität Wien
+Fabian Fagerholm,Aalto University,Finland,1,ICSE2023,,Aalto University
+Fabio Kon,University of São Paulo,Brazil,1,ICSE2026,,University of São Paulo
+Fabio Marcos De Abreu Santos,"Colorado State University, USA",United States,1,ICSE2026,,"Colorado State University, USA"
+Fabio Massacci,University of Trento; Vrije Universiteit Amsterdam,Italy,1,ICSE2026,,University of Trento; Vrije Universiteit Amsterdam
+Fabio Petrillo,"École de technologie supérieure (ÉTS), Montréal -- Université du Québec",Canada,1,ICSE2026,,"École de technologie supérieure (ÉTS), Montréal -- Université du Québec"
+Fang Liu,Beihang University,China,1,ASE2025,,Beihang University
+Fernando Castor,University of Twente,Netherlands,1,ICSE2026,,University of Twente
+Filipe Cogo,"Centre for Software Excellence, Huawei Canada",Canada,1,ICSE2026,,"Centre for Software Excellence, Huawei Canada"
+Filippo Lanubile,University of Bari,Italy,1,ICSE2021,,University of Bari
+Filomena Ferrucci,Università di Salerno,Italy,1,ASE2026,,Università di Salerno
+Francesca Lonetti,CNR-ISTI,Italy,1,ASE2026,,CNR-ISTI
+Franjo Ivancic,Google,United States,1,FSE2022,,Google
+Fuyuki Ishikawa,National Institute of Informatics,Japan,1,ASE2026,,National Institute of Informatics
+Gabriele Taentzer,Philipps-Universität Marburg,Germany,1,ICSE2026,,Philipps-Universität Marburg
+Gagandeep Singh,University of Illinois at Urbana-Champaign; VMware Research,United States,1,ICSE2024,,University of Illinois at Urbana-Champaign; VMware Research
+Gail Murphy,University of British Columbia,Canada,1,ICSE2020,Program Board (ICSE2020),University of British Columbia
+Ganesha Upadhyaya,Harmony.one,United States,1,ICSE2020,,Harmony.one
+Ge Li,Peking University,,1,ASE2021,,Peking University
+Geguang Pu,East China Normal University,China,1,ASE2026,,East China Normal University
+George Mathew,Meta,United States,1,FSE2023,,Meta
+Georges Aaron RANDRIANAINA,University of Waterloo,Canada,1,ASE2026,,University of Waterloo
+Georgia Kapitsaki,University of Cyprus,Cyprus,1,FSE2026,,University of Cyprus
+Giang Nguyen,"Dept. of Computer Science, Iowa State University",United States,1,ASE2024,,"Dept. of Computer Science, Iowa State University"
+Gilles Perrouin,Fonds de la Recherche Scientifique - FNRS & University of Namur,Belgium,1,ICSE2026,,Fonds de la Recherche Scientifique - FNRS & University of Namur
+Giovani Guizzo,Brick Abode,Brazil,1,ASE2023,,Brick Abode
+Giuliano Antoniol,Polytechnique Montréal,Canada,1,ICSE2023,,Polytechnique Montréal
+Grigore Roşu,University of Illinois at Urbana-Champaign,United States,1,ASE2020,,University of Illinois at Urbana-Champaign
+Guenther Ruhe,University of Calgary,Canada,1,ICSE2021,,University of Calgary
+Guozhu Meng,"Institute of Information Engineering, Chinese Academy of Sciences",China,1,ASE2023,,"Institute of Information Engineering, Chinese Academy of Sciences"
+Gustavo A. Oliva,Huawei Canada and Queen's University,Canada,1,ICSE2026,,Huawei Canada and Queen's University
+Hafsa Shareef Dar,"Department of Software Engineering, University of Gujrat",Pakistan,1,ICSE2026,,"Department of Software Engineering, University of Gujrat"
+Haijun Wang,Xi’an Jiaotong University,China,1,ASE2024,,Xi’an Jiaotong University
+Heather Miller,"Carnegie Mellon University, USA",,1,ICSE2021,,"Carnegie Mellon University, USA"
+Helene Waeselynck,LAAS-CNRS,France,1,FSE2020,,LAAS-CNRS
+Henry Muccini,"University of L'Aquila, Italy",Italy,1,ICSE2026,Area Co-Chair for Architecture and Design + Requirements and Modeling (ICSE2026),"University of L'Aquila, Italy"
+Hong-Ning Dai,Hong Kong Baptist University,China,1,ASE2023,,Hong Kong Baptist University
+Hongbo Fang,Carnegie Mellon University,,1,ICSE2026,,Carnegie Mellon University
+Hourieh Khalajzadeh,"Deakin University, Australia",,1,ASE2023,,"Deakin University, Australia"
+Huilian Sophie Qiu,University of Goettingen,,1,ICSE2026,,University of Goettingen
+Hye-Young Paik,The University of New South Wales,,1,ICSE2024,,The University of New South Wales
+Hyrum Wright,Google,United States,1,ASE2021,,Google
+Igor Scaliante Wiese,Federal University of Technology – Paraná - UTFPR,Brazil,1,ICSE2026,,Federal University of Technology – Paraná - UTFPR
+Ilias Gerostathopoulos,Vrije Universiteit Amsterdam,Netherlands,1,ICSE2026,,Vrije Universiteit Amsterdam
+Ingo Scholtes,"Chair of Computer Science XV - Machine Learning for Complex Networks, Julius-Maximilians-Universität Würzburg",Germany,1,ICSE2026,"Committee Member, Cycle 1 only (ICSE2026)","Chair of Computer Science XV - Machine Learning for Complex Networks, Julius-Maximilians-Universität Würzburg"
+Ingrid Nunes,"Universidade Federal do Rio Grande do Sul (UFRGS), Brazil",Brazil,1,FSE2021,,"Universidade Federal do Rio Grande do Sul (UFRGS), Brazil"
+Inmaculada Ayala,Universidad de Málaga,,1,ASE2023,,Universidad de Málaga
+Iris Groher,"Johannes Kepler University, Linz",Austria,1,ASE2026,,"Johannes Kepler University, Linz"
+Irwin Kwan,MathWorks,,1,ICSE2022,,MathWorks
+Ita Richardson,Lero - The Irish Software Research Centre and University of Limerick,Ireland,1,ICSE2020,,Lero - The Irish Software Research Centre and University of Limerick
+Italo Santos,University of Hawaii at Manoa,United States,1,ASE2026,,University of Hawaii at Manoa
+Ivan Ruchkin,University of Florida,United States,1,ASE2025,,University of Florida
+Işıl Dillig,University of Texas at Austin,United States,1,ICSE2024,,University of Texas at Austin
+Jacek Czerwonka,"Developer Services, Microsoft",United States,1,ASE2022,,"Developer Services, Microsoft"
+Jacky Keung,City University of Hong Kong,Hong Kong SAR China,1,ICSE2025,,City University of Hong Kong
+Jacopo Soldani,"University of Pisa, Italy",Italy,1,FSE2024,,"University of Pisa, Italy"
+Jaekwon Lee,"Kangwon National University, South Korea",South Korea,1,ASE2026,,"Kangwon National University, South Korea"
+James Clause,University of Delaware,United States,1,ICSE2023,,University of Delaware
+Jason Jaskolka,Carleton University,Canada,1,ASE2026,,Carleton University
+Jaydeb Sarker,University of Nebraska at Omaha,United States,1,ASE2026,,University of Nebraska at Omaha
+Jesús Sánchez Cuadrado,Universidad de Murcia,Spain,1,ASE2026,,Universidad de Murcia
+Jia-Ju Bai,Tsinghua University,,1,FSE2026,,Tsinghua University
+Jiayuan Zhou,Huawei,Canada,1,FSE2024,,Huawei
+Jiho Shin,York University,Canada,1,ASE2026,,York University
+Jil Klünder,University of Applied Sciences | FHDW Hannover,Germany,1,ASE2025,,University of Applied Sciences | FHDW Hannover
+Jim Herbsleb,Carnegie Mellon University,United States,1,ICSE2022,,Carnegie Mellon University
+Jin Song Dong,National University of Singapore,Singapore,1,ASE2025,,National University of Singapore
+Jinhan Kim,USI Lugano,Switzerland,1,ASE2026,,USI Lugano
+Jiongchi Yu,Nanyang Technological University,Singapore,1,ASE2026,,Nanyang Technological University
+Jiri Gesi,Amazon Science,United States,1,ASE2024,,Amazon Science
+Jocelyn Qiaochu Chen,"New York University, University of Alberta",United States,1,ICSE2026,,"New York University, University of Alberta"
+Joel Greenyer,FHDW Hannover,Germany,1,ASE2022,,FHDW Hannover
+John Businge,"University of Nevada, Las Vegas",United States,1,FSE2025,,"University of Nevada, Las Vegas"
+Jonathan Lee,National Taiwan University,Taiwan,1,ICSE2024,,National Taiwan University
+Jonathan Sillito,Brigham Young University,United States,1,ICSE2024,,Brigham Young University
+Jordan Henkel,Microsoft (Gray Sytems Lab),United States,1,ASE2023,,Microsoft (Gray Sytems Lab)
+Jose Luis de la Vara,Universidad de Castilla - La Mancha,Spain,1,ASE2026,,Universidad de Castilla - La Mancha
+Jose Merseguer,"Universidad de Zaragoza, Spain",Spain,1,ICSE2025,,"Universidad de Zaragoza, Spain"
+José Antonio Hernández López,"Department of Computer Science and Systems, University of Murcia",Spain,1,ASE2026,,"Department of Computer Science and Systems, University of Murcia"
+José Raúl Romero,"University of Cordoba, Spain",Spain,1,ASE2023,,"University of Cordoba, Spain"
+Juri Di Rocco,University of L'Aquila,Italy,1,ICSE2026,,University of L'Aquila
+Justus Bogner,Vrije Universiteit Amsterdam,Netherlands,1,ICSE2026,,Vrije Universiteit Amsterdam
+Kadiray Karakaya,Amazon Web Services,United Kingdom,1,ASE2026,,Amazon Web Services
+Kai Gao,University of Science and Technology Beijing,China,1,ASE2024,,University of Science and Technology Beijing
+Kailong Wang,Huazhong University of Science and Technology,China,1,FSE2026,,Huazhong University of Science and Technology
+Katja Kevic,Microsoft,United Kingdom,1,ICSE2023,,Microsoft
+Kelly Lyons,University of Toronto,Canada,1,FSE2021,,University of Toronto
+Kevin Allix,CentraleSupélec,France,1,ASE2023,,CentraleSupélec
+Kevin Jesse,Accenture,United States,1,ASE2024,,Accenture
+Kevin Sullivan,University of Virginia,,1,ICSE2023,,University of Virginia
+Khouloud Gaaloul,University of Michigan - Dearborn,United States,1,ASE2026,,University of Michigan - Dearborn
+Kim Herzig,Microsoft,,1,ASE2020,,Microsoft
+Koushik Sen,University of California at Berkeley,United States,1,ICSE2022,,University of California at Berkeley
+Kristen Walcott,University of Colorado Colorado Springs,United States,1,ASE2023,,University of Colorado Colorado Springs
+Kristopher Micinski,Syracuse University,United States,1,ICSE2026,,Syracuse University
+Kristóf Marussy,Budapest University of Technology and Economics,Hungary,1,ASE2026,,Budapest University of Technology and Economics
+Kui Liu,Huawei,China,1,ICSE2025,,Huawei
+Kundi Yao,Ontario Tech University,Canada,1,ASE2026,,Ontario Tech University
+Ladan Tahvildari,University of Waterloo,Canada,1,ICSE2025,,University of Waterloo
+Lamprecht Anna-Lena,University of Potsdam,,1,ICSE2026,,University of Potsdam
+Lian Li,Institute of Computing Technology at Chinese Academy of Sciences; University of Chinese Academy of Sciences,China,1,ASE2023,,Institute of Computing Technology at Chinese Academy of Sciences; University of Chinese Academy of Sciences
+Lihua Xu,New York University Shanghai,,1,ICSE2021,,New York University Shanghai
+Lin Chen,Nanjing University,China,1,FSE2024,,Nanjing University
+Lina Ochoa,Eindhoven University of Technology,,1,ASE2024,,Eindhoven University of Technology
+Linyi Li,Simon Fraser University,Canada,1,ASE2025,,Simon Fraser University
+Liqian Chen,National University of Defense Technology,China,1,ASE2025,,National University of Defense Technology
+Lisa Nguyen Quang Do,Google,Switzerland,1,ASE2020,,Google
+Livia Lestingi,"DEIB, Politecnico di Milano",Italy,1,ASE2026,,"DEIB, Politecnico di Milano"
+Lola Burgueño,University of Malaga,Spain,1,ASE2024,,University of Malaga
+Luca Di Grazia,University of St. Gallen,Switzerland,1,ICSE2026,,University of St. Gallen
+Luca Traini,University of L'Aquila,Italy,1,ICSE2026,,University of L'Aquila
+Ludovico Iovino,"Gran Sasso Science Institute, L'Aquila, Italy",Italy,1,ASE2023,,"Gran Sasso Science Institute, L'Aquila, Italy"
+Lutz Prechelt,Freie Universität Berlin,Germany,1,ICSE2024,,Freie Universität Berlin
+Luís Cruz,TU Delft,Netherlands,1,ICSE2026,"Committee Member, Cycle 1 only (ICSE2026)",TU Delft
+Magnus Madsen,Aarhus University,Denmark,1,ICSE2022,,Aarhus University
+Mahdi Fahmideh,University of Southern Queensland,Australia,1,FSE2023,,University of Southern Queensland
+Mahsa Varshosaz,"IT University of Copenhagen, Denmark",Denmark,1,ASE2026,,"IT University of Copenhagen, Denmark"
+Manas Paldhe,Infinitus Systems,,1,ASE2024,,Infinitus Systems
+Manish Motwani,Oregon State University,United States,1,FSE2024,,Oregon State University
+Mansooreh Zahedi,The Univeristy of Melbourne,Australia,1,ICSE2024,,The Univeristy of Melbourne
+Manuel I. Capel,University of Granada,Spain,1,ICSE2025,,University of Granada
+Manuel Wimmer,JKU Linz,Austria,1,ASE2026,Area Chair (ASE2026),JKU Linz
+Marcelo De Almeida Maia,Federal University of Uberlandia,Brazil,1,ASE2023,,Federal University of Uberlandia
+Marcelo F. Frias,Dept. of Software Engineering Instituto Tecnológico de Buenos Aires,United States,1,ASE2026,,Dept. of Software Engineering Instituto Tecnológico de Buenos Aires
+Marco Autili,"University of L'Aquila, Italy",Italy,1,ICSE2026,,"University of L'Aquila, Italy"
+Marco Mobilio,University of Milano Bicocca,Italy,1,FSE2024,,University of Milano Bicocca
+Marcos Kalinowski,Pontifical Catholic University of Rio de Janeiro (PUC-Rio),Brazil,1,ICSE2025,,Pontifical Catholic University of Rio de Janeiro (PUC-Rio)
+Maria Paasivaara,"LUT University, Finland & Aalto University, Finland",Finland,1,ICSE2022,,"LUT University, Finland & Aalto University, Finland"
+Mariam Guizani,"Queen's University, Canada",Canada,1,ICSE2026,,"Queen's University, Canada"
+Marian Petre,The Open University,United Kingdom,1,ICSE2022,,The Open University
+Marielle Stoelinga,"University of Twente and Radboud University, Nijmegen",Netherlands,1,ICSE2021,,"University of Twente and Radboud University, Nijmegen"
+Marouane Kessentini,University of Michigan,United States,1,ICSE2020,,University of Michigan
+Martin Nowack,Imperial College London,United Kingdom,1,ASE2024,,Imperial College London
+Martin Schäf,Amazon Web Services,United States,1,ASE2023,,Amazon Web Services
+Martina Maggio,"Saarland University, Germany / Lund University, Sweden",Germany,1,FSE2023,,"Saarland University, Germany / Lund University, Sweden"
+Mary Sánchez-Gordón,Østfold University College,Norway,1,FSE2023,,Østfold University College
+Masanari Kondo,Kyushu University,Japan,1,ASE2026,,Kyushu University
+Mathieu Nassif,University of Canterbury,New Zealand,1,FSE2026,,University of Canterbury
+Matias Martinez,Universitat Politècnica de Catalunya (UPC),Spain,1,ASE2026,Area Chair (ASE2026),Universitat Politècnica de Catalunya (UPC)
+Maurício Aniche,Delft University of Technology,Netherlands,1,ICSE2021,,Delft University of Technology
+Max Schaefer,"GitHub, Inc.",United Kingdom,1,ICSE2022,,"GitHub, Inc."
+Meenakshi D'Souza,IIITB - International Institute of Information Technology Bangalore,India,1,ICSE2024,,IIITB - International Institute of Information Technology Bangalore
+Mehdi Bagherzadeh,Oakland University,,1,ASE2023,,Oakland University
+Mehrdad Saadatmand,RISE Research Institutes of Sweden,Sweden,1,ASE2025,,RISE Research Institutes of Sweden
+Melina Vidoni,Australian National University,Australia,1,FSE2023,,Australian National University
+Mengshi Zhang,Meta,United States,1,ASE2024,,Meta
+Michael D. Ernst,University of Washington,United States,1,ASE2026,,University of Washington
+Michael Foster,The University of Sheffield,United Kingdom,1,FSE2025,,The University of Sheffield
+Michael Fu,The University of Melbourne,Australia,1,ICSE2026,,The University of Melbourne
+Michael L. Collard,The University of Akron,United States,1,FSE2025,,The University of Akron
+Michalis Famelis,Université de Montréal,Canada,1,ASE2025,,Université de Montréal
+Michele Lanza,"Software Institute - USI, Lugano",Switzerland,1,ICSE2024,,"Software Institute - USI, Lugano"
+Miguel Goulao,"NOVA-LINCS, FCT/UNL",Portugal,1,ICSE2022,,"NOVA-LINCS, FCT/UNL"
+Ming Fan,Xi'an Jiaotong University,,1,ASE2024,,Xi'an Jiaotong University
+Mingfei Cheng,Singapore Management University,Singapore,1,ASE2026,,Singapore Management University
+Minhui (Jason) Xue,The University of Adelaide,Australia,1,ICSE2021,,The University of Adelaide
+Miroslaw Staron,Chalmers University of Technology and University of Gothenburg,Sweden,1,ICSE2026,,Chalmers University of Technology and University of Gothenburg
+Mitchell Olsthoorn,Delft University of Technology,Netherlands,1,ASE2026,,Delft University of Technology
+Moeketsi Raselimo,"Humboldt-Universität zu Berlin, Germany and Stellenbosch University, South Africa",Germany,1,ICSE2025,,"Humboldt-Universität zu Berlin, Germany and Stellenbosch University, South Africa"
+Mohammad Wardat,"Oakland University, USA",United States,1,FSE2024,,"Oakland University, USA"
+Mohammed Sayagh,"ETS Montreal, University of Quebec",Canada,1,ICSE2026,,"ETS Montreal, University of Quebec"
+Mojtaba Shahin,"RMIT University, Australia",Australia,1,ASE2023,,"RMIT University, Australia"
+Moon Ting Su,Universiti Malaya,Malaysia,1,ICSE2026,"Committee Member, Cycle 1 only (ICSE2026)",Universiti Malaya
+Moritz Schloegel,Arizona State University,,1,ASE2025,,Arizona State University
+Muhammad Numair Mansur,Amazon Web Services,Germany,1,ASE2025,,Amazon Web Services
+Nafiseh Kahani,Carleton University,Canada,1,ASE2026,,Carleton University
+Naouel Moha,École de Technologie Supérieure (ETS),Canada,1,ASE2023,,École de Technologie Supérieure (ETS)
+Narges Khakpour,Newcastle University,United Kingdom,1,ASE2026,,Newcastle University
+Nargiz Humbatova,Università della Svizzera italiana,Switzerland,1,ASE2026,,Università della Svizzera italiana
+Naser Al Madi,Colby College,United States,1,ASE2024,,Colby College
+Naser Ezzati-Jivan,Brock University,Canada,1,ASE2026,,Brock University
+Nash Mahmoud,Louisiana State University,United States,1,FSE2023,,Louisiana State University
+Nasir Eisty,University of Tennessee-Knoxville,United States,1,ICSE2026,,University of Tennessee-Knoxville
+Neha Rungta,Amazon Web Services,United States,1,FSE2022,,Amazon Web Services
+Neville Grech,Dedaub Limited,Malta,1,ICSE2026,,Dedaub Limited
+Nian-Ze Lee,"National Taiwan University, Taiwan",Taiwan,1,ASE2026,,"National Taiwan University, Taiwan"
+Nicholas A. Kraft,UserVoice,United States,1,ICSE2020,,UserVoice
+Nico Hochgeschwender,Hochschule Bonn-Rhein-Sieg,Germany,1,ASE2023,,Hochschule Bonn-Rhein-Sieg
+Nikitha Rao,Google DeepMind,United States,1,ICSE2026,,Google DeepMind
+Nikolaj Bjørner,Microsoft Research,,1,ASE2025,,Microsoft Research
+Nikolaos Alexopoulos,Athens University of Economics and Business,Greece,1,ICSE2026,,Athens University of Economics and Business
+Nimmi Weeraddana,University of Calgary,Canada,1,ASE2026,,University of Calgary
+Noam Rinetzky,Tel Aviv University,Israel,1,FSE2022,,Tel Aviv University
+Nour Ali,Brunel University London,United Kingdom,1,ASE2023,,Brunel University London
+Oliver Karras,TIB - Leibniz Information Centre for Science and Technology,Germany,1,ASE2026,,TIB - Leibniz Information Centre for Science and Technology
+Omer Tripp,Amazon,United States,1,FSE2022,,Amazon
+Oussama Ben Sghaier,Queen's University,,1,ASE2026,,Queen's University
+Owain Parry,University of Edinburgh,United Kingdom,1,ASE2026,,University of Edinburgh
+Panos Louridas,Athens University of Economics and Business,Greece,1,FSE2021,,Athens University of Economics and Business
+Paolo Falcarin,Ca' Foscari University of Venice,Italy,1,ASE2023,,Ca' Foscari University of Venice
+Paris Avgeriou,"University of Groningen, The Netherlands",Netherlands,1,ICSE2023,,"University of Groningen, The Netherlands"
+Patrícia Machado,Federal University of Campina Grande,,1,FSE2022,,Federal University of Campina Grande
+Paul Temple,IRISA,,1,ASE2023,,IRISA
+Pavithra Prabhakar,Kansas State University,United States,1,FSE2022,,Kansas State University
+Pavneet Singh Kochhar,,,1,ICSE2025,,
+Peng Liang,"Wuhan University, China",China,1,FSE2026,,"Wuhan University, China"
+Pooja Rani,University of Zurich,Switzerland,1,FSE2026,,University of Zurich
+Premkumar Devanbu,UC Davis,,1,ASE2020,,UC Davis
+Qiang Liu,EPFL,,1,ASE2025,,EPFL
+Qing Huang,"School of Computer Information Engineering, Jiangxi Normal University",China,1,ASE2025,,"School of Computer Information Engineering, Jiangxi Normal University"
+Qing Wang,Institute of Software at Chinese Academy of Sciences,China,1,ICSE2025,,Institute of Software at Chinese Academy of Sciences
+Qingwei Lin,Microsoft,China,1,ICSE2024,,Microsoft
+Rabe Abdalkareem,Omar Al-Mukhtar University,Libya,1,FSE2023,,Omar Al-Mukhtar University
+Rafael Capilla,Universidad Rey Juan Carlos,Spain,1,ICSE2026,,Universidad Rey Juan Carlos
+Ragnar Mogk,Technische Universität Darmstadt,Germany,1,ICSE2026,Review Process Co-Chair (ICSE2026),Technische Universität Darmstadt
+Rahul Krishna,IBM Research,United States,1,ASE2024,,IBM Research
+Rajdeep Mukherjee,Amazon,,1,ICSE2025,,Amazon
+Ran Mo,Central China Normal University,China,1,ICSE2025,,Central China Normal University
+Rashina Hoda,Monash University,Australia,1,ICSE2020,,Monash University
+Rayhanur Rahman,The University of Alabama,,1,ICSE2026,,The University of Alabama
+Rebecca Moussa,University College London,United Kingdom,1,ASE2023,,University College London
+Regina Hebig,Chalmers University of Technology & University of Gothenburg,Sweden,1,FSE2021,,Chalmers University of Technology & University of Gothenburg
+Rick Kazman,University of Hawai‘i at Mānoa,,1,ICSE2025,,University of Hawai‘i at Mānoa
+Rijnard van Tonder,Sourcegraph,United States,1,ASE2020,,Sourcegraph
+Robbert Jongeling,"University of York, UK",United Kingdom,1,ASE2026,,"University of York, UK"
+Robert DeLine,Microsoft Research,,1,FSE2022,,Microsoft Research
+Rodrigo Santos,UNIRIO,Brazil,1,ICSE2026,,UNIRIO
+Rodrigo Spinola,Virginia Commonwealth University,United States,1,FSE2025,,Virginia Commonwealth University
+Rohit Gheyi,Federal University of Campina Grande,Brazil,1,ICSE2023,,Federal University of Campina Grande
+Rory Lipkis,NASA Ames Research Center,,1,ICSE2025,Review Process Co-Chairs (ICSE2025),NASA Ames Research Center
+Rrezarta Krasniqi,University of North Carolina at Charlotte,United States,1,ICSE2026,,University of North Carolina at Charlotte
+Rupak Majumdar,MPI-SWS,Germany,1,ICSE2024,,MPI-SWS
+Saad Ezzini,King Fahd University of Petroleum and Minerals,Saudi Arabia,1,ASE2026,,King Fahd University of Petroleum and Minerals
+Sai Zhang,Google Cloud,,1,ICSE2021,,Google Cloud
+Samira Santos da Silva,UFLA - Federal University of Lavras,Brazil,1,ICSE2026,,UFLA - Federal University of Lavras
+Sandro Morasca,Università degli Studi dell'Insubria,Italy,1,FSE2024,,Università degli Studi dell'Insubria
+Sandro Schulze,"University of Magdeburg, Germany",Germany,1,FSE2021,,"University of Magdeburg, Germany"
+Sangeeth Kochanthara,Netherlands' Space Obervatory - ASTRON,Netherlands,1,FSE2026,,Netherlands' Space Obervatory - ASTRON
+Sanjai Rayadurgam,University of Minnesota,United States,1,ASE2026,,University of Minnesota
+Sarah Elder,North Carolina State University,United States,1,ICSE2026,,North Carolina State University
+Seohyun Kim,Meta,United States,1,ASE2023,,Meta
+Seunghoon Woo,Korea University,Republic of Korea,1,ASE2026,,Korea University
+Shaiful Chowdhury,University of Manitoba,Canada,1,ASE2026,,University of Manitoba
+Shan Lu,University of Chicago,United States,1,FSE2022,,University of Chicago
+Shengchao Qin,Xidian University,China,1,ICSE2025,,Xidian University
+Shenghui Gu,University of Ottawa,Canada,1,ASE2026,,University of Ottawa
+Sherlock A. Licorish,University of Otago,New Zealand,1,ICSE2022,,University of Otago
+Shibbir Ahmed,Texas State University,United States,1,ASE2024,,Texas State University
+Shilin He,Microsoft Research,China,1,FSE2025,,Microsoft Research
+Shiva Kumar Pentyala,"Salesforce, USA",United States,1,ASE2023,,"Salesforce, USA"
+Shivali Agarwal,IBM,India,1,ASE2026,,IBM
+Shouvick Mondal,IIT Gandhinagar,India,1,ICSE2026,,IIT Gandhinagar
+Shraddha Barke,"Microsoft Research, Redmond",United States,1,FSE2026,,"Microsoft Research, Redmond"
+Shriram Krishnamurthi,"Brown University, United States",,1,ICSE2021,,"Brown University, United States"
+Simin Chen,University of Texas at Dallas,United States,1,ASE2024,,University of Texas at Dallas
+Simon Chu,Carnegie Mellon University,,1,ASE2024,,Carnegie Mellon University
+Simone do Rocio Senger de Souza,ICMC/USP,,1,ASE2023,,ICMC/USP
+Siwei Cui,Amazon Web Services,,1,ICSE2026,,Amazon Web Services
+Siyuan Jiang,Eastern Michigan University,,1,FSE2025,,Eastern Michigan University
+Soha Hussein,"Ain Shams University, Egypt",Egypt,1,ASE2026,,"Ain Shams University, Egypt"
+Sona Ghahremani,"Hasso Plattner Institute, University of Potsdam",Germany,1,ASE2026,,"Hasso Plattner Institute, University of Potsdam"
+Sonja Hyrynsalmi,LUT University,Finland,1,FSE2026,,LUT University
+Souti Chattopadhyay,University of Southern California,United States,1,FSE2025,,University of Southern California
+Sruti Srinivasa Ragavan,"Indian Institute of Technology (IIT), Kanpur",India,1,ICSE2024,,"Indian Institute of Technology (IIT), Kanpur"
+Srđan Krstić,ETH Zurich,Switzerland,1,ASE2026,,ETH Zurich
+Stefano Zacchiroli,"LTCI, Télécom Paris, Institut Polytechnique de Paris, Palaiseau, France",France,1,ICSE2026,,"LTCI, Télécom Paris, Institut Polytechnique de Paris, Palaiseau, France"
+Stephan Diehl,"Computer Science, University Trier, Germany",Germany,1,ICSE2025,,"Computer Science, University Trier, Germany"
+Stephanie Forrest,Arizona State University,,1,ICSE2021,,Arizona State University
+Suvodeep Majumder,Columbia University,,1,ASE2024,,Columbia University
+Sylvain Hallé,Université du Québec à Chicoutimi,Canada,1,ICSE2022,,Université du Québec à Chicoutimi
+Tanja E. J. Vos,Universitat Politècnica de València and Open Universiteit,,1,ICSE2024,,Universitat Politècnica de València and Open Universiteit
+Tegan Brennan,Stevens Institute of Technology,United States,1,ICSE2026,,Stevens Institute of Technology
+Thais Batista,Federal University of Rio Grande do Norte,Brazil,1,ASE2023,,Federal University of Rio Grande do Norte
+ThanhVu Nguyen,"University of Nebraska, Lincoln",United States,1,ASE2020,,"University of Nebraska, Lincoln"
+Thiago Ferreira,University of Michigan - Flint,United States,1,ASE2024,,University of Michigan - Flint
+Thomas Bock,Carnegie Mellon University,,1,ASE2025,,Carnegie Mellon University
+Thomas Gilray,University of Alabama at Birmingham,United States,1,ICSE2026,,University of Alabama at Birmingham
+Thong Hoang,CSIRO's Data61,,1,ICSE2025,,CSIRO's Data61
+Tian Tan,Nanjing University,China,1,FSE2025,,Nanjing University
+Tianlin Li,Beihang University,China,1,ASE2026,,Beihang University
+Tommaso Fulcini,Politecnico di Torino,Italy,1,ASE2026,,Politecnico di Torino
+Torgeir Dingsøyr,Norwegian University of Science and Technology and SimulaMet,Norway,1,ICSE2026,,Norwegian University of Science and Technology and SimulaMet
+Tracy Hall,Lancaster University,,1,ASE2023,,Lancaster University
+Triet Le,Adelaide University,Australia,1,ICSE2026,,Adelaide University
+Umang Mathur,National University of Singapore,Singapore,1,ICSE2024,,National University of Singapore
+Uraz Cengiz Turker,"University of Lancaster, United Kingdom of Great Britain and Northern Ireland",,1,ASE2026,,"University of Lancaster, United Kingdom of Great Britain and Northern Ireland"
+Vasilios Andrikopoulos,University of Groningen,Netherlands,1,ICSE2026,,University of Groningen
+Vesna Nowack,Imperial College London,United Kingdom,1,ASE2023,,Imperial College London
+Vladimir Filkov,University of California at Davis,United States,1,ICSE2022,,University of California at Davis
+Wenhua Yang,Nanjing University of Aeronautics and Astronautics,China,1,ASE2024,,Nanjing University of Aeronautics and Astronautics
+Wuxia Jin,Xi'an Jiaotong University,China,1,ASE2024,,Xi'an Jiaotong University
+Xavier Franch,Universitat Politècnica de Catalunya,Spain,1,ICSE2023,,Universitat Politècnica de Catalunya
+Xiang Chen,Nantong University,China,1,FSE2026,,Nantong University
+Xiangkun Jia,Institute of Software Chinese Academy of Sciences,,1,ASE2024,,Institute of Software Chinese Academy of Sciences
+Xianhao Jin,ByteDance,,1,ASE2024,,ByteDance
+Xiao Chen,University of Newcastle,Australia,1,ASE2024,,University of Newcastle
+Xiaoxing Ma,Nanjing University,China,1,ICSE2021,,Nanjing University
+Xiaoyu Zhang,Nanyang Technological University,Singapore,1,ASE2026,,Nanyang Technological University
+Xin Zhang,Peking University,China,1,ASE2025,,Peking University
+Xin Zhou,"Singapore Management University, Singapore",Singapore,1,ICSE2026,,"Singapore Management University, Singapore"
+Xu Wang,Beihang University,China,1,ASE2023,,Beihang University
+Xuandong Li,Nanjing University,,1,FSE2020,,Nanjing University
+Xuanzhe Liu,Peking University,,1,ICSE2021,,Peking University
+Xudong Sun,University of Illinois Urbana-Champaign,,1,ASE2025,,University of Illinois Urbana-Champaign
+Yahui Song,Standard Chartered Bank,Singapore,1,ICSE2026,,Standard Chartered Bank
+Yan Lei,Chongqing University,China,1,ASE2024,,Chongqing University
+Yannis Smaragdakis,University of Athens,,1,FSE2021,,University of Athens
+Yapeng Ye,Purdue University,United States,1,ASE2024,,Purdue University
+Yedi Zhang,National University of Singapore,,1,ICSE2026,,National University of Singapore
+Yi Liu,Nanyang Technological University,Singapore,1,ASE2024,,Nanyang Technological University
+Yibiao Yang,Nanjing University,China,1,ASE2024,,Nanjing University
+Yihao Huang,East China Normal University,China,1,ASE2026,,East China Normal University
+Ying Li,"School of Software and Microelectronics, Peking University, Beijing, China",,1,ICSE2025,,"School of Software and Microelectronics, Peking University, Beijing, China"
+Yinlin Deng,University of Illinois at Urbana-Champaign,United States,1,ASE2024,,University of Illinois at Urbana-Champaign
+Yixue Zhao,University of Massachusetts Amherst,China,1,ICSE2022,,University of Massachusetts Amherst
+Yoshiki Higo,Osaka University,Japan,1,ASE2021,,Osaka University
+Youcheng Sun,University of Oxford,,1,ICSE2023,,University of Oxford
+Yu Feng,University of California at Santa Barbara,United States,1,ICSE2022,,University of California at Santa Barbara
+Yuan Li,Zhongguancun Laboratory,,1,ICSE2026,,Zhongguancun Laboratory
+Yuanyuan Yuan,Tsinghua University,,1,ICSE2026,,Tsinghua University
+Yuhong Nan,Sun Yat-sen University,China,1,ASE2024,,Sun Yat-sen University
+Yuting Chen,Shanghai Jiao Tong University,China,1,FSE2025,,Shanghai Jiao Tong University
+Yuxiang Wei,University of Illinois at Urbana-Champaign,United States,1,ASE2026,,University of Illinois at Urbana-Champaign
+Zadia Codabux,University of Saskatchewan,Canada,1,ICSE2025,,University of Saskatchewan
+Zhe Liu,"Institute of Software, Chinese Academy of Sciences",China,1,ASE2025,,"Institute of Software, Chinese Academy of Sciences"
+Zhe Yu,Rochester Institute of Technology,United States,1,ICSE2022,,Rochester Institute of Technology
+Zhehua Zhou,University of Macau,Macao SAR China,1,ICSE2026,,University of Macau
+Zhiyu Fan,Microsoft,United Kingdom,1,FSE2026,,Microsoft
+Zhoulai Fu,"State University of New York, Korea",,1,FSE2024,,"State University of New York, Korea"
+Đorđe Žikelić,"Singapore Management University, Singapore",Singapore,1,ASE2025,,"Singapore Management University, Singapore"

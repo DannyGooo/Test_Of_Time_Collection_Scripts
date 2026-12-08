@@ -1,7 +1,7 @@
 {
   "_comment": "Any key from DEFAULT_CONFIG in fse_tot.py can be overridden here. Keys starting with _ are ignored.",
   "contact_email": "lyhcoming@gmail.com",
-  "top_n": 20,
+  "top_n": 10,
   "paper_reserve_size": 10,
   "rank_by": "gs",
   "google_scholar": {
@@ -13,8 +13,8 @@
   "coauthor_since": 2021,
   "mid_career_years": 12,
   "senior_years": 18,
-  "min_pc_services": 4,
-  "committee_size": 20,
-  "reserve_size": 20,
+  "min_pc_services": 6,
+  "committee_size": 15,
+  "reserve_size": 10,
   "exclude_names": []
 }

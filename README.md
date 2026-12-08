@@ -13,7 +13,6 @@ cd /Users/yonghuiliu/Documents/research/conference_management/Test_Of_Time_Colle
 python3 -m venv .venv            # once; skip if .venv/ already exists
 source .venv/bin/activate        # in every new terminal (Windows: .venv\Scripts\activate)
 python3 -c "import sys; print(sys.executable)"    # should print a path inside .venv
-python3 -m unittest              # optional self-test; uses no network
 ```
 
 - Leave the environment with `deactivate`. To rebuild it, delete `.venv/` and repeat the commands.
